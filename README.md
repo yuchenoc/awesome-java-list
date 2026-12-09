@@ -25120,6 +25120,7 @@ Kafka库、管理系统、运维平台。
 * [Java SparkPost](https://github.com/SparkPost/java-sparkpost)：用于Java的SparkPost客户端库。
 * [Pencil](https://github.com/minosiants/pencil)：Pencil是一个简单的SMTP客户端。
 * [Postmark Java](https://github.com/ActiveCampaign/postmark-java)：Postmark帮助Web应用程序发送和跟踪交易电子邮件。
+* [Mailtrap Java](https://github.com/mailtrap/mailtrap-java)：Mailtrap官方Java客户端，用于发送交易邮件和批量邮件，并支持邮件模板、Webhook、发送统计和邮件日志。
 * [SMTP Connection Pool](https://github.com/nithril/smtp-connection-pool)：SMTP连接池。
 * [SMTP Connection Pool](https://github.com/simple-java-mail/smtp-connection-pool)：SMTP Connection Pool是一个超轻量级的SMTP连接池，支持集群、声明/等待/释放机制、连接生命周期管理、预加载/延迟加载池以及自动过期策略。
 * [Gmail4J](https://github.com/spajus/gmail4j)：Gmail4J是一个简单的面向对象的库，用于从Java访问Gmail服务。
