@@ -264,8 +264,8 @@
 * [数据库开发](#数据库开发)
   * [数据库驱动](#数据库驱动)
   * [ORM框架](#ORM框架)
-  * [JDBC框架](#JDBC框架)
-  * [DAO框架](#DAO框架)
+  * [JDBC库](#JDBC库)
+  * [DAO库](#DAO库)
   * [持久层库](#持久层库)
   * [查询构建器](#查询构建器)
   * [NoSQL库](#NoSQL库)
@@ -368,6 +368,7 @@
 * [Unsafe](#Unsafe)
 * [结构体](#结构体)
 * [IO库](#IO库)
+* [缓冲区](#缓冲区)
 * [文件监听](#文件监听)
 * [目录库](#目录库)
 * [转换库](#转换库)
@@ -888,6 +889,7 @@
   * [Swing布局库](#Swing布局库)
   * [Swing选择器](#Swing选择器)
   * [Swing图表库](#Swing图表库)
+  * [Swing图标库](#Swing图标库)
   * [Swing测试库](#Swing测试库)
   * [JavaFX](#JavaFX)
   * [JavaFX主题库](#JavaFX主题库)
@@ -1414,6 +1416,7 @@
 * [Westty](https://github.com/deephacks/westty)：Westty是一个基于Weld和Netty构建的NIO服务器引擎，它支持轻量级的CDI编程模型，可以高效地构建优化的Web应用程序。
 * [Titanite](https://github.com/jsiebens/titanite)：Titanite是一个基于Java 8的小型Web框架，其设计灵感来源于Sinatra和Finatra等框架，并运行在Netty之上。
 * [Disconnect](https://github.com/fluorumlabs/disconnect-project)：Disconnect是一个用于编写纯Java离线优先、移动端就绪应用程序的框架。
+* [Shoostr](https://suppierk.github.io/Shoostr)：Shoostr是一个基于Jetty构建的Java Web框架。
 
 #### MVC框架
 
@@ -3173,6 +3176,7 @@
 * [Lighthouse](https://github.com/datamindedbe/lighthouse)：Lighthouse是一个基于Apache Spark构建的数据湖库。
 * [StarLake](https://github.com/engine-plus/StarLake)：StarLake是一个数据湖框架。
 * [Mini Pixels](https://github.com/pixelsdb/mini-pixels)：Mini Pixels是Pixels的简化版，旨在为OLAP数据库内核的教学提供实验框架。
+* [JitIceberg](https://github.com/beestream-ai/jitIceberg)：JitIceberg是Apache Iceberg的主程序，它将Iceberg的逐行处理工作转移到了NVIDIA GPU上。
 
 #### 数据Shuffle
 
@@ -3203,6 +3207,7 @@
 * [Skream](https://github.com/someben/skream)：Skream是一个高性能的时序库，并保证了其内存占用极低。
 * [JRobin](https://github.com/OpenNMS/jrobin)：JRobin是RRDTool功能的纯Java实现。
 * [Chronetic](https://github.com/BFergerson/Chronetic)：Chronetic是一个开源的时间模式分析库，用于描述时序数据。
+* [Chronos](https://github.com/dansimpson/chronos)：一个用于存储、遍历和处理时间序列数据的小型API。
 
 ## 分布式开发
 
@@ -3611,6 +3616,8 @@
 * [Bridge](https://github.com/arctisio/bridge)：Java Redis PubSub封装器。
 * [Zkms](https://github.com/rore/zkms)：一个基于Zookeeper的简单发布/订阅消息服务。
 * [Appia](https://github.com/aparra/appia)：Appia是一个用Java实现的层级式通信框架，它提供了扩展的配置和编程功能，由里斯本大学开源。
+* [VanillaComm](https://github.com/vanilladb/vanillacomm)：VanillaComm是一组可靠的组通信原语，可以使分布式数据库系统(例如，急切复制、NewSQL数据库系统)受益。
+* [RippleMQ](https://github.com/MokongZ/ripple)：面向Java 17与Spring Boot 3.5的基于关系型数据库的轻量级无Broker消息队列与事务事件总线。
 
 #### 事件总线
 
@@ -4434,6 +4441,7 @@
 * [Wenxin API Java](https://github.com/mmciel/wenxin-api-java)：百度文心一言Java库。
 * [ChatGPT4j](https://github.com/itlemon/chatgpt4j)：ChatGPT4j是一个用于访问ChatGPT API的Java客户端库。
 * [Groq4j](https://github.com/kornkutan/groq4j)：Groq4j是一个Java库，它提供了一个简单直观的接口来与GroqCloud AI API进行交互。
+* [Mistral Java Client](https://github.com/Dannyj1/mistral-java-client)：Mistral Java Client是Mistral AI API的Java客户端。
 
 ### 代理框架
 
@@ -4519,6 +4527,7 @@
 * [Ooder Agent](https://github.com/oodercn/ooder-sdk)：Ooder Agent平台软件开发工具包，包含Agent SDK、通用组件和场景引擎。
 * [AgentForge](https://github.com/agentforge-tech/AgentForge)：AgentForge是一个面向Java开发人员的开源Agent框架，它从最底层的LLM功能向上构建。
 * [PRAXO Java](https://github.com/axisvela/praxo-core-java)：PRAXO Core是一个可嵌入代理框架。
+* [Piji](https://github.com/goodspb/piji)：Piji是一个终端编码代理及其底层Java库。
 
 ### LLM推理
 
@@ -5107,6 +5116,7 @@
 * [JFaiss CPU](https://github.com/raman-r-4978/JFaiss-CPU)：Faiss Java绑定。
 * [DistanceTree](https://github.com/mitre-public/dist-tree)：具有可插拔数据存储层的多维搜索树。
 * [JFaiss CPU](https://github.com/criteo/jfaiss-cpu)：Facebook Faiss的Java/JNI绑定。
+* [CUVS](https://github.com/NVIDIA/cuvs)：一个用于GPU上的向量搜索和聚类的库，由NVIDIA开源。
 
 #### 条件随机场
 
@@ -5366,6 +5376,8 @@
 * [Okaeri Pluralize](https://github.com/OkaeriPoland/okaeri-pluralize)：一个简单的复数化库，支持143种语言环境的规则。
 * [Sinhala Utils](https://github.com/bhagyas/sinhala-utils)：一个用于处理僧伽罗语字符和字符串的实用库。
 * [Flesch Kincaid](https://github.com/whelk-io/flesch-kincaid)：用于执行Flesch Kincaid可读性测试的Java开源库。
+* [Iramount](https://github.com/724/iramount)：波斯数字的数字分组和转换为正式口语格式。
+* [JavaPersianUtils.Core](https://github.com/M-Razavi/JavaPersianUtils.Core)：JavaPersianUtils.Core是一组波斯语辅助扩展方法的集合。
 
 #### 拼音库
 
@@ -5806,6 +5818,7 @@
 * [Java SSD Object Detection](https://github.com/chen0040/java-ssd-object-detection)：使用纯Java和TensorFlow进行图像SSD目标检测。
 * [ShapeLogic Scala](https://github.com/sami-badawi/shapelogic-scala)：ShapeLogic Scala是一个通用的计算机视觉库，具有跨平台的图形用户界面。
 * [PixelForce Force Open Client](https://github.com/hiforce/pixel-force-open-client)：PixelForce是HiFORCE提供的一款在线AI绘图软件，通过此客户端，你可以轻松地将你自行开发的ComfyUI与HiFORCE提供的在线绘图服务集成。
+* [Neuronix](https://github.com/liashchynskyi/neuronix)：Neuronix是一个使用GPU和卷积神经网络进行生物医学图像分类的程序模块，基于DL4J构建。
 
 #### OCR
 
@@ -5853,6 +5866,9 @@
 * [OpenOCR4J](https://github.com/jiangnanboy/openocr4j)：一个基于Java的文档解析系统，支持对图像和PDF文件进行JSON和Markdown解析。
 * [PP-OCR](https://github.com/zll-g/pp-ocr)：PP-OCRv6文字检测/识别的Java 17实现。
 * [RapidOCR4j](https://github.com/lsforge/RapidOCR4j)：纯Java实现的多平台OCR引擎，RapidOCR的Java移植版。
+* [WeChat OCR Java](https://github.com/uuuu233/wechat-ocr-java)：使用WeChat的OCR插件。
+* [OcrLite](https://github.com/greycode/ocrlite)：本项目是对PaddleOCR的一个简单封装。
+* [Score Reader](https://github.com/Luckolite/Score-Reader)：使用离线光学音乐识别(OMR)将乐谱图像和扫描的PDF转换为MusicXML、MIDI、JSON、MP3和雕刻PDF。
 
 #### 人脸识别
 
@@ -5956,6 +5972,7 @@
 * [Volcengine TTS Spring Boot Starter](https://github.com/pig-mesh/volcengine-tts-spring-boot-starter)：Volcengine TTS Spring Boot Starter是一个用于简化火山引擎语音合成服务集成的Spring Boot Starter。
 * [Java Google Translate Text To Speech](https://github.com/jrichardsz/lib-java-google-translate-text-to-speech)：这是一个非官方的API，它用Java实现了Google Translate的主要功能。
 * [TTS Java](https://github.com/jsbxyyx/tts_java)：微软文本转语音工具。
+* [Edge TTS Java](https://github.com/Wuqiyang312/Edge-TTS-Java)：可以快速调用Edge TTS接口。
 
 ## 数据科学
 
@@ -6125,6 +6142,7 @@
 * [VisionForge](https://github.com/SciProgCentre/visionforge)：VisionForge用于各种科学应用中的可视化，由莫斯科物理技术学院开源。
 * [Glimpse](https://github.com/metsci/glimpse)：Glimpse是一个用于构建动态、交互式Java应用程序以可视化大数据的库。
 * [BigPicture](https://github.com/jzy3d/bigpicture)：该库的目标是提供与大数据工具的连接器，以便利用OpenGL渲染轻松地在2D或3D图表中渲染大型散点图、线条和曲面。
+* [TimeBench](https://github.com/ieg-vienna/TimeBench)：TimeBench是一个灵活、易用且可重用的Java软件库，它为可视化分析中的时间相关数据提供基础数据结构和算法，由维也纳工业大学开源。
 
 #### 数据图表
 
@@ -6637,6 +6655,7 @@
 * [Netty WebSocket Boot Starter](https://github.com/avidbyte/netty-websocket-boot-starter)：Netty WebSocket Boot Starter是一个轻量级、高性能的基于Netty的WebSocket框架。
 * [STOMP Auth Client](https://github.com/kguzek/stomp-auth-client)：一个支持HTTP身份验证的Java STOMP WebSocket客户端。
 * [Classy Socket](https://github.com/Anubis-IV/classy-socket)：一个轻量级、面向消息的Spring Boot WebSocket框架。
+* [SignalR Klient](https://github.com/Alimmzdev/SignalR-Klient)：一个使用Ktor和协程构建的Kotlin多平台ASP.NET Core SignalR客户端。
 
 #### Socket.IO
 
@@ -6731,6 +6750,7 @@
 * [Fire-IO](https://github.com/Mindgamesnl/FireIO)：Fire-IO是一款速度极快且简单易用的跨平台网络解决方案，它允许你使用一个易于使用的Java服务器连接和管理来自多个平台的数据。
 * [UDP Wrapper](https://github.com/cipherself/udp-wrapper)：对Java UDP API进行封装，使其更加友好。
 * [CommunicationsFramework](https://github.com/keir-nellyer/CommunicationsFramework)：一个易于使用的框架，用于处理面向对象数据包的发送和接收。
+* [Netx](https://github.com/kaazing/netx)：Netx包含基于Java的TCP、HTTP和WebSocket协议的实现和扩展。
 
 #### IO_Uring
 
@@ -7495,6 +7515,7 @@
 * [Vert.x Async](https://github.com/simondean/vertx-async)：Vert.x Async是一个Vert.x模块，它为常见的异步模式提供了辅助方法。
 * [Atomic](https://github.com/catap/atomic)：面向JVM多线程环境的低延迟原子操作。
 * [Koncurrent](https://github.com/manriif/koncurrent)：Kotlin多平台线程和java.util.concurrent类，在每个目标平台上都具有相同的名称和相同的行为。
+* [Stability Utilities](https://github.com/kenwdelong/stability-utils)：这是一组实用类和库，有助于确保服务器在高负载下安全运行。
 
 #### 响应式
 
@@ -8064,6 +8085,7 @@
 * [Mutate4java](https://github.com/unclebob/mutate4java)：Mutate4java是一个独立的Java项目变异测试工具。
 * [Mutflow](https://github.com/anschnapp/mutflow)：Mutflow以极低的开销为Kotlin带来了突变测试。
 * [MetaMutator](https://github.com/SpoonLabs/metamutator)：基于变异模式/元变异体/元编程的Java变异测试引擎，由由法国国立计算机及自动化研究院开源。
+* [K-Gene](https://github.com/infinum/K-Gene)：K-Gene是一个用于Kotlin的变异测试库。
 
 #### 模糊测试
 
@@ -8465,6 +8487,7 @@
 * [MockWebServer](https://github.com/candrews/mockwebserver)：用于测试HTTP和HTTPS客户端的库。
 * [JZONbie](https://github.com/jonnymatts/JZONbie)：JZONbie是一个轻量级的HTTP服务器，用于Mock基于JSON的API。
 * [JavaStubServer](https://github.com/tarttelin/JavaStubServer)：用于测试的HTTP服务器，对预期请求提供预设响应。
+* [Mockito REST Spring](https://github.com/skjolber/mockito-rest-spring)：该实用程序支持对使用Spring风格的REST定义的外部HTTP服务的应用程序进行高级单元测试。
 
 #### Mock库
 
@@ -8939,6 +8962,7 @@
 * [Teasy](https://github.com/WileyLabs/teasy)：Teasy是一个基于Java的测试框架，基于Selenium和TestNG构建。
 * [TestAutomationFramework](https://github.com/claremontqualitymanagement/TestAutomationFramework)：Java测试自动化框架。
 * [Daksha](https://github.com/test-mile/daksha)：Daksha是一个可重用的Java测试自动化库，主要用于TestNG。
+* [Candybean](https://github.com/sugarai-archive/candybean)：Candybean是一套促进测试自动化的组件集合。
 
 #### 自动化工具
 
@@ -9079,6 +9103,7 @@
 * [TestLogCollectors](https://github.com/haasted/TestLogCollectors)：一个用于在测试期间捕获日志语句的框架。
 * [LogRecorder](https://github.com/logrecorder/logrecorder)：JUnit5/Kotest扩展以及纯程序化方式，用于在测试中记录和断言已记录的消息。
 * [SLF4J Mock](https://github.com/s4u/slf4j-mock)：用于轻松模拟SLF4j API请求的库。
+* [JMina](https://github.com/kefirfromperm/jmina)：JMina是一个Java单元测试库，它允许你在代码中的任何位置验证日志调用参数。
 
 #### 架构测试
 
@@ -9142,6 +9167,7 @@
 * [Jexter](https://github.com/runforesight/jexter)：JVM测试框架(JUnit 4、JUnit 5等)的扩展/插件。
 * [Jersey JUnit](https://github.com/hanleyt/jersey-junit)：一个零依赖的JUnit 5扩展库，用于使用Jersey测试框架测试基于JAX-RS和Jersey的应用程序。
 * [Elara](https://github.com/atp-mipt/elara)：Elara是一个JUnit Jupiter对比测试库。
+* [SmartUnit](https://github.com/rlogiacco/SmartUnit)：SmartUnit是一个单元测试实用程序与辅助类的收集/共享库。
 
 #### 测试运行器
 
@@ -9514,8 +9540,9 @@
 * [Simple ORM](https://github.com/visallo/simple-orm)：Simple ORM是一种ORM解决方案，它使用同一套代码与SQL和大数据数据库解决方案进行交互。
 * [TypeMapper](https://github.com/danielnowak/sproc-spring-mapper)：TypeMapper是一个用于Postgres数据库的小型Java OR映射器。
 * [Active ORM](https://github.com/andreacivita/active-orm)：Active ORM是一个轻量级的Java开发ORM，它允许你在Java项目中执行SQL操作。
+* [JMiniORM](https://github.com/rlemaigre/JMiniORM)：JMiniORM是一个轻量级的Java ORM和数据库实用程序。
 
-#### JDBC框架
+#### JDBC库
 
 * [Jakarta Persistence](https://github.com/jakartaee/persistence)：Jakarta Persistence定义了Java环境中持久化管理和对象/关系映射的行业标准。
 * [Spring JDBC](https://github.com/spring-projects/spring-framework)：Spring JDBC是Spring框架提供的一个基于JDBC之上的用于操作关系型数据库的模块。
@@ -9627,8 +9654,11 @@
 * [Feather](https://github.com/Rainnny7/Feather)：Feather是一个高效轻量的数据库库。
 * [Jkami](https://github.com/lftao/jkami)：Jkami是对JDBC轻量级的封装。
 * [Jaqy](https://github.com/Teradata/jaqy)：Jaqy是一个通用的JDBC客户端。
+* [JDBCUtils](https://github.com/tokuhirom/jdbcutils)：这是一个用于JDBC的小型实用库。
+* [Fun JDBC](https://github.com/nwillc/fun-jdbc)：使用JDK 8+特性(Stream、Lambda、非受检异常等)的Java JDBC实用程序代码来减少JDBC样板代码。
+* [JDBC Utils](https://github.com/predatorray/jdbc-utils)：JDBC Utils是一个简单的JDBC API实用程序集合，它简化了原生JDBC的使用。
 
-#### DAO框架
+#### DAO库
 
 * [DAL](https://github.com/ctripcorp/dal)：DAL是携程框架部开发的数据库访问框架，支持流行的分库分表操作。
 * [Doma](https://github.com/domaframework/doma)：Doma是适用于Java 8+的面向DAO的数据库映射框架，由Seasar基金会开源。
@@ -10129,6 +10159,7 @@
 * [Taos DataSource Spring Boot Starter](https://github.com/sudo168/taos-datasource-springboot-starter)：TDEngine时序数据库连接池。
 * [Proxool](https://github.com/chain-react/proxool-on-jdk23)：一个JDBC数据库连接池的封装。
 * [DBPool](https://github.com/gwinstanley/DBPool)：一个基于Java的数据库连接池实用程序，支持基于时间的空闲超时、语句缓存、连接验证，并可通过池管理器轻松配置。
+* [NanoPool](https://github.com/chrisvest/nanopool)：NanoPool是一个轻量级且高度可扩展的JDBC2连接池。
 
 #### 数据库迁移
 
@@ -10179,6 +10210,7 @@
 * [Mintleaf](https://github.com/qamatic/mintleaf)：Mintleaf是一款轻量级框架工具，可帮助你尽可能轻松地推进ETL作业、持续集成/持续交付模型的数据库开发。
 * [Actual Schema](https://github.com/YRashid/actual-schema)：Actual Schema会生成Liquibase迁移最终生成的PostgreSQL DDL。
 * [SQL Delta Maven Plugin](https://github.com/Vavaste/sql-delta-maven-plugin)：一个轻量级的Maven插件，用于为任何数据库迁移工具生成SQL迁移文件。
+* [TryMigrate](https://github.com/bekoenig/trymigrate)：TryMigrate是一个数据库迁移的TDD沙箱。
 
 #### 数据源增强
 
@@ -10414,6 +10446,7 @@
 * [AtlasRedisAPI](https://github.com/Swofty-Developments/AtlasRedisAPI)：基于Jedis的超高速多用途Redis API，由Atlas Network使用和维护。
 * [JRediSearch Spring Boot Starter](https://github.com/rnbWarden/jredisearch-spring-boot-starter)：该库提供了一个用于处理JRediSearch客户端和索引的设置和配置的Spring Boot Starter。
 * [Sider](https://github.com/battledash/Sider)：基于Jedis构建的Redis工具，用于轻松存储Map和发布/订阅。
+* [Pyrite](https://github.com/SammySergi/Pyrite)：一个简单的实用程序，用于简化将Redis集成到Java应用程序的过程。
 
 #### MongoDB库/工具
 
@@ -11868,6 +11901,8 @@
 * [jOlm](https://github.com/brevilo/jolm)：jOlm为Matrix使用的Olm加密库的C-API提供Java绑定。
 * [Wipher](https://github.com/wisterk/wipher)：适用于Java 21+的轻量级端到端加密库。
 * [Signet](https://github.com/exploit-org/signet)：多链Java加密库。
+* [ZKKrypto](https://github.com/ing-bank/zkkrypto)：零知识证明(ZKP)相关密码学原语集合，由ING银行开源。
+* [Crypto Utility](https://github.com/czetsuyatech/crypto-util)：该项目包含加密和解密实用程序类，支持AES和RSA算法。
 
 #### 密码库
 
@@ -12008,6 +12043,7 @@
 * [Hiero Cryptography](https://github.com/hiero-ledger/hiero-cryptography)：Hedera Cryptography是Hedera区块链平台的密码学库集合。
 * [JPBC FAME](https://github.com/chrizchow/JPBC-FAME)：JPBC中的快速基于属性的消息加密方案。
 * [QoreChain PQC](https://github.com/qorechain/qorechain-pqc)：QoreChain的后量子密码学。
+* [OptimizedJCAlgs](https://github.com/crocs-muni/OptimizedJCAlgs)：开源JavaCard加密算法集合，针对内存和速度进行了优化，并尽可能采用统一接口。
 
 #### 接口加密
 
@@ -12059,6 +12095,7 @@
 * [Obfuscation Jackson Databind](https://github.com/robtimus/obfuscation-jackson-databind)：提供对使用Jackson进行混淆值序列化和反序列化的支持。
 * [Encrypt Spring Boot Starter](https://github.com/longfa0130/encrypt-spring-boot-starter)：基于Spring Boot的加密解密框架。
 * [Obfuscation Spring](https://github.com/robtimus/obfuscation-spring)：提供Spring和Spring Boot混淆支持。
+* [Jackson Crypto](https://github.com/meltmedia/jackson-crypto)：Jackson的加密工具。
 
 #### 字段脱敏
 
@@ -12901,6 +12938,49 @@
 * [Util](https://github.com/aikar/util)：一系列Java类和工具。
 * [Common4j](https://github.com/aofeng/common4j)：一些通用的类集合。
 * [EazyJava](https://github.com/dvchinx/EazyJava)：一个功能强大的Java库，它添加和简化了方法，使Java更容易使用。
+* [Toolbox](https://github.com/HanSolo/toolbox)：Toolbox包含各种有用的类和方法。
+* [Kotlin Tools](https://github.com/tomtom-international/kotlin-tools)：这个类库包含许多在Kotlin编程中非常有用的工具。
+* [Hklib](https://github.com/theKayani/hklib)：一些实用类和功能的集合。
+* [Easy Tools](https://github.com/zhaoligang594/easy-tools-all)：Java平台工具集。
+* [DFXEngine](https://github.com/melodicore/dfxengine)：DFXEngine是一套Java库，主要面向中小型游戏开发。
+* [Gutil](https://github.com/bsommerfeld/gutil)：一套功能全面的工具集。
+* [Jems](https://github.com/dmfs/jems)：Java实用工具的集合。
+* [KUtil](https://github.com/yizems/KUtil)：kotlin便捷方法合集。
+* [Kutils](https://github.com/holgerbrandl/kutils)：一些随机的Kotlin工具集。
+* [Java Utils](https://github.com/rovats/java-utils)：一系列实用的Java工具。
+* [A-Foundation](https://github.com/arnohaase/a-foundation)：A-Foundation库是一系列实用工具类的集合。
+* [Cp Common Utils](https://github.com/mhgrove/cp-common-utils)：这是一系列用于执行各种常见任务的基本实用类。
+* [Shuriken](https://github.com/mikroskeem/Shuriken)：Java实用程序集合。
+* [Qiuyj Code](https://github.com/qiuyuanjun/qiuyj-code)：个人工具集合。
+* [Utils](https://github.com/maxbrito/utils)：一组用于处理文件、字符串和日常编码活动的Java例程。
+* [Utilities](https://github.com/Year4000/Utilities)：Utilities是一系列API的集合，旨在让编码更快更简单。
+* [Java Utility Classes](https://github.com/RKumsher/utils)：Java实用类库。
+* [Service Utils](https://github.com/oharaandrew314/service-utils)：Kotlin微服务的实用工具。
+* [CUTILS](https://github.com/e7raem/cutils)：这是一个包含多个实用类的软件包。
+* [Dorkbox Utilities](https://github.com/dorkbox/Utilities)：Dorkbox通用工具库。
+* [Rama Helpers](https://github.com/redplanetlabs/rama-helpers)：用于开发Rama模块的实用程序。
+* [Carbyne Stack Common](https://github.com/carbynestack/common)：该库为所有Carbyne Stack服务、客户端和其他组件提供了一组共享类型和测试工具。
+* [Javaxsx](https://github.com/xiaoshenxian/javaxsx)：Java中一些简单轻量级的工具和实用程序。
+* [Java Scala Util](https://github.com/pnerg/java-scala-util)：Scala中一些核心实用程序的Java实现。
+* [Spring Boot Advance](https://github.com/MistraR/springboot-advance)：Spring Boot高级工程工具包，用于中间件集成和常用实用程序。
+* [JButler](https://github.com/dwws-ufes/jbutler)：JButler是一套面向Java EE标准技术栈的实用类与小框架集合。
+* [Bedrock](https://github.com/scravy/bedrock)：用于现代Java开发的实用工具。
+* [Mango](https://github.com/calrissian/mango)：Mango为云工具包提供通用的可重用实用程序。
+* [Ctz Utils](https://github.com/alx3apps/ctz-utils)：各种Java实用程序类。
+* [Atbash Utils](https://github.com/atbashEE/atbash-utils)：用于Java SE、CDI、CDI-Test等的实用程序类。
+* [Kutils](https://github.com/arturbosch/kutils)：Kotlin实用工具库。
+* [jUtils](https://github.com/ISA-tools/jUtils)：一套用于Java的小型便捷通用工具集。
+* [Molindo Utils](https://github.com/molindo/molindo-utils)：Molindo项目简单的实用方法。
+* [Fructose](https://github.com/fwcd/fructose)：一个提供丰富实用工具集的通用Java库。
+* [BlueSoft Util](https://github.com/bluesoft-rnd/BlueSoft-Util)：许多BlueSoft项目中使用的简单实用程序类。
+* [Ninja Core](https://github.com/Ninja-Squad/ninja-core)：Java核心实用程序类。
+* [Java Utils](https://github.com/whummer/java-utils)：各种Java实用程序类。
+* [Coherence Tools](https://github.com/aseovic/coherence-tools)：Coherence Tools项目是Oracle Coherence内存数据网格的工具和扩展程序的集合。
+* [Utils](https://github.com/Hellblazer/Utils)：各种Java实用程序的集合。
+* [Fror Common](https://github.com/ogregoire/fror-common)：Guava不涵盖的公共程序。
+* [Utility](https://github.com/palmg/utility)：Java基本工具库。
+* [WebUtils](https://github.com/cpdomina/WebUtils)：用于Java的Web相关实用程序。
+* [Taciturn](https://github.com/timothymdavis/taciturn)：一个上下文相关的Java实用程序库，旨在增强内置对象，例如Integer、Short、Long、Float、Double、HashSet、ArrayList、Arrays等。
 
 ## 集合库
 
@@ -12976,6 +13056,18 @@
 * [VCollections](http://github.com/miho/VCollections)：VCollections是一个轻量级可观测集合库。
 * [Redis Collections](https://github.com/otaviojava/redis-collections)：基于java.util.Collection和java.util.Map的集合，使用Redis来保存信息。
 * [Data Store](https://github.com/jparams/data-store)：Data Store是一个功能齐全的索引式Java集合，能够实现超快的数据查找。
+* [RubyCollect4j](https://github.com/wnameless/rubycollect4j)：RubyCollect4j实现了Ruby数组、哈希、集合、枚举、枚举器、范围和字符串的所有方法。
+* [Collider](https://github.com/rschmitt/collider)：Collider是一个轻量级的库，它为Java提供不可变的持久化集合。
+* [UniJ](https://github.com/tlinkowski/UniJ)：JDK 9+ API的通用门面，专注于集合工厂方法。
+* [SmallCollections](https://github.com/Zteve/SmallCollections)：内存和GC便宜集合。
+* [FSet Java](https://github.com/slburson/fset-java)：这是FSet函数式集合库的Java实现。
+* [LambdaOmega](https://github.com/codebulb/LambdaOmega)：一个简单的包装API，使Java集合、Lambda表达式和CompletableFuture的使用更加简单、简洁和愉快。
+* [JHuge](https://github.com/eobermuhlner/jhuge)：JHuge提供了几个遵循Java Collection API的集合，但将数据存储在Java堆之外的外部存储器中。
+* [Accumulo Collections](https://github.com/Isentrope1/accumulo-collections)：Accumulo Collections是Isentropy开发的一个轻量级库，它将Accumulo的许多强大的分布式特性封装在熟悉的Java Collections接口中，从而大大简化了快速NoSQL应用程序的开发。
+* [PowerCollections](https://github.com/Poweranimal/PowerCollections)：PowerCollections是一个包含一系列实用集合、Map、List和Map的库。
+* [Cow Collections](https://github.com/grignaak/cow-collections)：JVM上高效的写时复制集合。
+* [BooleanCollection](https://github.com/starobot/BooleanCollection)：一套用于日常任务的实用布尔对象/包装器集合。
+* [CollectionHelper](https://github.com/simonpercic/CollectionHelper)：一组静态实用方法，用于简化Java集合的筛选和查询。
 
 ## 数组库
 
@@ -13130,6 +13222,7 @@
 * [Primitive](https://github.com/mintern-java/primitive)：Primitive提供与基本类型相关的功能的实用方法，包括基于自定义比较器的排序和搜索。
 * [Java Primitive Specializations Generator](https://github.com/TimeAndSpaceIO/java-primitive-specializations-generator)：JPSG是一个模板处理器，其主要目标是生成专门针对任何Java基本类型和对象类型的代码。
 * [JNumbers](https://github.com/bourgesl/jnumbers)：Java快速数字解析和格式化。
+* [Kotlin Unsigned JVM](https://github.com/mvysny/kotlin-unsigned-jvm)：Kotlin/JVM中用于处理无符号值的实用工具。
 
 ## 字符串库
 
@@ -13143,6 +13236,7 @@
 * [String Pipelines](https://github.com/Veldin/string-pipelines)：一个小型Java字符串实用工具库，允许你构建可重用和可测试的字符串处理流程。
 * [Placeholder4j](https://github.com/luiz-otavio/placeholder4j)：Placeholder4j是一个轻量级Java库，用于在字符串中替换多个占位符。
 * [String Tools](https://github.com/rolandhe/string-tools)：Java字符串处理工具集。
+* [String Transformers](https://github.com/RBGKew/String-Transformers)：一系列适用于OpenRefine的Java字符串转换器。
 
 ## 内存库
 
@@ -13195,6 +13289,7 @@
 * [JVM Shared Memory](https://github.com/magneticflux-/jvm-shared-memory)：JVM中的共享内存访问。
 * [SNMM](https://github.com/cat-ai/snmm)：SNMM是一个允许使用Scala对象操作堆外内存的库。
 * [Kool](https://github.com/kotlin-graphics/kool)：Kool是一个小型实用工具库，主要面向Kotlin/Java原生内存操作。
+* [Kmem](https://github.com/soywiz-archive/kmem)：该库提供了用于内存处理、位操作以及类似于JS类型化数组的数组和缓冲区的扩展方法和属性。
 
 ## Unsafe
 
@@ -13223,9 +13318,7 @@
 * [JNR Posix](https://github.com/jnr/jnr-posix)：JNR Posix是一个轻量级跨平台的Java POSIX仿真层。
 * [Jaydio](https://github.com/smacke/jaydio)：Jaydio是一个Java库，可让程序员更好地控制文件I/O，部分方法是绕过操作系统缓冲区高速缓存。
 * [PerfIO](https://github.com/szeiger/perfio)：PerfIO为二进制和文本数据提供缓冲流式I/O抽象。
-* [Chronicle Bytes](https://github.com/OpenHFT/Chronicle-Bytes)：Chronicle Bytes的用途与Java的NIO ByteBuffer类似，但具有一些附加功能。
 * [Byte Streams](https://github.com/clj-commons/byte-streams)：Byte Streams是一个Clojure库，它充当Java中各种字节流表示形式之间的罗塞塔石碑。
-* [Buffer](https://github.com/DitchOoM/buffer)：Buffer提供了一个ReadBuffer/WriteBuffer API，该API可以委托给平台原生类型。
 * [Kdio](https://github.com/lexburner/kdio)：一个使用非常简单的Java Direct IO框架。
 * [FastJavaIO](https://github.com/williamfiset/FastJavaIO)：非常快的Java输入读取器。
 * [Rsync4j](https://github.com/fracpete/rsync4j)：适用于Linux、OSX和Windows的rsync的简单Java包装器。
@@ -13259,14 +13352,10 @@
 * [Resource Loader](https://github.com/terl/resource-loader)：Resource Loader提供了加载资源文件的功能，无论你是从JAR文件内部还是外部加载资源文件。
 * [Endians](https://github.com/KotlinCrypto/endians)：Endians是一个提供位逻辑操作工具的Kotlin多平台库。
 * [Binom IO](https://github.com/caffeine-mgn/pw.binom.io)：Kotlin IO库。
-* [ByteBuffer](https://github.com/geoffsalmon/bytebuffer)：用于打包和解包二进制数据的库。
 * [Clj Mmap](https://github.com/thebusby/clj-mmap)：一个Clojure库，旨在让你能够通过Java的NIO轻松地映射文件，并处理大于2GB的文件。
 * [OpenHFT Posix](https://github.com/OpenHFT/Posix)：OpenHFT Posix模块是一个零垃圾回收、低延迟的Java门面，它基于POSIX/Linux系统调用的一个可移植子集，并提供回退到JNR、JNA或原始/反射变体的功能。
-* [Octet](https://github.com/funcool/octet)：Octet是一个用于处理字节缓冲区的Clojure库。
 * [Native File I/O](https://github.com/Archinamon/native-file-io)：基于Posix API的Kotlin/Native文件I/O库。
-* [Netty Incubator Buffer API](https://github.com/netty/netty-incubator-buffer-api)：Netty中新提出的缓冲区API。
 * [Ktor IO](https://github.com/ktorio/ktor-io)：用Kotlin编写、使用kotlinx.coroutines库的用于操作网络和文件的I/O原语集合
-* [Fast Byte Buffer](https://github.com/rxin/fast-byte-buffer)：ByteBuffer工具，使用Unsafe实现快速读取。
 * [Scala IO](https://github.com/jesseeichar/scala-io)：该项目的目标是为Scala创建一个输入/输出和文件系统访问API。
 * [IoStream](https://github.com/fralalonde/iostream)：Java IO流处理糖库。
 * [Okio Extras](https://github.com/saveourtool/okio-extras)：Okio的一组扩展程序。
@@ -13276,6 +13365,18 @@
 * [IOUtils](https://github.com/antkorwin/ioutils)：Spring框架中用于处理MultipartFile和临时文件的实用工具。
 * [Fluxo IO](https://github.com/fluxo-kt/fluxo-io)：Fluxo为Kotlin Multiplatform提供了I/O功能，包括具有多种实现的只读随机数据访问接口等等。
 * [Cotta](https://github.com/wolfdancer/cotta)：一个轻量级的文件I/O库，旨在简化Java文件I/O相关API的使用并提高可测试性。
+* [Java 7 FS More](https://github.com/fge/java7-fs-more)：一组用于java.nio.file的实用方法。
+
+## 缓冲区
+
+* [Buffer](https://github.com/DitchOoM/buffer)：Buffer提供了一个ReadBuffer/WriteBuffer API，该API可以委托给平台原生类型。
+* [Buffer Trigger](https://github.com/PhantomThief/buffer-trigger)：一个带有可自定义数据触发器的本地数据缓冲区。
+* [Netty Incubator Buffer API](https://github.com/netty/netty-incubator-buffer-api)：Netty中新提出的缓冲区API。
+* [Fast Byte Buffer](https://github.com/rxin/fast-byte-buffer)：ByteBuffer工具，使用Unsafe实现快速读取。
+* [ByteBuffer](https://github.com/geoffsalmon/bytebuffer)：用于打包和解包二进制数据的库。
+* [BitBuffer](https://github.com/magik6k/BitBuffer)：Java高级BitBuffer工具。
+* [Chronicle Bytes](https://github.com/OpenHFT/Chronicle-Bytes)：Chronicle Bytes的用途与Java的NIO ByteBuffer类似，但具有一些附加功能。
+* [Octet](https://github.com/funcool/octet)：Octet是一个用于处理字节缓冲区的Clojure库。
 
 ## 文件监听
 
@@ -13320,6 +13421,7 @@
 * [Java Type Conversion](https://github.com/toddfast/typeconverter)：Java Type Conversion提供了一种通用、可扩展且强大的机制，用于将Java对象转换为其他类型。
 * [Romannumerals4j](https://github.com/fracpete/romannumerals4j)：一个用于格式化和解析罗马数字的小型Java库。
 * [Variance](https://github.com/tim-group/variance)：Variance的目标是提供一个通用、可定制接线的接线盒，用于Java类型之间的转换。
+* [TypeConverter](https://github.com/jsolve/type-converter)：TypeConverter是一个实用工具类，它使类型转换变得非常简单。
 
 ## 校验库
 
@@ -13441,6 +13543,12 @@
 * [Mikilin](https://github.com/simonalong/Mikilin)：该框架是对象的属性核查框架。
 * [ASMValidator](https://github.com/bingoohuang/asmvalidator)：基于ASM的Java Bean验证器。
 * [Alita Validator](https://github.com/KeRan213539/alita-validator)：Alita Validator是一个验证器组件。
+* [KValidator](https://github.com/Marifeta/kvalidator)：Kotlin JSON序列化验证器。
+* [Java 8 Validator](https://github.com/shreyasht/java8-validator)：Java 8 Validator是一个使用Java 8特性编写的简洁验证器。
+* [JVMS](https://github.com/Petrakus/JVMS)：用于构建强类型验证的Java框架。
+* [Kaptan](https://github.com/burakim/Kaptan-Field-Checker)：Kaptan是一个Java库，用于检查类字段的输入是否正确。
+* [Kamikazbee](https://github.com/kamikazbee/kamikazbee)：Kamikazbee是一个Java 8库，它的用途是验证Java对象。
+* [Password Validation](https://github.com/ankurpathak/password-validation)：用于Bean Validation API的密码验证Java库。
 
 ## Bean映射&复制
 
@@ -13518,6 +13626,7 @@
 * [DAMapping](https://github.com/lesaint/damapping)：DAMapping框架是DAMapping Bean映射栈的一个组件，旨在帮助开发者把Bean映射代码组织为专门的类。
 * [Blend](https://github.com/blend-io/blend)：Blend是一个无代码对象映射框架，支持JSON到JSON的转换。
 * [MorphiX](https://github.com/raduking/morphix)：一个公开通用Java实用程序和反射方法的库，以及一个用于将源对象转换为目标对象的包。
+* [Morphling](https://github.com/KeroZhai/morphling)：一个简单的JavaBean复制工具。
 
 ## 对象比较
 
@@ -13802,6 +13911,7 @@
 * [Aspecio](https://github.com/primeval-io/aspecio)：Aspecio是一个微框架，它为OSGi R6提供AOP代理。
 * [AOP Alliance](https://github.com/hoverruan/aopalliance)：AOP Alliance旨在确保Java/J2EE AOP实现之间的互操作性。
 * [FuncWraps](https://github.com/eshizhan/funcwraps)：FuncWraps使用Javassist在构建后处理类文件，它会在原始方法上添加一个带有注解的包装方法。
+* [ProxyToys](https://github.com/proxytoys/proxytoys)：适用于Java的实用代理工具合集。
 
 ## 缓存库
 
@@ -13846,7 +13956,6 @@
 * [Ballerina Cache](https://github.com/ballerina-platform/module-ballerina-cache)：Ballerina Cache提供内存缓存API，它使用半持久化的键值映射。
 * [Kotlin Cacheable](https://github.com/mori-atsushi/kotlin-cacheable)：Kotlin Cacheable是适用于Kotlin Multiplatform的基于注解的缓存库。
 * [KakaCache](https://github.com/LittleFriendsGroup/KakaCache)：KakaCache是一个专用于解决Android中网络请求及图片加载的缓存处理框架。
-* [Buffer Trigger](https://github.com/PhantomThief/buffer-trigger)：一个带有可自定义数据触发器的本地数据缓冲区。
 * [HuanCun](https://github.com/OpenXiangShan/HuanCun)：开源高性能无阻塞缓存，中科院开发。
 * [Carbonite](https://github.com/eveliotc/carbonite)：一个简单、基于内存且持久化的Android对象缓存。
 * [CacheManage](https://github.com/ronghao/CacheManage)：Android缓存管理器，分为内存缓存和文件缓存两种。
@@ -14007,6 +14116,7 @@
 * [Mache](https://github.com/Excelian/Mache)：一个具有事件处理和其他功能的近端NoSQL缓存。
 * [CDC](https://github.com/webdetails/cdc)：CDC代表社区分布式缓存，它基于Hazelcast，为CDA和Mondrian提供高性能、可扩展的分布式内存集群缓存。
 * [Quarkus RedisJCache](https://github.com/fabiojose/quarkus-redisjcache)：使用Redis和JCache实现分布式缓存。
+* [Polar Bear Cache](https://github.com/babyblue94520/polar-bear-cache)：从本地缓存读取数据，并在服务实例间广播缓存失效事件，以减少远程缓存查找、网络I/O和对象重建的成本。
 
 #### 键值存储
 
@@ -14930,6 +15040,7 @@
 * [ZSON](https://github.com/Nolij/ZSON)：一个适用于Java 8的小型JSON5解析库，注重简洁性和最小化体积。
 * [AmarokJsonForJava](https://github.com/AmarokIce/AmarokJsonForJava)：轻量且强大的Java实现的JSON解析库。
 * [Oda](https://github.com/mastership980/Oda)：用于Clojure的快速JSON解析器/写入器，零依赖，支持SWAR/SIMD加速，兼容JDK 25及以上版本。
+* [Yippee Ki JSON](https://github.com/nagyesta/yippee-ki-json)：Yippee Ki JSON是一个完美的库，适合那些需要编写JSON文档操作脚本以消除缓慢且容易出错的操作的铁杆CLI用户。
 
 #### JSON库
 
@@ -15020,6 +15131,7 @@
 * [POJOEditor](https://github.com/mochi-c/POJOEditor)：POJOEditor可以根据POJO的类信息自动生成JSON Schema。
 * [Micronaut JSON Schema](https://github.com/micronaut-projects/micronaut-json-schema)：Micronaut JSON Schema增加了从Java类生成JSON Schema的功能。
 * [Validason](https://github.com/kyu4583/validason)：Validason是一个高性能的Java库，专门用于JSON字符串验证。
+* [JSON Schema Validator](https://github.com/EqualExperts/json-schema-validator)：一个纯Java JSON Schema验证器。
 
 #### JsonPath
 
@@ -15148,6 +15260,7 @@
 * [JSON Delta](https://github.com/mkfl3x/json-delta)：用于比较JSON对象/数组的Java库。
 * [Mediator](https://github.com/avraampiperidis/Mediator)：一个用于应用程序之间JSON框架/数据匹配的Java测试库。
 * [JSON Content Validator](https://github.com/ekino/jcv)：JCV)允许你将JSON内容与嵌入式验证进行比较。
+* [AssertJ Json](https://github.com/revinate/assertj-json)：一组用于验证JSON的AssertJ断言。
 
 #### JSON过滤
 
@@ -15363,6 +15476,7 @@
 * [Confit](https://github.com/deephacks/confit)：该项目的使命是提供一种简单且类型安全的方式来配置Java应用程序。
 * [Config Protobuf Spring Java](https://github.com/aantono/config-protobuf-spring-java)：使用Google Protocol Buffers、Spring和各种格式化程序的配置抽象框架。
 * [Sparrow YAML](https://github.com/Xiao-MoMi/sparrow-yaml)：Sparrow YAML是一个面向Java 17+的YAML配置工具库。
+* [ZCFG](https://github.com/AdamBien/zcfg)：零依赖配置实用程序。
 
 #### 分布式配置
 
@@ -15655,6 +15769,8 @@
 * [Recurring](https://github.com/logicsquad/recurring)：Recurring提供了一些接口和类，用于在Java中表示重复事件。
 * [TesseractLib](https://github.com/FLDCDE/tesseract)：TesseractLib是一个高性能的Java库，专为时间和空间数据建模而设计。
 * [Timeywimey](https://github.com/meetuparchive/timeywimey)：Timeywimey是一系列库，为JodaTime、旧版java.util.Date和Java 8 java.time类提供转换实用程序。
+* [RFC5545 Datetime](https://github.com/dmfs/rfc5545-datetime)：RFC 5545 Datetime的实现。
+* [Work Time Calculator](https://github.com/causecode/work-time-calculator)：一个实用类，用于计算两个给定日期之间的工作分钟/小时/天数，而不是简单地计算两个日期之间的差值。
 
 #### TimeAgo
 
@@ -15724,6 +15840,7 @@
 * [DateTimeTemplate](https://github.com/MarcinOrlowski/DateTimeTemplate)：DateTimeTemplate是一个灵活的日期/时间格式化库，支持占位符。
 * [Supple Date](https://github.com/dlduarte/supple-date)：用于操作、转换和格式化日期的Java库，提供流式且与类型无关的API。
 * [DateParser](https://github.com/vbhavsingh/DateParser)：快速日期识别算法。
+* [MTime](https://github.com/Mqzn/mTime)：用Java编写的简单时间实用程序。
 
 #### 假期库
 
@@ -15873,6 +15990,7 @@
 * [DSL4GeometricAlgebra](https://github.com/MobMonRob/DSL4GeometricAlgebra)：使用Java实现几何代数的DSL。
 * [KMath GSL](https://github.com/SciProgCentre/kmath-gsl)：KMath扩展程序，添加了基于GNU科学计算库的线性代数实现，由莫斯科物理技术学院开源。
 * [JSuperLU](https://github.com/rwl/JSuperLU)：用于求解稀疏、复杂、非对称线性方程组的多线程求解器。
+* [LinearAlgebra](https://github.com/MechDancer/linearalgebra)：Kotlin线性代数库。
 
 #### 矩阵
 
@@ -15909,6 +16027,7 @@
 * [QuadMatrix](https://github.com/m-vokhm/QuadMatrix)：QuadMatrix是一个简单的矩阵计算库，用于对实数方阵进行矩阵运算。
 * [Lattices](https://github.com/jenetics/lattices)：用于多维数据结构和矩阵的库。
 * [Matr](https://github.com/dieproht/matr)：Matr旨在将安全性、灵活性和简易性结合起来，用于矩阵计算。
+* [JCuda Matrix Utils](https://github.com/jcuda/jcuda-matrix-utils)：JCuda中用于稠密矩阵和稀疏矩阵的实用类。
 
 #### 多维数组
 
@@ -16169,6 +16288,8 @@
 * [SSH Client Pool](https://github.com/woostju/ssh-client-pool)：使用SSHJ、Apache Commons Pool2和ExpectIt实现的SSH客户端对象池的Java版本。
 * [KBOP](https://github.com/gondor/kbop)：KBOP是一个轻量级键控对象池，支持单键到单对象池或单键到多对象池。
 * [APool](https://github.com/adohe-zz/APool)：Web服务异步对象池实现。
+* [Lease Pool](https://github.com/Yevhen-Bozhenko/lease-pool)：这是一个小巧、无依赖的Java库，用于将有限的共享资源池分配给并行工作进程。
+* [Easy Pool](https://github.com/ova2/easy-pool)：简单轻量级的池实现。
 
 ## 数据字典
 
@@ -18073,6 +18194,7 @@
 * [Joutable](https://github.com/cwjcsu/joutable)：一个格式美观、可在控制台打印的Java表格。
 * [PrettyTable4J](https://github.com/sarojaba/prettytable4j)：PrettyTable4J是一个基于命令行界面的表格打印库，用于在控制台上打印表格。
 * [Mjaron Etudes Java](https://github.com/mjfryc/mjaron-etudes-java)：一个独立的库，用于将Java对象列表打印为Markdown、CSV或HTML格式的表格。
+* [Java Console Table](https://github.com/JohnCSinclair-com/java-console-table)：一个Java工具，用于将表格的行格式化为字符串，以便在控制台上打印。
 
 #### 进度条
 
@@ -18358,6 +18480,9 @@
 * [ChkStreams](https://github.com/google/chkstream)：ChkStreams为Java 8 Stream API添加了对受检异常的支持。
 * [Streams](https://github.com/SamirTalwar/Streams)：Stream旨在通过提供Haskell风格的面向对象功能，让编程变得更加轻松。
 * [Pagination Stream](https://github.com/mattsibs/pagination-stream)：Java 8延迟流，用于分页结果集。
+* [Purify4J](https://github.com/geekonjava/Purify4J)：Purify4J是一个用于在Java中流式地过滤、映射、排序集合的轻量级库。
+* [JOQuery](https://github.com/Adipa-G/joquery)：JOQuery允许你对Java集合使用SQL风格的查询。
+* [Streamemo](https://github.com/javasync/streamemo)：Java Streams的记忆化实用方法。
 
 #### Lambda扩展
 
@@ -18618,6 +18743,7 @@
 * [MIPAMS JPEG Systems Reference Software](https://github.com/nickft/mipams-jpeg-systems)：实现JPEG通用元数据盒格式(JUMBF)数据模型的Java库。
 * [ImgLib2 Algorithm](https://github.com/imglib/imglib2-algorithm)：ImgLib2的图像处理算法。
 * [MozJpeg4J](https://github.com/dviktorov/mozjpeg4j)：MozJpeg的Java封装和嵌入式编译库。
+* [IJ BAR](https://github.com/tferr/Scripts)：IJ BAR是ImageJ的广泛适用例程集合。
 
 #### 图像元数据
 
@@ -18680,6 +18806,7 @@
 * [Turtle](https://github.com/rm-hull/turtle)：一个轻量级的Clojure和ClojureScript海龟图形库。
 * [ImageTracerJava](https://github.com/xuegao-tzx/ImageTracerJava)：一个可以把PNG等图片转SVG的开源Java库。
 * [SimpleIcons4J](https://github.com/silentsoft/simpleicons4j)：SimpleIcons4J是Simple Icons JavaScript库的Java实现。
+* [Sketch2SVG](https://github.com/Furkan5E/Sketch2SVG)：一个轻量级、零依赖的Java矢量图形引擎和CLI工具，可将几何草图脚本转换为符合标准的可缩放矢量图形。
 
 #### GIF库
 
@@ -19287,6 +19414,7 @@
 * [FastCDC Java](https://github.com/Farley-Chen/fastcdc-java)：FastCDC算法的Java实现。
 * [Jopfli](https://github.com/wotifgroup/jopfli)：Zopfli Java原生绑定。
 * [REST Compress](https://github.com/svanoort/rest-compress)：RestEasy的快速HTTP压缩。
+* [Simple Trajectory Compressor](https://github.com/guanhonly/simple-trajectory-compressor)：用Java实现的简单折线编码算法。
 
 #### 文件压缩
 
@@ -19791,7 +19919,7 @@
 * [EasyExcel](https://gitee.com/782560705/easyexcel)：该项目实现了列表数据的导入、分页列表导出，支持自定义格式。
 * [Mofum Msdom](https://gitee.com/mofum/mofum-msdom)：Microsoft文档操作工具类。
 * [Naruku](https://github.com/shuangshuang-121/naruku)：Naruku是一个专门的Excel解析工具，可以快速的解析上百万条Excl数据和转换成CSV的格式。
-* [Excelr](https://github.com/enderim-archive/excelr)：Java中的基本实用程序，可读取XLSX、XLS和CSV文件并将Excel行转换为Java对象。
+* [Excelr](https://github.com/enderim/excelr)：Java中的基本实用程序，可读取XLSX、XLS和CSV文件并将Excel行转换为Java对象。
 * [Spreadsheet Builder](https://github.com/dsl-builders/spreadsheet)：Spreadsheet Builder提供了一种便捷的方式来创建MS Excel OfficeOpenXML文档(XSLX)，不仅关注内容方面，还关注轻松的样式设置。
 * [ExcelUtils](https://github.com/xyz0101/excelutils)：一个通用的Excel导入导出工具。
 * [XLS Test](https://github.com/codeborne/xls-test)：Excel测试库。
@@ -20147,6 +20275,8 @@
 * [SimpleXMLParser](https://github.com/vmalikov/simpleXMLParser)：SimpleXMLParser是一个用Kotlin语言编写的库，可用于将XML转换为Java/Kotlin对象表示形式。
 * [KotlinXMLParser](https://github.com/kongsin/KotlinXMLParser)：KotlinXMLParser是一个用于将XML映射到对象或将对象转换为XML的库。
 * [Jxydiff](https://github.com/tanob/jxydiff)：一个用于计算XML文件差异的Java库。
+* [XML Utilities](https://github.com/vashishthask/xml-utilities)：基于Java的XML相关实用程序，提供高级API，无需深入底层XML DOM操作。
+* [XML Comparator](https://github.com/lukasz-kusek/xml-comparator)：XML Comparator提供了一个用于比较XML文档的实用工具。
 
 ### HTML库
 
@@ -20402,6 +20532,7 @@
 * [Java.Blend](https://github.com/homacs/org.cakelab.blender.io)：Java.Blend提供了一个面向对象、类型安全的Java API，用于读取和/或写入Blender的.blend文件中的数据。
 * [Hsweb Printer](https://github.com/hs-web/hsweb-printer)：Hsweb Printer是一个Java库，用于模板化打印。
 * [JCHMLib](https://github.com/chimenchen/jchmlib)：JCHMLib是一个用于读取CHM文件的Java库。
+* [JFile Reader](https://github.com/jonpereiradev/jfile-reader)：该项目提供了一个易于使用且可扩展的API，用于读取、验证文件并将其解析为Java对象。
 
 ### 文件转换
 
@@ -21552,6 +21683,8 @@ Kafka库、管理系统、运维平台。
 * [Ohcount4j](https://github.com/blackducksoftware/ohcount4j)：Ohcount4j是一个Rangel/Java应用程序，用于通过检测编程语言和统计代码行数来检查源代码。
 * [Diff Check](https://github.com/yangziwen/diff-check)：基于Checkstyle、PMD和Jacoco的增量式代码分析工具。
 * [Jtcop](https://github.com/volodya-lombrozo/jtcop)：Jtcop是一个静态代码检查工具，类似于CheckStyle或PMD等工具，但更侧重于测试最佳实践。
+* [Jakiri](https://github.com/PfauLabs/jakiri)：Jakiri是一个跨模块Java静态分析/代码质量工具。
+* [Project Minerva](https://github.com/IBM-Labs/codenet-minerva-java-analyzer)：Project Minerva是一套库，用于使用AI分析Java应用程序，并提供将其重构为分区(可作为微服务的起点)的建议，由IBM开源。
 
 #### 空安全
 
@@ -22324,6 +22457,7 @@ Kafka库、管理系统、运维平台。
 * [Java Codable](https://github.com/pakistancan/java-codable)：Java Codable是一个Java Beans到Swift Codable的转换器。
 * [CodeModel](https://github.com/brianoliver/codemodel.build)：一个现代化的模块化Java框架，用于构建设计、系统和代码模型。
 * [DiffDetective](https://github.com/VariantSync/DiffDetective)：DiffDetective是一个开源的Java库，用于实现感知变异性的源代码差异分析以及软件产品线的版本历史分析。
+* [Bytespresso](https://github.com/csg-tokyo/bytespresso)：Bytespresso是一款将Java字节码翻译成C或类C语言(例如CUDA)的工具。
 
 ## 代码预处理
 
@@ -22999,6 +23133,9 @@ Kafka库、管理系统、运维平台。
 * [Spring Boot Thymeleaf Heroku Template](https://github.com/chris-bailey/spring-boot-thymeleaf-heroku-template)：Spring Boot、Thymeleaf、Heroku模板，实现快速开发。
 * [Helium Monolith](https://github.com/uncarbon-oss/helium-monolith)：基于Spring Boot 4.x、虚拟线程的单体脚手架。
 * [Wicket Web Template](https://github.com/kamranzafar/spring-jpa-wicket-bootstrap)：这是一个工作模板项目，展示了一个示例多层J2EE Web应用程序，该应用程序集成了Apache Wicket、Spring IoC、JPA/Hibernate和基于Bootstrap的前端。
+* [Microservices Maven Archetypes](https://github.com/rafabc/microservices-maven-archetypes)：Maven原型目录，用于开发微服务，简化其创建，并预配置为直接与Zuul、Eureka、Spring Boot Admin、Swagger、Zipkin和Spring Cloud Config等工具集成。
+* [Event-Driven Architecture Template](https://github.com/kamilmazurek/event-driven-architecture-template)：这是一个基于Java的微服务模板，采用Spring Boot和Kafka构建，遵循事件驱动架构(EDA)。
+* [Microservices Template](https://github.com/colinbut/microservices-template)：此仓库包含一个用于创建新微服务的框架模板。
 
 #### 脚手架
 
@@ -23559,6 +23696,11 @@ Kafka库、管理系统、运维平台。
 * [Conventions](https://github.com/conventions/core)：Conventions Framework是一套基于JSF 2.x、CDI、EJB、Primefaces和Hibernate的组件，旨在促进富Web应用程序的开发。
 * [AppRook](https://github.com/approok/AppRook)：AppRook是一个模块化的Java框架，用于构建后端服务。
 * [KastAPI](https://github.com/josedlujan/kastapi)：基于Ktor构建的Kotlin FastAPI风格框架。
+* [OpenVie](https://github.com/OpenVie/OpenVie)：OpenVie是一个用于构建、运行和扩展内部业务应用程序的开源框架。
+* [Fathom](https://github.com/gitblit/fathom)：Fathom是一个具有明确定义、模块化且可注入的基础架构，用于在JVM上构建微服务。
+* [Ktor Template](https://github.com/waterdog-oss/ktor-template)：Ktor Template是一套基于Ktor构建的实用程序，用于快速引导生产级应用程序/微服务。
+* [Corant](https://github.com/finesoft/corantce)：Corant是一个微服务开发栈。
+* [HyperIoT Framework](https://github.com/HyperIoT-Labs/HyperIoT-Framework)：HyperIoT OSGi框架的诞生是为了解决微服务快速开发的问题。
 
 #### 后台管理系统
 
@@ -24036,6 +24178,7 @@ Kafka库、管理系统、运维平台。
 * [eCommerce Application](https://github.com/ionutbalosin/ecommerce-app)：eCommerce Application是一个平台，客户可以在此查找产品、使用购物车浏览商品、结账并完成支付。
 * [ShopFlow](https://github.com/hoangtuan2k5/shopflow)：适用于小型网店的销售和库存管理系统。
 * [Micro ECommerce](https://github.com/idugalic/micro-ecommerce)：基于RESTful架构的分布式电子商务应用。
+* [EzBuy](https://github.com/hoangtien2k3/ezbuy)：EzBuy Server是一款强大、可扩展且现代化的后端解决方案，专为电子商务平台而设计。
 * [微同商城](https://gitee.com/fuyang_lipengjun/platform)：减少重复造轮子，开源微信小程序商城。
 * [智汇商城](https://gitee.com/catshen/zhsc)：智汇商城是一款持续更新得轻量级、高性能、前后端分离的电商系统。
 * [Mall](https://github.com/macrozheng/mall)：Mall项目致力于打造一个完整的电商系统，采用现阶段主流技术实现。
@@ -24778,6 +24921,7 @@ Kafka库、管理系统、运维平台。
 * [RuoyiCRM](https://github.com/jundeeliu/RuoyiCRM)：RuoyiCRM是基于若依平台二次开发的开源CRM系统。
 * [Jmix CRM](https://github.com/jmix-framework/jmix-crm)：Jmix CRM是一个使用Jmix构建的企业演示应用程序。
 * [CRM](https://github.com/AlessioFerrari8/crm)：面向意大利小型企业的开源CRM。
+* [Cat AI CRM](https://gitee.com/catcrm/aicrm)：招财猫AI CRM是一款免费的CRM客户关系管理产品，支持Docker私有化部署、云端版免费使用。
 
 #### HRM系统
 
@@ -26552,6 +26696,7 @@ Kafka库、管理系统、运维平台。
 * [AngelinaFrame](https://github.com/Strelizia02/AngelinaFrame)：基于Spring Boot的QQ机器人开发框架。
 * [ROneBot](https://github.com/RTAkland/ROneBot)：轻量级、高性能的OneBot11 Kotlin跨平台SDK。
 * [QQBot Java SDK](https://github.com/XIANLINB/qqbot-java-sdk)：QQ官方机器人Java SDK。
+* [Atri Core](https://github.com/yz-ljc/atri-core)：面向QQ机器人开发的Java开发框架。
 
 #### 微信机器人
 
@@ -27216,6 +27361,7 @@ Kafka库、管理系统、运维平台。
 * [ISO-8583](https://github.com/brandonlenz/iso-8583)：一个用于解析、构建和解释ISO-8583消息的Java库。
 * [SMS Transaction Parser](https://github.com/peteretelej/sms-transaction-parser)：Kotlin库，可将移动支付和银行短信中的交易短信解析为结构化数据。
 * [Bank SMS Ir](https://github.com/Abolfazlrwm/bank-sms-ir)：使用Python、TypeScript和Kotlin离线解析伊朗银行短信。
+* [IrBill](https://github.com/724/irbill)：伊朗纸币验证和纸币条形码解析库。
 
 #### 货币
 
@@ -27433,6 +27579,7 @@ Kafka库、管理系统、运维平台。
 * [SmartScanner MRZ Parser](https://github.com/idpass/smartscanner-mrz-parser)：解析并提取MRZ字符串中的信息。
 * [APDU Library](https://github.com/google/apdu)：一个用于实现APDU解析和序列化的Kotlin库。
 * [Remote Card](https://github.com/ph4r05/remote-card)：远程JavaCard访问库、JavaCard的REST/WebSocket API、VSmartCard软件连接器。
+* [SCUBA](https://github.com/credentials/scuba)：SCUBA是一个基于Java的框架，用于编写支持智能卡的主机应用程序。
 
 ## 物联网
 
@@ -27537,6 +27684,7 @@ Kafka库、管理系统、运维平台。
 * [Simple IoT](https://github.com/dingdaoyi/simple-iot)：Simple IoT是基于Spring Boot 4、Vue 3的单二进制物联网平台。
 * [Trusted Connector](https://github.com/Fraunhofer-AISEC/trusted-connector)：Trusted Connector是一个基于Spring Boot的工业物联网平台，由弗劳恩霍夫AISEC开发。
 * [ThingsHub](https://github.com/thingshub-io/thingshub)：ThingsHub是一个基于Java 17、Reactor Netty和Ignite进行开发的企业级物联网平台。
+* [TimeLinks](https://gitee.com/chinachentao/timelinks-community)：TimeLinks是一个功能完备、高可扩展的物联网平台，用最少的代码接入设备。
 
 #### 物联网SDK
 
@@ -27601,6 +27749,7 @@ Kafka库、管理系统、运维平台。
 * [Pool](https://github.com/jbloch/Pool)：Josh和Tim Bloch的泳池自动化系统的上层库。
 * [Xesar Connect](https://github.com/open200/xesar-connect)：Xesar Connect库是一个开源的Kotlin封装库，旨在简化MQTT通信，从而将EVVA Xesar门禁系统与其他软件应用程序无缝集成。
 * [JidouKa](https://github.com/jonathan-morton/JidouKa)：JidouKa是一个Kotlin库，用于编写智能家居自动化程序并与Home Assistant交互。
+* [JLifx](https://github.com/robvanderleek/JLifx)：Java中的LIFX控制实用程序。
 
 #### 数字孪生
 
@@ -28193,6 +28342,7 @@ Kafka库、管理系统、运维平台。
 * [SpikesLib2](https://github.com/Spikes-2212-Programming-Guild/SpikesLib2)：SpikesLib是一个扩展WPILib的库，由FRC团队Spikes#2212编写。
 * [BunyipsLib](https://github.com/Murray-Bridge-Bunyips/BunyipsLib)：一个功能强大的FTC一体化库，由Murray Bridge高中学生机器人俱乐部使用。
 * [B9](https://github.com/slipperyseal/B9)：B9是一个Java库，它为Raspberry Pi提供机器人设备支持和其他很酷的功能。
+* [TitanUtil](https://github.com/frc5431/TitanUtil)：一系列实用工具类，让机器人编程更轻松。
 
 #### 运动规划与路径生成
 
@@ -28216,6 +28366,7 @@ Kafka库、管理系统、运维平台。
 * [SwoLib](https://github.com/CshCyberhawks/SwoLib)：Team 2875 Cyberhawks转向驱动和FRC实用库。
 * [Cyan](https://github.com/bouyio/Cyan-FTC)：Cyan是一个轻量级的运动规划库，专为FIRST技术挑战赛而设计。
 * [ExcaLib](https://github.com/ExcaliburFRC/ExcaLib)：为FRC团队提供全面的WpilibJ库，提供预构建的机制、自定义转向驱动实现和高级控制系统，以加速你的机器人开发。
+* [Quail](https://github.com/Mineinjava/quail)：Quail是一个面向FRC和FTC机器人竞赛的Java驱动库。
 
 #### 计算机视觉与感知
 
@@ -28384,6 +28535,7 @@ Kafka库、管理系统、运维平台。
 * [Jaqumal](https://github.com/sdankbar/jaqumal)：Jaqumal是一个为Qt提供Java绑定的库，允许Java应用程序使用QML来创建GUI。
 * [Goldberry](https://github.com/DigitalSmile/goldberry)：Goldberry是一个用纯Java编写的桌面UI工具包。
 * [TaoKt](https://github.com/kdroidFilter/TaoKt)：TaoKt为Tao提供Kotlin多平台绑定。
+* [Fuse.Flat](https://github.com/RodrigoSantiago/Flat)：Fuse.Flat是一个用于Java上Material Design UI开发的库。
 
 #### 移动开发框架
 
@@ -28427,7 +28579,6 @@ Kafka库、管理系统、运维平台。
 * [CustomDecoratedJFrame](https://github.com/kalibetre/CustomDecoratedJFrame)：具有默认Windows标准行为的自定义装饰桌面应用程序窗口。
 * [JavaBuilders](https://github.com/jacek99/javabuilders)：JavaBuilders是一个允许开发者通过声明式配置来构建Java Swing GUI的框架。
 * [SwingExplorer](https://github.com/swingexplorer/swingexplorer)：SwingExplorer是一款用于检查Java Swing GUI的工具。
-* [IconLoader](https://github.com/bulenkov/iconloader)：支持高分辨率(Retina)图像的智能Java图标加载器。
 * [ComponentInspector](https://github.com/TangoraBox/ComponentInspector)：Java桌面(JavaFX和Swing)组件检查器。
 * [Swing FX Properties](https://github.com/parubok/swing-fx-properties)：将JavaFX属性适配到Swing中。
 * [Spring Swing](https://github.com/cosinus-code/spring-swing)：Spring Swing是一个用于构建基于Spring Boot的Swing桌面应用程序的框架。
@@ -28606,6 +28757,11 @@ Kafka库、管理系统、运维平台。
 * [Ta4jCharting](https://github.com/team172011/ta4jCharting)：一个使用Swing和JFreeChart的Ta4j简单图表应用程序。
 * [RTCharts](https://github.com/SINTEF-9012/rtcharts)：RTCharts是一个轻量级库，用于实时绘制高采样率数据。
 * [JavaPlot](https://github.com/teras/JavaPlot)：JavaPlot是一个纯Java编程接口库，用于GNUplot。
+
+#### Swing图标库
+
+* [IconLoader](https://github.com/bulenkov/iconloader)：支持高分辨率(Retina)图像的智能Java图标加载器。
+* [Layered Font Icon](https://github.com/mimoguz/layeredfonticon)：一个非常基础的Java Swing分层字体图标实用程序。
 
 #### Swing测试库
 
@@ -29373,6 +29529,7 @@ Kafka库、管理系统、运维平台。
 * [EosEngine](https://github.com/KIU-GEDGADA/EosEngine)：EosEngine是一款基于LWJGL的Java游戏引擎，由库塔伊西国际大学开源。
 * [Firefly](https://github.com/AndreasHefti/inari-firefly)：Firefly是一个顶级的Java 2D游戏引擎框架，专注于基于严格架构和设计的直观API。
 * [SC4J](https://github.com/fogofwarlabs/sc4j)：SC4J是一款用于实时战略游戏的引擎。
+* [Radium](https://github.com/LandonHarter/radium)：Radium是一个使用OpenGL和Java构建的开源游戏引擎。
 
 #### 游戏服务器
 
@@ -29532,6 +29689,7 @@ Kafka库、管理系统、运维平台。
 * [CodeDraw](https://github.com/Krassnig/CodeDraw)：CodeDraw是一款对初学者友好的绘图库，可用于创建图片、动画，甚至交互式应用程序。
 * [PostProcessingWork](https://github.com/mzhg/PostProcessingWork)：用于OpenGL的高级后处理框架。
 * [JGL](https://github.com/jjzazuet/jgl)：适用于OpenGL 3及更高版本的Java封装器。
+* [AguaEngine3D](https://github.com/Mega2223/AguaEngine3D)：AguaEngine3D是一个基于OpenGL的渲染引擎。
 
 #### 游戏开发库
 
@@ -29610,6 +29768,8 @@ Kafka库、管理系统、运维平台。
 * [Green](https://github.com/zedseven/Green)：一个游戏库，可在Processing中轻松创建2D游戏。
 * [Playdate4j](https://github.com/am1goo/playdate4j)：用于在Playdate游戏机上创建游戏的Java框架。
 * [Nicol](https://github.com/scan/Nicol)：Nicol是一个用纯Scala实现的2D游戏库。
+* [Galago2D](https://github.com/nickidebruyn/Galago2D)：Galago 2D是一组可用于在jMonkeyEngine3中开发2D游戏的类。
+* [Guacamole](https://github.com/crykn/guacamole)：一些用于LibGDX游戏的常用且非常基本的实用程序的小集合。
 
 #### 游戏API
 
@@ -30710,6 +30870,7 @@ Kafka库、管理系统、运维平台。
 * [Storage](https://github.com/IlyaLisov/storage)：一个功能全面的Java存储库，可为你的Java应用程序提供快速便捷的数据存储和访问。
 * [Remi](https://github.com/Noelware/remi)：Remi是一个基于Java 17的简单库，用于处理与不同存储提供商的存储相关通信。
 * [Tiny OSS Boot Starter](https://github.com/llllllxy/tiny-oss-boot-starter)：一个基于Amazon S3协议开发的通用对象存储操作工具包。
+* [Amphora](https://github.com/carbynestack/amphora)：Amphora是一个用于存储秘密共享数据的开源对象存储系统。
 
 ## 文件系统
 
@@ -31085,6 +31246,7 @@ Kafka库、管理系统、运维平台。
 * [SudokuGeneratorAndSolver](https://github.com/nguyennd97/SudokuGeneratorAndSolver)：这是一个用于Java的数独生成器和求解器库。
 * [OpenSkill Java](https://github.com/pocketcombats/openskill-java)：这是一个基于Java的面向对象实现的Weng-Lin排名系统，可为多人游戏提供精准的基于技能的排名。
 * [JAutomata](https://github.com/jasperhoogland/jautomata)：这是一个用于(加权)有限状态自动机的Java库。
+* [Kodvent](https://github.com/DmitryNekrasov/kodvent)：一个用于Advent of Code挑战的Kotlin多平台实用程序库，具有谜题地图网格、对任何状态的图搜索、高效的数据结构、算法和方便的扩展函数。
 
 #### 字符串算法
 
@@ -31186,6 +31348,7 @@ Kafka库、管理系统、运维平台。
 * [OpenEPCIS Event Hash Generator](https://github.com/openepcis/openepcis-event-hash-generator)：OpenEPCIS Event Hash Generator是一个为EPCIS文档中的每个事件生成稳定哈希ID的工具。
 * [CHash](https://github.com/michaelklishin/chash)：适用于Clojure的一致性哈希库。
 * [Circe](https://github.com/trevorr/circe)：Circe是一个哈希算法框架，支持运行时发现的可插拔哈希实现。
+* [HashKode](https://github.com/PvdBerg1998/HashKode)：HashKode是一个小型Kotlin哈希码实用程序，可帮助你创建简单且无错误的哈希码和相等性检查。
 
 #### 文本排序
 
@@ -31200,6 +31363,7 @@ Kafka库、管理系统、运维平台。
 * [Non Dominated Sorting](https://github.com/mbuzdalov/non-dominated-sorting)：Non Dominated Sorting包含非支配排序算法的实现以及基准测试套件。
 * [Java Nat Sort](https://github.com/gpanther/java-nat-sort)：Java实现的自然排序算法。
 * [Exmeso](https://github.com/grove/exmeso)：Exmeso是一个用Java实现外部归并排序的小库。
+* [EasySorter](https://github.com/tangaiyun/EasySorter)：一个功能强大的列表排序工具。
 
 #### 图算法
 
@@ -31232,6 +31396,7 @@ Kafka库、管理系统、运维平台。
 * [FastGraph](https://github.com/sooniln/fastgraph)：FastGraph是一个用于JVM的高性能数学图论库。
 * [Eo Graphs](https://github.com/objectionary/eo-graphs)：Java实现的一些经典的图算法。
 * [jPulseBase](https://github.com/dukduque/jPulseBase)：Pulse算法Java实现。
+* [Guava Graph Utils](https://github.com/jbduncan/guava-graph-utils)：这是一个Java库，其中包含一些用于处理Guava图的实用工具。
 
 #### 随机流算法
 
@@ -32823,6 +32988,9 @@ Kafka库、管理系统、运维平台。
 * [Regulator](https://github.com/airlift/regulator)：Regulator是一个高性能的UTF-8 Slice数据正则表达式引擎。
 * [JPR01](https://github.com/teragrep/jpr_01)：该库可用于检索输入字符串中与给定正则表达式匹配的偏移量，并且还可以检索一次匹配操作中的多个命名组。
 * [Regexp Trie](https://github.com/tokuhirom/regexp-trie)：使用Trie树从句子创建复杂的正则表达式。
+* [Regex Compressor](https://github.com/gleenn/regex_compressor)：Regex Compressor是一个Java库，旨在接收一个字符串列表，并生成一个紧凑的、与Java兼容的正则表达式，该正则表达式能够精确匹配这些字符串。
+* [Simple Regex Engine](https://github.com/aleamb/simple-regex-engine)：Simple Regex Engine是一个用Java实现的正则表达式引擎。
+* [Java Regex DSL](https://github.com/chrba/regex)：Java正则表达式DSL。
 
 #### SQL解析器
 
@@ -33484,6 +33652,7 @@ Kafka库、管理系统、运维平台。
 * [Json Schema Form](https://github.com/JsonSchema-JavaUI/sf-java-ui)：Json Schema Form是一个基于Java的库，允许开发人员使用字段注解来定义模式和表单。
 * [Inertia.js Java Adapters](https://github.com/diovamny/inertiajs-java)：基于Spring Boot和Quarkus控制器的单页Vue、React和Svelte应用。
 * [WebRex](https://github.com/eBay/WebRex)：WebRex是一款用于运行时Web资源聚合和优化的工具，由eBay开源。
+* [Rainbow REST](https://github.com/alexeytokar/rainbow-rest)：Rainbow REST是一套用于Java的Servlet HTTP过滤器。
 
 #### WebAssembly
 
