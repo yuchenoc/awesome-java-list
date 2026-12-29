@@ -7964,6 +7964,7 @@
 * [Docker Proxy JUnit Rule](https://github.com/palantir/docker-proxy-rule)：这是一个用于执行与Docker容器交互的JUnit测试的小型库，由Palantir开源。
 * [Creaper](https://github.com/wildfly-extras/creaper)：Creaper是一个小型WildFly管理库，略微侧重于测试。
 * [Testcontainers Git](https://github.com/sparsick/testcontainers-git)：该项目包含针对多个Git服务器的Testcontainers实现。
+* [Test Support Library](https://github.com/mibrahim-iti/test-support-lib)：基于Testcontainers的集成测试库，只需在测试类上添加一个注解，即可启动PostgreSQL、MySQL、Redis、Kafka、WireMock和AWS服务等容器并自动完成配置，支持Spring Boot和纯JUnit测试。
 * [Galasa](https://github.com/galasa-dev/galasa)：Galasa是一个开源的深度集成测试框架，由IBM开发。
 * [Needle4j](https://github.com/needle4j/needle4j)：Needle4j是一个轻量级框架，用于在容器外部隔离地测试Java EE组件。
 * [Ephemerals](https://github.com/LivePersonInc/ephemerals)：Ephemerals可以轻松地动态搭建测试环境，并使其随容器集群一起扩展。
