@@ -8053,7 +8053,6 @@
 * [TestFun](https://github.com/michaelyaakoby/testfun)：用于测试JEE6组件的轻量级框架。
 * [Dockerunit](https://github.com/dockerunit/dockerunit)：Dockerunit是一个可扩展的框架，用于在基于JUnit的测试套件中测试Docker化的服务/应用程序。
 * [Controller Client](https://github.com/1grzyb1/controller-client)：Controller Client是一个专为Spring Boot应用量身定制的测试库，旨在简化REST控制器的集成测试。
-* [Test Support Library](https://github.com/mibrahim-iti/test-support-lib)：该库能够启动集成测试所需的容器，将其通知给应用程序，并在测试完成后进行清理。
 * [LDAP Test Utils](https://github.com/trevershick/ldap-test-utils)：这是一个简单的库，你可以利用它轻松地为单元测试设置Unboundid的嵌入式LDAP服务器。
 
 #### 接口测试
