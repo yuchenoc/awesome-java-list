@@ -972,6 +972,7 @@
   * [List](#List)
   * [布隆过滤器](#布隆过滤器)
   * [布谷鸟过滤器](#布谷鸟过滤器)
+  * [二元决策图](#二元决策图)
 * [算法库](#算法库)
   * [字符串算法](#字符串算法)
   * [模糊匹配](#模糊匹配)
@@ -997,7 +998,7 @@
   * [PHP](#PHP)
   * [Objective-C](#Objective-C)
 * [操作系统信息](#操作系统信息)
-* [外部进程执行](#外部进程执行)
+* [进程库](#进程库)
 * [守护进程](#守护进程)
 * [COM桥](#COM桥)
 * [Windows API](#Windows-API)
@@ -1418,6 +1419,7 @@
 * [Titanite](https://github.com/jsiebens/titanite)：Titanite是一个基于Java 8的小型Web框架，其设计灵感来源于Sinatra和Finatra等框架，并运行在Netty之上。
 * [Disconnect](https://github.com/fluorumlabs/disconnect-project)：Disconnect是一个用于编写纯Java离线优先、移动端就绪应用程序的框架。
 * [Shoostr](https://suppierk.github.io/Shoostr)：Shoostr是一个基于Jetty构建的Java Web框架。
+* [Geryon](https://github.com/gabfssilva/geryon)：Geryon是一个运行在Netty 4之上的库，可帮助你在JVM中构建响应式HTTP服务。
 
 #### MVC框架
 
@@ -2035,6 +2037,9 @@
 * [Hotpotato](https://github.com/jasondevj/hotpotato)：Hotpotato是一个面向高性能和高吞吐量的Java HTTP客户端库。
 * [Generic Web API](https://github.com/timboudreau/generic-web-api)：一个用于将REST Web API定义为Java枚举并使用POJO作为参数和返回值来调用该API的库。
 * [Reqn](https://github.com/btk5h/reqn)：Reqn是一个用于Skript 2.X的HTTP请求库。
+* [HTTPClient](https://github.com/daydream123/httpclient)：这是一个基于Java HttpUrlConnection的简单库，提供类似Apache HttpClient的友好API。
+* [HTTP Interface Plugin](https://github.com/vincentnull/http-interface-plugin)：这是Spring 6 HTTP接口的增强，使得其使用更加方便。
+* [FeignX](https://github.com/OpenFeign/feignx)：FeignX是Feign的一个实验版本，它将Feign的核心概念扩展到HTTP和REST之外，包括支持池化、异步、非阻塞和响应式执行模式。
 
 ## Web服务器
 
@@ -2183,6 +2188,7 @@
 * [JHttp](https://gitee.com/xiaozhuai/JHttp)：JHttp是一个轻量的的HTTP服务器实现。
 * [FNetServer](https://github.com/570622566/FNetServer)：Android小型HTTP服务器框架。
 * [jFastCGI](https://github.com/jFastCGI/jfastcgi)：jFastCGI是用Java语言实现的FastCGI协议。
+* [FCGI4j](https://github.com/Happyr/fcgi4j)：一个用于使用Java连接到FastCGI服务器的库。
 * [LWebServer](https://github.com/defineYIDA/LWebServer)：BIO、NIO、AIO三种模式下的Web服务器。
 * [Netty HTTP Server](https://github.com/farsunset/netty-http-server)：Spring Boot项目中使用Netty来替代传统Web容器，提升性能、简化配置。
 * [JerryServer](https://github.com/onblog/JerryServer)：JerryServer是类似Tomcat的Web服务器。
@@ -2840,6 +2846,7 @@
 * [Eclectic ORC](https://github.com/eclecticlogic/eclectic-orc)：Eclectic ORC是一个Java对象写入器，只需根据需要为类文件添加注解即可创建ORC文件。
 * [Diqube](https://github.com/diqube/diqube)：Diqube是一个快速、分布式、内存列式存储系统，使你能够轻松分析大量只读数据。
 * [Parquet Rewriter](https://github.com/Factual/parquet-rewriter)：Parquet Rewriter是一种通过更高效地重写方式来更新Parquet文件的方法。
+* [Olympia](https://github.com/olympiaformat/olympia)：Olympia是一种仅用于存储的开放目录格式，适用于大数据分析、机器学习和人工智能。
 
 #### 存储系统
 
@@ -3213,6 +3220,7 @@
 * [JRobin](https://github.com/OpenNMS/jrobin)：JRobin是RRDTool功能的纯Java实现。
 * [Chronetic](https://github.com/BFergerson/Chronetic)：Chronetic是一个开源的时间模式分析库，用于描述时序数据。
 * [Chronos](https://github.com/dansimpson/chronos)：一个用于存储、遍历和处理时间序列数据的小型API。
+* [MDFA Toolkit](https://github.com/clisztian/MDFA-Toolkit)：一个用于从大型多元时间序列中实时提取信号的Java包。
 
 ## 分布式开发
 
@@ -3349,6 +3357,7 @@
 * [Quarkus Redis Klock](https://github.com/kekingcn/quarkus-redis-klock)：基于Redis的Quarkus分布式锁扩展，由凯京科技开源。
 * [SynchroTask](https://github.com/vg2902/synchro-task)：SynchroTask是一个轻量级库，有助于在分布式环境中同步Java例程。
 * [Redisson Distributed Lock](https://github.com/axing100/redisson-distributed-lock)：通过@DistributedLock注解或DistributedLocks工具类实现分布式锁。
+* [Redlock](http://github.com/HaoQi-Lee/Redlock)：基于Redis的分布式锁。
 
 #### Session集群
 
@@ -3624,6 +3633,7 @@
 * [VanillaComm](https://github.com/vanilladb/vanillacomm)：VanillaComm是一组可靠的组通信原语，可以使分布式数据库系统(例如，急切复制、NewSQL数据库系统)受益。
 * [RippleMQ](https://github.com/MokongZ/ripple)：面向Java 17与Spring Boot 3.5的基于关系型数据库的轻量级无Broker消息队列与事务事件总线。
 * [Vega Messaging](https://github.com/BBVA-CIB/Vega-Messaging)：Vega Messaging的目标是提供一种低延迟的通信机制，其性能与市场上最好的商业解决方案相当或更好。
+* [ResMq](https://github.com/Cheung0-bit/ResMq)：ResMq是一个轻量级的消息队列中间件，高度依赖Redis。
 
 #### 事件总线
 
@@ -3777,6 +3787,7 @@
 * [Attendance](https://github.com/vialdevelopment/attendance)：Attendance是一个小型且速度相当快的事件处理程序。
 * [Event4k](https://github.com/nort3x/Event4k)：Kotlin多平台事件总线库。
 * [RxBroadcast](https://github.com/RxBroadcast/RxBroadcast)：RxBroadcast是一个适用于JVM的小型分布式事件库。
+* [LWES Java](https://github.com/lwes/lwes-java)：轻量级事件系统Java库。
 
 #### 应用总线
 
@@ -3896,6 +3907,7 @@
 * [Jasync](https://github.com/kiliconsult/jasync)：Jasync是一个轻量级、对开发者友好的异步任务和消息传递框架。
 * [Amazon SNS Java Messaging Lib](https://github.com/mvallim/amazon-sns-java-messaging-lib)：Amazon SNS Java Messaging Lib包含与Amazon Simple Notification Service通信兼容的类。
 * [Tabour](https://github.com/katanox/tabour)：Tabour是一个Kotlin库，它允许你生成和消费来自SQS的消息。
+* [Gozirra](https://github.com/pedroteixeira/gozirra)：Gozirra是Stomp规范的轻量级实现。
 
 ## 数据库
 
@@ -4085,6 +4097,7 @@
 * [Lambdaroyal Memory](https://github.com/gixxi/lambdaroyal-memory)：基于STM的内存数据库，用于存储持久化数据结构。
 * [RheaDB](https://github.com/i3abghany/RheaDB)：一款面向磁盘的数据库管理系统，具有内存缓存、B+树索引和JDBC接口。
 * [ZDB](https://github.com/AdamBien/zdb)：用于Java的嵌入式关系型数据库。
+* [GuiXu](https://github.com/Delsart/GuiXu)：GuiXu是一个基于Kotlin的高性能、极简嵌入式数据库。
 
 #### 关系型数据库
 
@@ -4628,6 +4641,7 @@
 * [eLLMental](https://github.com/theam/eLLMental)：eLLMental是用于在JVM中构建LLM驱动项目的终极组件库。
 * [Synthetic](https://github.com/SithraBot/synthetic)：Synthetic是一个轻量级的Kotlin/JVM库，用于构建LLM驱动的应用程序，专门用于RAG管道和代理系统。
 * [Memory](https://github.com/integrallis/memory)：Memory是一个面向JVM代理的长期记忆库。
+* [Embabel RAG Graph](https://github.com/embabel/embabel-agent-rag-graph)：这是一个基于图的RAG存储系统，用于Embabel Agent框架。
 
 ### AI智能体
 
@@ -4677,6 +4691,7 @@
 * [BizBuddy](https://gitee.com/zl3624/biz-buddy)：BizBuddy是一个企业级智能业务运行平台。
 * [Archflow](https://github.com/edsonmartins/archflow)：面向人工智能代理工作流的Visual Java原生平台。
 * [Covia](https://github.com/covia-ai/covia)：Covia是一个用于联邦式AI编排的开源运行时环境。
+* [OminiCat](https://github.com/g5n-dev/ominicat)：OminiCat是一个高性能的Java微内核，用于多模态对话管道。
 
 ### AI安全
 
@@ -5027,6 +5042,9 @@
 * [Lodreclib](https://github.com/sisinflab/lodreclib)：Lodreclib是一个Java库，用于构建基于链接数据集的推荐引擎，由巴里理工大学开源。
 * [Cerebro](https://github.com/PreferredAI/cerebro)：Cerebro是一个开源个性化推荐检索引擎。
 * [RELISON](https://github.com/ir-uam/RELISON)：RELISON是一个Java框架，用于在社交网络中进行链接推荐任务的实验，由马德里自治大学开源。
+* [RecoLibry](https://github.com/UCM-GAIA/RecoLibry-Core)：RecoLibry Core是一个用于在Java中构建推荐系统的库。
+* [CrossRec](https://github.com/crossminer/CrossRec)：CrossRec是一个利用开源软件仓库中跨项目关系构建推荐系统的框架，由意大利拉奎拉大学开发。
+* [Prism](https://github.com/xi-mad/prism)：一个轻量级、可配置的推荐系统工程框架。
 
 #### 强化学习
 
@@ -5097,6 +5115,7 @@
 * [Keen](https://github.com/r8vnhill/keen)：Keen是一个Kotlin框架，它利用进化算法来解决优化问题。
 * [OakGP](https://github.com/s-webber/oakgp)：OakGP是一个用Java编写的遗传编程框架。
 * [OpenGA](https://github.com/worldstar/OpenGA)：OpenGA旨在解决各种类型的问题，包括连续问题、离散问题和序列问题。
+* [GA Grid](https://github.com/techbysample/gagrid)：GA Grid是Apache Ignite的一个内存遗传算法组件。
 
 #### 聚类算法
 
@@ -5285,6 +5304,7 @@
 * [RainbowNLP](https://github.com/ehsane/rainbownlp)：RainbowNLP是一个用于各种自然语言处理任务的框架。
 * [Italian NLP Library](https://github.com/jacopofar/italian-nlp-library)：一个用于处理意大利语自然语言处理的Java 8库或REST服务器。
 * [CCP NLP](https://github.com/lhunter-lab/ccp-nlp)：这是一个自然语言处理相关代码库，其应用方向主要集中在生物医学领域，由科罗拉多大学丹佛分校开源。
+* [SimpleNLG ES](https://github.com/citiususc/SimpleNLG-ES)：SimpleNLG ES是一个简单的Java API，旨在简化西班牙语自然语言文本的生成。
 
 #### 分词器
 
@@ -5361,6 +5381,7 @@
 * [CMeCab Java](https://github.com/takscape/cmecab-java)：这是一个用于日语形态分析引擎MeCab的Java绑定。
 * [Lucene Gosen](https://github.com/lucene-gosen/lucene-gosen)：Apache Lucene/Solr的日语分析。
 * [FastBPE](https://github.com/deepanprabhu/fastbpe)：基于Java的罕见词子词单元神经机器翻译实现。
+* [NeuralTokenizer](https://github.com/KotlinNLP/NeuralTokenizer)：NeuralTokenizer是一个非常简单易用的文本分词器。
 
 #### 语言库
 
@@ -5545,6 +5566,7 @@
 * [Nilsimsa](https://github.com/weblyzard/nilsimsa)：一个用于计算和比较Nilsimsa字符串相似度哈希值的Java库。
 * [SimMetrics](https://github.com/nickmancol/simmetrics)：SimMetrics是一个相似性度量库。
 * [WMD4j](https://github.com/crtomirmajer/wmd4j)：WMD4j是一个Java库，用于计算两个文本文件之间的词移距离(WMD)。
+* [jSimilarity](https://github.com/vasgat/jSimilarity)：jSimilarity是一个实现了各种相似性度量的库。
 
 #### 命名实体识别
 
@@ -5577,6 +5599,7 @@
 * [Censory](https://github.com/KapilYadav-dev/Censory)：一个小型库，可以将屏蔽词转换为星号。
 * [SensiCheck](https://github.com/Brath1024/SensiCheck)：SensiCheck是一款基于AC自动机算法实现的高性能敏感词工具。
 * [WordShield](https://github.com/avidbyte/wordshield)：WordShield是一款轻量级且灵活的敏感词过滤库，基于Spring Boot构建。
+* [CheckMateFilter](https://github.com/Twinkle942910/CheckMateFilter)：拼写检查和脏话过滤库。
 
 #### 语言检测
 
@@ -5612,6 +5635,7 @@
 * [AutoText](https://github.com/jiangnanboy/AutoText)：AutoText的功能主要有文本纠错，图片OCR以及表格结构识别等。
 * [JavaSymSpell](https://github.com/Lundez/JavaSymSpell)：SymSpell的纯Java 8移植版。
 * [HunspellBridJ](https://github.com/thomas-joiner/HunspellBridJ)：该库提供了一个API，用于使用BridJ与Hunspell进行交互。
+* [Hunspell2WordList](https://github.com/Fanaen/Hunspell2WordList)：H2WL是一个Java库/工具，用于生成Hunspell词典中的所有可能单词。
 
 #### WordNet
 
@@ -5747,6 +5771,7 @@
 * [Meta CSP Framework](https://github.com/FedericoPecora/meta-csp-framework)：该软件框架提供了一系列工具，用于开发能够被建模为元约束满足问题(Meta-CSP)的求解器。
 * [Klause](https://github.com/Eignex/klause)：Klause是一个混合求解器，适用于布尔运算、有限域整数和线性实数。
 * [Kiwi Java](https://github.com/alexbirkett/kiwi-java)：Kiwi C++实现的Cassowary约束求解算法的Java移植版本。
+* [CTrans](https://github.com/julianthome/ctrans)：基本约束转换库。
 
 ### 逻辑编程
 
@@ -6203,6 +6228,7 @@
 * [JavaGnuplotHybrid](https://github.com/mleoking/JavaGnuplotHybrid)：一个用于用Java编写Gnuplot代码的混合编程框架。
 * [Java Echarts](https://github.com/youyiio/java-echarts)：一款支持Apache EChart 5.0+图表的Java开发库。
 * [Echarts4j](https://github.com/Koooooo-7/echarts4j)：Echarts4j是一个Java图表库。
+* [Jensoft Core](https://github.com/sjanaud/jensoft-core)：Java核心图表库。
 
 #### 数据挖掘
 
@@ -6221,6 +6247,7 @@
 * [Deduper](https://github.com/francetem/deduper)：Deduper是一个用于实现数据去重流程的Java功能库。
 * [Groundhog](https://github.com/spgroup/groundhog)：Groundhog是一个易于使用的框架，用于抓取GitHub的原始数据并从中提取指标。
 * [ClodHopper](https://github.com/rscarberry-wa/clodhopper)：ClodHopper是一个用于高性能数值数据聚类的开源Java库。
+* [Rseslib](https://github.com/awojna/Rseslib)：Java中的数据结构、算法和工具，用于粗糙集、机器学习、数据挖掘和可视化。
 
 #### 数据分析
 
@@ -6364,6 +6391,7 @@
 * [Feeyo NIO](https://github.com/variflight/feeyo-nio)：异步网络应用程序框架。
 * [Lighty](https://github.com/light0x00/lighty)：Lighty是一个优雅、异步非阻塞、基于事件驱动的网络框架。
 * [Mini Netty](https://github.com/seaswalker/mini-netty)：一个轻量级、教育性的Netty风格网络框架的重新实现，完全基于Java NIO构建。
+* [Coerce](https://github.com/LeonHartley/Coerce)：Coerce是一套Java库，旨在简化高并发和高性能应用程序的开发。
 
 #### 网络库
 
@@ -6433,7 +6461,6 @@
 * [Carbon Transports](https://github.com/wso2/carbon-transports)：WSO2中间件产品，支持多种不同的传输协议。
 * [Inet.Data](https://github.com/damballa/inet.data)：Inet.data是一个用于将各种与互联网相关的概念实体建模为数据的库。
 * [Beacon](https://github.com/dotStart/Beacon)：Beacon是一个轻量级且易于使用的UPnP助手，用于打开任意端口。
-* [NDD](https://github.com/XJTU-NetVerify/NDD)：NDD是一个专门为网络验证场景设计的新型决策图库，由西安交通大学开源。
 * [Kotlin Mbedtls](https://github.com/open-coap/kotlin-mbedtls)：集成Mbedtls库，为JVM生态系统提供DTLS协议。
 * [Java DTLS](https://github.com/mobius-software-ltd/java-dtls)：该库实现了用于Java的非阻塞DTLS客户端。
 * [Deveng Networking KMP](https://github.com/furkanturkn/deveng-networking-kmp)：一个功能强大、易于使用的Kotlin多平台网络库，只需极少的设置即可简化REST API通信和WebSocket管理。
@@ -6474,6 +6501,9 @@
 * [Mesh Base Java Library](https://github.com/MeshBase/mesh_base_libraries)：Mesh Base Java Library是一个用于构建Mesh网络应用的Java库。
 * [PortAllocator](https://github.com/Nikita-ctr/portallocator)：一个简单的Java库，用于获取随机TCP端口。
 * [Kaleidoscope](https://github.com/getlantern/kaleidoscope)：该库是Kaleidoscope有限广告协议中网络中立部分的Java实现。
+* [Terra](https://github.com/RightMesh/Terra)：轻量级且可扩展的DTN库。
+* [MNP](https://github.com/chukanov/mnp)：用于通过MSISDN确定移动运营商和归属区域的Java库。
+* [Jagnet](https://github.com/gillius/jagnet)：Jagnet是一个用于Java应用程序的游戏网络库。
 
 #### Socket
 
@@ -6553,6 +6583,7 @@
 * [Vortex IO](https://github.com/Konloch/Vortex-IO)：Vortex IO是一个高性能的底层非阻塞TCP套接字服务器API。
 * [Janet Async](https://github.com/techery/janet-async)：Janet的套接字服务。
 * [X-Framework](https://github.com/Kseek0404/x-framework)：基于Spring Boot与Netty的游戏/分布式服务框架，提供集群通信、网关会话、Protostuff消息、Zookeeper服务发现与WebSocket等能力。
+* [Sok](https://github.com/SeekDaSky/Sok)：Sok是一个跨平台的套接字管理库。
 
 #### WebSocket
 
@@ -6778,7 +6809,9 @@
 * [Fire-IO](https://github.com/Mindgamesnl/FireIO)：Fire-IO是一款速度极快且简单易用的跨平台网络解决方案，它允许你使用一个易于使用的Java服务器连接和管理来自多个平台的数据。
 * [UDP Wrapper](https://github.com/cipherself/udp-wrapper)：对Java UDP API进行封装，使其更加友好。
 * [CommunicationsFramework](https://github.com/keir-nellyer/CommunicationsFramework)：一个易于使用的框架，用于处理面向对象数据包的发送和接收。
+* [jRUDP](https://github.com/Slaynash/jRUDP)：一个可靠的Java UDP库，适用于多人游戏等更多应用。
 * [Netx](https://github.com/kaazing/netx)：Netx包含基于Java的TCP、HTTP和WebSocket协议的实现和扩展。
+* [CorpNet](https://github.com/CorpWar/CorpNet)：Java R-UDP游戏网络库。
 
 #### IO_Uring
 
@@ -6852,6 +6885,7 @@
 * [IRC-API](https://github.com/migzai/irc-api)：IRC-API是一个用Java编写的IRC API客户端库。
 * [PubNub Java SDK](https://github.com/pubnub/java)：PubNub提供基于Java的核心Java和Android API。
 * [xMessageServer](https://github.com/teammors/xteammors-message-server)：xMessageServer是一个纯Java、云原生、高性能的分布式即时通讯服务器。
+* [IRClib](https://github.com/java-irclib/irclib)：Java IRC客户端库。
 
 #### Pcap
 
@@ -6919,6 +6953,7 @@
 * [MDNS Java](https://github.com/davecheney/mdns-java)：Java多播DNS库。
 * [DoH JVM](https://github.com/relaycorp/doh-jvm)：DoH的JVM实现。
 * [Java RadioDNS](https://github.com/radiodns/java-radiodns)：RadioDNS的Java库。
+* [Regdom4j](https://github.com/hamano/regdom4j)：Regdom4j是一个用于Java的已注册域名检测器。
 
 #### FTP
 
@@ -7080,6 +7115,8 @@
 * [Kademlia](https://github.com/cgrotz/kademlia)：一个简单的Kademlia DHT实现。
 * [SharkFW](https://github.com/SharedKnowledge/SharkFW)：SharkFW是一个去中心化的P2P通信框架。
 * [SuperConductor](https://github.com/avlo/superconductor)：Java Nostr-Relay、Relay框架和WebSocket应用服务器。
+* [P2PPublishSubscribe](https://github.com/spagnuolocarmine/p2ppublishsubscribe)：一个用于发布/订阅通信模式的P2P Java库。
+* [Peer2Poker](https://github.com/pollev/Peer2Poker)：Peer2Poker是一个用于建立点对点连接的Java库。
 
 #### BitTorrent
 
@@ -7215,6 +7252,7 @@
 * [Opendaylight AAA](https://github.com/opendaylight/aaa)：Opendaylight AAA提供一个灵活、可插拔的框架，具有开箱即用的身份验证、授权和计费(AAA)功能。
 * [JavaDiameter](https://github.com/isj4/JavaDiameter)：JavaDiameter是一个用于支持Diameter协议的库。
 * [Mobius Diameter](https://github.com/mobius-software-ltd/corsac-diameter)：Mobius Diameter提供了一个开源软件解决方案，实现了Diameter AAA协议。
+* [EasyDiameter](https://github.com/mustafabayar/EasyDiameter)：Diameter协议库。
 
 #### NETCONF
 
@@ -7295,6 +7333,7 @@
 * [SMPP Client](https://github.com/telenordigital/sms-smpp)：SMPP客户端库。
 * [SMPP Core](https://github.com/bassrehab/smpp-core)：现代Java 21实现的SMPP协议，用于高性能短信服务。
 * [Nmote SMPP](https://github.com/vnesek/nmote-smpp)：Java SMPP 5.0客户端和服务端库。
+* [Akka SMPP](https://github.com/chadselph/akka-smpp)：使用Akka Streams在Akka中实现SMPP 3.4。
 
 #### SCTP
 
@@ -7546,6 +7585,7 @@
 * [Koncurrent](https://github.com/manriif/koncurrent)：Kotlin多平台线程和java.util.concurrent类，在每个目标平台上都具有相同的名称和相同的行为。
 * [Stability Utilities](https://github.com/kenwdelong/stability-utils)：这是一组实用类和库，有助于确保服务器在高负载下安全运行。
 * [Async Enumerable](https://github.com/akarnokd/async-enumerable)：基于异步枚举概念的Java 9原型库。
+* [ZIO4J](https://github.com/chris-albert/zio4j)：这是一个用Java封装、功能强大的Scala ZIO库。
 
 #### 响应式
 
@@ -7616,6 +7656,7 @@
 * [JBoss Threads](https://github.com/jbossas/jboss-threads)：JBoss Threads是一个管理和执行Java线程的库。
 * [IHMCRealtime](https://github.com/ihmcrobotics/ihmc-realtime)：IHMCRealtime提供JNI支持的线程库，用于将实时POSIX线程附加到正在运行的JVM进程，从而实现任务的确定性计算，由IHMC机器人实验室开源。
 * [Thread Ops](https://github.com/nanosai/thread-ops-java)：Thread Ops是一个开源工具包，提供多线程工具以支持实现同线程、异步、非阻塞I/O分布式系统。
+* [SlicedBread](https://github.com/l3nz/SlicedBread)：SlicedBread是一个库，它简化了Java中多线程应用程序的编程。
 
 #### 线程池
 
@@ -7708,6 +7749,7 @@
 * [DurianRx](https://github.com/diffplug/durian-rx)：DurianRx将RxJava的Observable与Guava的ListenableFuture整合在一起。
 * [Futures4j](https://github.com/futures4j/futures4j)：Futures4j是一个轻量级、无依赖项的实用程序库，旨在增强和扩展Java的java.util.concurrent Futures的功能。
 * [Vert.x Future Utils](https://github.com/hltj/vertx-future-utils)：Vert.x Future的便捷实用工具。
+* [TinyAsync](https://github.com/udoprog/tiny-async-java)：一个轻量级的Java异步库。
 
 #### 协程库
 
@@ -7727,6 +7769,7 @@
 * [Nepxion Coroutine](https://github.com/Nepxion/Coroutine)：Nepxion Coroutine是一款基于Kilim、Promise JDeferred、Zookeeper、Spring Boot的协程分布式调用的聚合框架。
 * [Loomoroutines](https://github.com/Anamorphosee/loomoroutines)：使用Project Loom的原生Java协程库。
 * [Microutines](https://github.com/alexander-shustanov/microutines)：这是一个简单的项目，旨在向Java引入Continuation。
+* [Jacob](https://github.com/GuuJiang/Jacob)：一个用于在Java中提供协程的轻量级库。
 
 #### Promise
 
@@ -7804,6 +7847,8 @@
 * [Virtual Thread Stream Library](https://github.com/verhas/vtstream)：Virtual Thread Stream是一个基于Java虚拟线程的流式并行处理库。
 * [Parallel Execution Engine](https://github.com/striderarun/parallel-execution-engine)：一个Java库，客户端可以使用它来并行执行任意一组方法。
 * [TPL4J](https://github.com/BrunoMNDantas/TPL4J)：TPL4J是一个受C# TPL启发而设计的Java任务库。
+* [Sewer](https://github.com/Proximyst/sewer)：这是一个用于设计和执行管道的库，它充分考虑了类型安全。
+* [APGAS](https://github.com/x10-lang/apgas)：用于Java 8中容错分布式编程的APGAS库。
 
 #### 锁
 
@@ -7910,6 +7955,7 @@
 * [Nasa Core](https://github.com/nasa-runtime/nasa-core)：面向高吞吐、低GC场景的纯Java运行时基础库。
 * [Concurrent Large Hash Map](https://github.com/edgeofmagic/large-hashmap)：Concurrent Large Hash Map是一个可扩展的并发哈希映射实现，融合可扩展哈希与跳房子哈希。
 * [Concurrent BitSet](https://github.com/ololx/concurrent-bitset)：线程安全BitSet的一个自定义实现。
+* [TransactionLib](https://github.com/HagarMeir/transactionLib)：TransactionLib是一个事务性数据结构库。
 
 #### 虚拟线程
 
@@ -7943,6 +7989,7 @@
 * [RV Predict](https://runtimeverification.com/predict)：RV-Predict是一款既可靠又极佳的动态数据竞争检测器。
 * [Java Thread Sanitizer](https://github.com/google/java-thread-sanitizer)：运行时数据竞争检测器。
 * [Discourje](https://github.com/discourje/development)：Discourje是一个针对Clojure程序的运行时验证框架，用于帮助程序员处理通道和并发错误。
+* [Jtwfg](https://github.com/Petikoch/jtwfg)：Jtwfg是一个Java库，它实现了一个带有死锁检测算法的任务等待图模型。
 
 ## 测试
 
@@ -8006,6 +8053,7 @@
 * [Dockerunit](https://github.com/dockerunit/dockerunit)：Dockerunit是一个可扩展的框架，用于在基于JUnit的测试套件中测试Docker化的服务/应用程序。
 * [Controller Client](https://github.com/1grzyb1/controller-client)：Controller Client是一个专为Spring Boot应用量身定制的测试库，旨在简化REST控制器的集成测试。
 * [Test Support Library](https://github.com/mibrahim-iti/test-support-lib)：该库能够启动集成测试所需的容器，将其通知给应用程序，并在测试完成后进行清理。
+* [LDAP Test Utils](https://github.com/trevershick/ldap-test-utils)：这是一个简单的库，你可以利用它轻松地为单元测试设置Unboundid的嵌入式LDAP服务器。
 
 #### 接口测试
 
@@ -8054,6 +8102,8 @@
 * [RestfulAPITests](https://github.com/CarlJi/RestfulAPITests)：RestfulAPITests是一个RESTful API自动化测试框架。
 * [TestFlow](https://github.com/Qingquanlv/testflow_api)：端到端接口测试框架。
 * [Retrofit Veslo](https://github.com/touchbit/retrofit-veslo)：用于开发API测试自动化测试的Retrofit库的扩展。
+* [Bastion](https://github.com/bastion-dev/Bastion)：Bastion是一个库，它简化了HTTP API端到端测试的开发。
+* [Struktural](https://github.com/kennycason/struktural)：Struktural是一套用Kotlin编写的工具，旨在简化Java/Kotlin中API的测试。
 
 #### 数据库测试
 
@@ -8267,6 +8317,7 @@
 * [PlanOut4J](https://github.com/Glassdoor/planout4j)：Facebook PlanOut A/B测试系统的Java端口，具有附加功能。
 * [Vamp](https://github.com/CircleCI-Archived/vamp)：Vamp是一款非常出色的微服务平台，核心功能包括平台无关的微服务DSL、轻松的A-B测试/金丝雀发布，以及一个深度可扩展的指标引擎。
 * [TestLab](https://github.com/dream-horizon-org/testlab)：TestLab是一个功能强大、性能卓越的实验平台，专为现代应用程序而设计，由Dream11开源。
+* [Jan20](https://github.com/workmarket-oss/jan20)：Jan20是一个继承框架，允许比较来自不同代码执行路径的结果。
 
 #### 流量回放
 
@@ -8345,6 +8396,7 @@
 * [Snapshot Tests](https://github.com/skuzzle/snapshot-tests)：JUnit 5和JUnit 4快照测试扩展。
 * [Java Snapshot Matcher](https://github.com/Zenika/java-snapshot-matcher)：Java Snapshot Matcher是一个Java快照测试库，用于在测试可序列化对象时避免冗长的序列断言。
 * [Visual Regression Tracker Java SDK](https://github.com/Visual-Regression-Tracker/sdk-java)：Visual Regression Tracker的Java SDK。
+* [Snapshot4j](https://github.com/adierkens/snapshot4j)：一个用于Java的快照测试库。
 
 #### 断言库
 
@@ -8397,6 +8449,7 @@
 * [Valid8j](https://github.com/valid8j/valid8j)：Valid8j是一个库，它为数据驱动控制、值检查和测试断言提供一致的编程体验。
 * [Zeliba](https://github.com/dehasi/zeliba)：Zeliba提供了一个流式的API来编写比较，并执行其他检查。
 * [Approval](https://github.com/nikolavp/approval)：Approval是一个开源的断言/验证库，用于辅助单元测试。
+* [Immutizer4j](https://github.com/jacek99/immutizer4j)：一个用于验证Java对象图不可变性的小型库。
 
 #### Mock框架
 
@@ -8428,6 +8481,8 @@
 * [Sarek](https://github.com/SarekTest/Sarek)：Sarek是一个与Spock兼容的Mock框架，它添加了Spock所缺少的功能。
 * [Lmock](https://github.com/vmware-archive/lmock)：Lmock是一个Java Mock框架，由VMWare开源。
 * [DeepSampler](https://github.com/ppi-ag/deep-sampler)：DeepSampler是一个高级测试库，专为需要高质量测试的大型软件组件而设计。
+* [JMSpy](https://github.com/dmgcodevil/jmspy)：Jmspy是一个Java库，它允许记录Java方法调用。
+* [Exparity Stub](https://github.com/eXparity/exparity-stub)：一个用于支持创建测试桩的Java库。
 
 #### 接口Mock
 
@@ -8688,6 +8743,11 @@
 * [RedG](https://github.com/yamass/redg)：RedG让单元测试的数据库测试数据建模变得极其简单。
 * [DataJack](https://github.com/sbtqa/datajack)：一个开源的Java框架，可以帮助你处理测试数据。
 * [Fakegen](https://github.com/DennisRippinger/fakegen)：Fakegen是一个按需生成测试数据的库。
+* [FakeK](https://github.com/CodyEngel/fakek)：FakeK是Java Faker的Kotlin移植版。
+* [Play-Doh](https://github.com/lucassaldanha/playdoh)：一个用于创建测试对象的Java库。
+* [Fyodor](https://github.com/fyodor-org-uk/fyodor)：Fyodor是一个开源Java库，用于生成随机数据，并支持重现测试失败。
+* [Quick SQL Test Data](https://github.com/quick-perf/quick-sql-test-data)：这个Java库旨在简化用于测试SQL查询的数据集的生成。
+* [JSON Fixtures](https://github.com/corballis/json-fixtures)：JSON Fixtures是一个开源的Java库，能够使用以JSON格式准备的Fixtures快速轻松地测试应用程序。
 
 #### 云服务Mock
 
@@ -8758,6 +8818,7 @@
 * [Lambda Spec](https://github.com/ktoso/lambda-spec)：Lambda Spec是一个受ScalaTest启发的Java测试规范DSL库。
 * [Martini](https://github.com/qas-guru/martini-core)：Martini Java行为驱动开发测试框架。
 * [Substeps Framework](https://github.com/Substeps/substeps-framework)：支持场景、步骤和子步骤的BDD框架。
+* [Kherkin](https://github.com/som-one/zarif-kherkin)：Kerkin是一个基于Kotlin的DSL，其编写时考虑到了测试人员、开发人员以及团队以外的普通人员。
 
 #### 测试生成器
 
@@ -9002,6 +9063,7 @@
 * [TestAutomationFramework](https://github.com/claremontqualitymanagement/TestAutomationFramework)：Java测试自动化框架。
 * [Daksha](https://github.com/test-mile/daksha)：Daksha是一个可重用的Java测试自动化库，主要用于TestNG。
 * [Candybean](https://github.com/sugarai-archive/candybean)：Candybean是一套促进测试自动化的组件集合。
+* [Drama](https://github.com/rmarinsky/drama)：受Selenide启发的Playwright包装。
 
 #### 自动化工具
 
@@ -9268,6 +9330,7 @@
 * [Blastradius](https://github.com/baokhang83/blastradius)：Blastradius是一款适用于JVM项目的测试影响分析工具。
 * [Test Util](https://github.com/tvd12/test-util)：这是一个Java测试工具库，支持断言测试、随机测试、性能测试和反射测试。
 * [UnitSocializer](https://github.com/wouter-bauweraerts/UnitSocializer)：用于促进创建社交单元测试测试对象的库。
+* [Haste](https://github.com/krasnoludkolo/haste)：一个用于测试时间相关内容的小型库。
 
 #### Spring测试
 
@@ -9851,6 +9914,8 @@
 * [SQLBuilder](https://github.com/laurentvdl/sqlbuilder)：SQLBuilder专为SQL爱好者打造。
 * [Rsql Builder](https://github.com/gabrie-allaigre/rsql-builder)：Rsql语法的构建器。
 * [Seeking](https://github.com/eHarmony/seeking)：Seeking是一个用于针对不同数据存储进行通用构建和执行类型安全查询的库。
+* [SQLbuilder](https://github.com/de-jaggl/sqlbuilder)：一个用于构建SQL语句的Java库。
+* [SQLTrees](https://github.com/Orange-Cyberdefense/sqltrees)：一个安全可靠、易于开发者使用的Java库，用于查询SQL数据库。
 
 #### NoSQL库
 
@@ -10495,6 +10560,7 @@
 * [JRediSearch Spring Boot Starter](https://github.com/rnbWarden/jredisearch-spring-boot-starter)：该库提供了一个用于处理JRediSearch客户端和索引的设置和配置的Spring Boot Starter。
 * [Sider](https://github.com/battledash/Sider)：基于Jedis构建的Redis工具，用于轻松存储Map和发布/订阅。
 * [Pyrite](https://github.com/SammySergi/Pyrite)：一个简单的实用程序，用于简化将Redis集成到Java应用程序的过程。
+* [MiniRedis](https://github.com/daichangya/MiniRedis)：基于Java实现的Redis服务器，兼容Redis协议。
 
 #### MongoDB库/工具
 
@@ -11234,6 +11300,7 @@
 * [Windy Security](https://github.com/windyrjc/windy-security)：Windy Security是适用于Spring Boot的安全框架。
 * [Sena Framework](https://github.com/MetheaX/Sena-Framework)：Sena是MetheaX项目下的一个即插即用的Spring Boot RESTful服务身份验证和访问管理框架。
 * [Dropwizard Authorization](https://github.com/StanSvec/dropwizard-authorization)：Dropwizard框架的授权扩展。
+* [OSGL AAA](https://github.com/osglworks/java-aaa)：一个简单易用的Java安全框架，支持Java应用程序中的身份验证/授权/审计。
 
 #### JWT库
 
@@ -11280,6 +11347,7 @@
 * [Scala JWK](https://github.com/chatwork/scala-jwk)：JWKSet的Scala支持库。
 * [JWT Kotlin](https://github.com/KotlinMania/JWT-Kotlin)：JWT Kotlin是Auth0的Java JWT的Kotlin多平台移植版。
 * [KotJWT](https://github.com/iNoles/KotJWT)：KotJWT是一个轻量级的Kotlin多平台库，旨在对JSON Web Tokens(JWT)和刷新令牌进行编码、解码和管理。
+* [JWT-RSA](https://github.com/RizkiMufrizal/JWT-RSA)：JWT-RSA是一个使用RSA密钥对JWT进行加密和解密的库。
 
 #### Paseto
 
@@ -11634,6 +11702,8 @@
 * [Kryptic Daemon Client](https://github.com/dev-kryptic/Kryptic.Java)：Kryptic Daemon Client是Kryptic密钥管理平台的Java客户端SDK。
 * [ShanHaiGuard](https://github.com/SeeMountainSea/shanhai-guard-spring-boot-starter)：基于Spring Boot的通用Web安全组件。
 * [ANSI/SIA DC-09 Library](https://github.com/Swissdotnet/sia-dc-09-library)：该Java库提供了ANSI/SIA DC-09协议的完整实现，用于处理安全系统中的报警消息。
+* [User Module](https://github.com/Jardo-51/user_module)：一个轻量级的Java用户管理库。
+* [Cloudflare Java Bypass](https://github.com/juanroldanbrz/cloudflare-bypass)：这是一个实验性项目，可用于保护受Cloudflare保护的网站内容。
 
 #### SAML
 
@@ -11685,6 +11755,7 @@
 * [Ldap4Netty](https://github.com/SaromChars/ldap4Netty)：基于Netty编写的LDAP服务器。
 * [Hy.Common.LDAP](https://github.com/HY-ZhengWei/hy.common.ldap)：LDAP目录服务的操作类库。
 * [ConnIdADBundle](https://github.com/Tirasa/ConnIdADBundle)：ConnIdADBundle是ConnId项目的Active Directory连接器包。
+* [LdapAuth](https://github.com/hackergarten/LdapAuth)：一个非常轻量级的LDAP身份验证库。
 
 #### 安全工具
 
@@ -11705,6 +11776,7 @@
 * [Fofa Java](https://github.com/fofapro/fofa-java)：基于FOFA Pro API的Java版SDK，使Java开发人员能够轻松地将FOFA Pro快速集成到他们的项目中。
 * [Executables](https://github.com/iseki0/Executables)：一个用Kotlin Multiplatform编写的可执行文件解析库。
 * [Macaron Utilities](https://github.com/oracle/macaron-utilities)：Macaron Utilities是Macaron供应链安全框架的配套工具和插件集合，由Oracle开源。
+* [SWAMP Java CLI](https://github.com/mirswamp/java-cli)：SWAMP Java CLI是一个Java库和命令行界面，它提供了许多针对SWAMP实例的常用操作。
 
 #### SBOM
 
@@ -11966,6 +12038,8 @@
 * [BCrypt](https://github.com/NyCodeGHG/bcrypt)：用于处理BCrypt的Kotlin多平台库。
 * [UniCrypt](https://github.com/bfh-evg/unicrypt)：UniCrypt是一个用于Java的数学加密库。
 * [Cryptolite](https://github.com/davidcarboni/cryptolite-java)：Cryptolite是标准加密库的封装，提供更简单的用户体验。
+* [Crypto](https://github.com/gerritjvv/crypto)：这是一个简单快速的JVM加密库，它遵循标准最佳实践并使用标准JVM类。
+* [KeccakUtils](https://github.com/NWc0de/KeccakUtils)：KeccakUtils提供了一系列加密功能。
 
 #### 密码库
 
@@ -12021,6 +12095,7 @@
 * [Pwnedpasswords4j](https://github.com/nbaars/pwnedpasswords4j)：pwnedpasswords.com的Java客户端。
 * [Haveibeenpwned4j](https://github.com/martinspielmann/haveibeenpwned4j)：Have I Been Pwned的Java库。
 * [Java Keyring](https://github.com/xafero/java-keyring)：Java Keyring是一个小型库，提供Java API来存储密码等信息。
+* [Kuro OTP](https://github.com/ejisan/kuro-otp)：这是一个用于Scala的一次性密码认证库。
 
 #### 加密算法
 
@@ -12110,6 +12185,8 @@
 * [OptimizedJCAlgs](https://github.com/crocs-muni/OptimizedJCAlgs)：开源JavaCard加密算法集合，针对内存和速度进行了优化，并尽可能采用统一接口。
 * [Edwards](https://github.com/halu5071/edwards)：Edwards是一个用于Edwards曲线数字签名算法(EdDSA)的加密库。
 * [Cryptimeleon Predenc](https://github.com/cryptimeleon/predenc)：Cryptimeleon Predenc项目包含多种谓词加密实现，例如基于属性的加密或基于身份的加密。
+* [CryptoLib Java](https://github.com/Carrene-Dev/cryptolib-java)：基于ISO-9564标准的PinBlock格式0的实现。
+* [EccLib](https://github.com/GaspareG/EccLib)：各种ECC算法的Java实现。
 
 #### 接口加密
 
@@ -12310,6 +12387,7 @@
 * [Credentials Support](https://github.com/swedenconnect/credentials-support)：用于PKI凭证支持的Java库，包括PKCS#11和HSM:s。
 * [Ref GemLibPki](https://github.com/gematik/ref-GemLibPki)：一个用于实现Gematik指定产品的PKI功能的Java库。
 * [PEM Utils](https://github.com/ChristopherSchultz/pem-utils)：一个用于读取各种类型的PEM编码DER文件的小型Java库。
+* [Android Selfsigned](https://github.com/onehilltech/android-selfsigned)：一个简单的库，用于在JVM和Android中支持自签名证书。
 
 #### 数据匿名化
 
@@ -13058,6 +13136,11 @@
 * [Violin](https://github.com/ncellar/violin)：Violin是一个Kotlin实用工具库。
 * [Javalib](https://github.com/jzyong/javalib)：Java工具库。
 * [Vanilla](https://github.com/cjstehno/vanilla)：一些有用的可重用库。
+* [KMPToolkit](https://github.com/jamal-wia/KMPToolkit)：这是一套小型、独立的Kotlin多平台库。
+* [Toolarium Common](https://github.com/toolarium/toolarium-common)：这是一个包含常用缺失数据结构和辅助函数的Java库。
+* [Testable Common](https://github.com/Chumbok/testable-common)：Java工具类/库。
+* [Mikera](https://github.com/mikera/mikera)：Mike的通用Java库。
+* [Sol](https://github.com/Intellift/Sol)：Sol是一个面向Spring的基础库。
 
 ## 集合库
 
@@ -13202,7 +13285,7 @@
 * [InvokeBinder](https://github.com/headius/invokebinder)：此库旨在提供更友好的DSL来绑定方法句柄。
 * [KavaRef](https://github.com/HighCapable/KavaRef)：KavaRef是一个使用Kotlin实现的现代化Java反射API。
 * [Reflect](https://github.com/Lenni0451/Reflect)：一个反射库，其中包含一些有用的方法来绕过Java中的反射限制。
-* [Paramo](https://proxetta.jodd.org/paramo/paramo)：Paramo是一个小型工具，它可以在运行时从字节码调试信息中提取方法或构造函数参数名称。
+* [Paramo](https://github.com/oblac/jodd-proxetta)：Paramo是一个小型工具，它可以在运行时从字节码调试信息中提取方法或构造函数参数名称。
 * [Inspekt](https://github.com/rnett/inspekt)：Kotlin的编译时多平台反射。
 * [Narcissus](https://github.com/toolfactory/narcissus)：Narcissus是一个通过JNI API绕过Java所有安全机制、可见性检查和封装措施的库。
 * [JVM Driver](https://github.com/toolfactory/jvm-driver)：JVM Driver允许与JVM进行深度交互而没有任何限制。
@@ -13280,6 +13363,8 @@
 * [Reflection](https://github.com/CaptainBern/Reflection)：这是一个Java反射和字节码工程库。
 * [JavaRuntype](https://github.com/javaruntype/javaruntype)：Javaruntype是一个库，它提供了Java类型系统的运行时对象表示。
 * [Nameof](https://github.com/mobiuscode-com/nameof)：一个Java库，用于以编程方式返回字段名称，类似于C#的nameof表达式。
+* [TypeResolver](https://github.com/VladislavSevruk/TypeResolver)：该实用程序库有助于在运行时确定泛型、数组、通配符和其他复杂类型的实际类型。
+* [ObjectGraph](https://github.com/bramp/objectgraph)：用于遍历Java对象图的简单库。
 
 ## 注解库
 
@@ -13458,6 +13543,7 @@
 * [BitBuffer](https://github.com/magik6k/BitBuffer)：Java高级BitBuffer工具。
 * [Chronicle Bytes](https://github.com/OpenHFT/Chronicle-Bytes)：Chronicle Bytes的用途与Java的NIO ByteBuffer类似，但具有一些附加功能。
 * [Octet](https://github.com/funcool/octet)：Octet是一个用于处理字节缓冲区的Clojure库。
+* [Bytes](https://github.com/avast/bytes)：提供用于表示字节序列不可变性的通用接口的库。
 
 ## 文件监听
 
@@ -13942,6 +14028,7 @@
 * [Kitten](https://github.com/anchupin/Kitten)：Kitten是一个依赖注入库，适用于各种规模的项目。
 * [Magic IoC](https://github.com/Cyecize/Magic-IoC-Container)：轻量级、纯Java 25依赖注入和AOP容器。
 * [Jvault](https://github.com/devxb/Jvault)：Jvault是一个库，它限制类的访问权限，使其只能被允许访问的类访问，并链接受限类之间的依赖关系。
+* [AppInject](https://github.com/SirLYC/AppInject)：一个轻量级的跨模块依赖注入Android库。
 
 ## AOP
 
@@ -14480,6 +14567,10 @@
 * [Nanolog](https://github.com/nanolaba/nanolog)：Nanolog是一个零依赖的Java 8+日志库，当AI编码代理运行你的代码时，它可以保持控制台输出简短。
 * [Simple Syslog](https://github.com/palindromicity/simple-syslog)：这是一个用于解析符合IETF RFC 5424和IETF_RFC_3164标准的Syslog日志的Java库。
 * [EasyLog](https://github.com/LenarBad/easylog)：EasyLog是一个用于Java项目日志记录/调试的开源库。
+* [Kotlin Logging](https://github.com/inforion/kotlin-logging)：一个用纯Kotlin编写、支持颜色的简单Kotlin日志库，适用于类Unix系统。
+* [Trail](https://github.com/vndly/trail)：Trail是一个简单的Java和Android日志系统。
+* [Loguno](https://github.com/dimpon/loguno)：用于在编译期间将日志记录命令注入Java代码的库。
+* [OpsLogger](https://github.com/EqualExperts/opslogger)：一个专为操作而设计的日志库。
 
 #### 日志门面
 
@@ -15131,6 +15222,8 @@
 * [Yippee Ki JSON](https://github.com/nagyesta/yippee-ki-json)：Yippee Ki JSON是一个完美的库，适合那些需要编写JSON文档操作脚本以消除缓慢且容易出错的操作的铁杆CLI用户。
 * [JSON5](https://github.com/Synt4xErr0r4/json5)：适用于Java 11+的JSON5库。
 * [MicroJSON](https://github.com/AlmazKo/microjson)：用现代Java编写的小型JSON库。
+* [Kotlin JSON](https://github.com/Shengaero/kotlin-json)：Kotlin JSON是Kotlin编程语言的轻量级、高度风格化的JSON库。
+* [Joy](https://github.com/leadpony/joy)：Joy是Jakarta JSON Processing API的又一个实现。
 
 #### JSON库
 
@@ -15168,6 +15261,8 @@
 * [JSON Toggle](https://github.com/whiskerlabs/toggle)：一个用于Java 8的JSON Toggle数据导入库。
 * [Nereides Jackson](https://github.com/vzurauskas/nereides-jackson)：Jackson的面向对象的JSON库封装。
 * [Jjq](https://github.com/Hyperfoil/jjq)：高性能纯Java jq实现，采用字节码编译虚拟机、延迟字符串解析和对大型文档执行零分配查询。
+* [Pretius JDDL](https://github.com/Pretius/pretius-jddl)：用于JSON反序列化的Java库，具有运行时可配置、可修改和动态的反序列化规则，并利用Jackson进行底层操作。
+* [JSON Literal](https://github.com/lukas-krecan/json-literal)：一个用于以字面量风格编写JSON的库。
 
 #### JSON Schema
 
@@ -15367,6 +15462,7 @@
 * [Surgical](https://github.com/ksprider/Surgical)：一款基于Jackson的动态筛选实体属性的工具。
 * [JSON-Filter](https://github.com/telekom/JSON-Filter)：JSON Filter是一个轻量级的小型过滤器库，它允许使用由运算符组成的过滤器来评估JSON有效负载，由德国电信开源。
 * [JSON Log Filter](https://github.com/skjolber/json-log-filter)：JVM JSON过滤器。
+* [JFilter](https://github.com/jackpanz/jfilter)：动态过滤Spring控制器JSON属性库。
 
 #### JsonLogic
 
@@ -15866,6 +15962,9 @@
 * [Work Time Calculator](https://github.com/causecode/work-time-calculator)：一个实用类，用于计算两个给定日期之间的工作分钟/小时/天数，而不是简单地计算两个日期之间的差值。
 * [Time](https://github.com/chRyNaN/time)：一个Kotlin多平台时间库。
 * [KxjTime](https://github.com/sandjelkovic/kxjtime)：KxjTime是一个微型库，它提供了一种创建java.time API对象的便捷方法。
+* [TimeMillis](https://github.com/williame/TimeMillis)：用于处理long类型时间戳的极速Java库。
+* [Fluent Date](https://github.com/eXparity/fluent-date)：一个用于创建Date实例的库，语法流式易读。
+* [Overlapping Date Ranges](https://github.com/mawippel/overlapping-date-ranges)：Overlapping Date Ranges是一个集中管理并帮助人们处理重叠日期范围验证的库。
 
 #### TimeAgo
 
@@ -15915,6 +16014,7 @@
 * [Khmer Chhankitek Calendar](https://github.com/MetheaX/khmer-chhankitek-calendar)：将公历日期转换为高棉历日期。
 * [Jalali Date](https://github.com/bardframework/jalali-date)：一个用于Java的Jalali日历。
 * [Bongabdo](https://github.com/hasancse91/bongabdo)：Bongabdo是一个功能强大的Kotlin库，可简化Android或Java/Kotlin项目中公历日期到孟加拉历日期(Bongabdo)的转换。
+* [SakaCalendar](https://github.com/edysantosa/sakacalendar)：SakaCalendar是一个开源巴厘岛(Wariga)日历库。
 
 #### 日期/时间解析器
 
@@ -15938,6 +16038,7 @@
 * [DateParser](https://github.com/vbhavsingh/DateParser)：快速日期识别算法。
 * [MTime](https://github.com/Mqzn/mTime)：用Java编写的简单时间实用程序。
 * [JTimeWindow](https://github.com/takezoe/jtimewindow)：一个用于解析时间范围表达式的Java库。
+* [StringToTime](https://github.com/collegeman/stringtotime)：一个Java库，用于将几乎任何英文文本日期时间描述解析为Date对象。
 
 #### 假期库
 
@@ -16043,6 +16144,7 @@
 * [PrimeLab](https://github.com/rlNkoo/PrimeLab)：PrimeLab是一个专注于素数计算和数论工具的项目。
 * [Kotlin Science](https://github.com/thisismeamir/Kotlin-For-Science)：Kotlin Science是一个开源项目，旨在开发和维护用于科学领域的Kotlin库。
 * [Cryptimeleon Math](https://github.com/cryptimeleon/math)：Cryptimeleon Math库为其他Cryptimeleon库提供了数学基础。
+* [UACalc](https://github.com/UACalc/uacalcsrc)：UACalc是一个用于通用代数计算的Java程序/库。
 
 #### 线性代数
 
@@ -16092,6 +16194,8 @@
 * [JSuperLU](https://github.com/rwl/JSuperLU)：用于求解稀疏、复杂、非对称线性方程组的多线程求解器。
 * [LinearAlgebra](https://github.com/MechDancer/linearalgebra)：Kotlin线性代数库。
 * [Kotrix](https://github.com/p51lee/Kotrix)：Kotrix是一组类，可以帮助人们在Kotlin中处理线性代数。
+* [JAlgebra](https://github.com/mdgeorge4153/jalgebra)：这是一个用于使用抽象代数概念和构造的Java库。
+* [JavaLatticeLibrary](https://github.com/robbymckilliam/JavaLatticeLibrary)：一个包含点格算法、基约简算法、最近点算法等的Java库。
 
 #### 矩阵
 
@@ -16186,6 +16290,9 @@
 * [SNARK](https://github.com/SciProgCentre/snark)：Kotlin中的科学计数法和表示法。
 * [Khiva Java](https://github.com/shapelets/khiva-java)：Khiva库的Java绑定。
 * [JCOOL](https://github.com/dhonza/JCOOL)：Java连续优化库。
+* [EzFFTW](https://github.com/hageldave/ezFFTW)：这是一个基于JavaCPP预设构建的FFTW库包装器，它隐藏了繁琐的本地指针，使其易于使用。
+* [ScalaOpt](https://github.com/bruneli/scalaopt)：Scala数值优化库。
+* [Optimize](https://github.com/mgormley/optimize)：Optimize是一个用于数值优化的Java库。
 
 #### 多精度
 
@@ -16205,6 +16312,7 @@
 * [EvalEx Big Math](https://github.com/ezylang/EvalEx-big-math)：Big Math提供了使用任意精度的高级Java BigDecimal数学函数。
 * [BigDecimal Math](https://github.com/keedio/bigdecimal-math)：核心数学函数的Java Math.BigDecimal实现。
 * [MPFR Java](https://github.com/runtimeverification/mpfr-java)：GNU MPFR Java绑定。
+* [JComplex](https://github.com/vmicelli/jcomplex)：本项目是一个用于处理复数的Java库。
 
 #### 微分
 
@@ -16255,6 +16363,7 @@
 * [JStat](https://github.com/jethronap/jstat)：一个用于统计、数据分析和可视化的Java库。
 * [Tyche](https://github.com/neysofu/tyche)：Tyche是一个小巧而强大的JVM统计库。
 * [Uncertain](https://github.com/MostlyScala/uncertain-tee)：Uncertain是一个Scala库，用于以数学上严谨的方式处理不确定性和分布。
+* [JChains](https://github.com/kylevedder/JChains)：一个用于Java的马尔可夫链库。
 
 #### 直方图
 
@@ -16275,6 +16384,7 @@
 * [Google OR-Tools Java](https://github.com/oliviercailloux/google-or-tools-java)：一个将Google OR-Tools作为Maven中的可靠依赖项发布的项目。
 * [MindOpt Java SDK](https://github.com/aliyun/mindoptj)：MindOpt是一款高性能数学规划优化器。
 * [OSPF Kotlin](https://github.com/fuookami/ospf-kotlin)：OSPF Kotlin是OSPF的Kotlin/JVM实现版本。
+* [Polyrun](https://github.com/kciomek/polyrun)：用于从由线性约束定义的凸多面体中进行均匀采样的Java库。
 
 #### LaTeX
 
@@ -16437,6 +16547,10 @@
 * [Safe Thread Local Random](https://github.com/palantir/safe-thread-local-random)：Random的一个实现，它将所有方法委托给ThreadLocalRandom.current()，由Palantir开源。
 * [Randomusers](https://github.com/vatbub/randomusers)：一个用于生成随机用户数据的Java库。
 * [Invitrode](https://github.com/maximeroussy/invitrode)：一个Java/Android库，用于根据一组构造的二元语法生成随机的、可发音的英语单词。
+* [Randomz](https://github.com/mikera/randomz)：快速随机数生成函数库。
+* [Random Word Generator](https://github.com/Dhiraj072/random-word-generator)：一个用于生成随机单词的Java库。
+* [Datum Ipsum](https://github.com/intuit/datum-ipsum)：Datum Ipsum是一种利用一组表征字符串的统计特性来生成虚假字符串的工具，由Intuit开源。
+* [Rdrand Util](https://github.com/hpadmanabhan/rdrand-util)：Intel librdrand库的Java封装器。
 
 ## ID生成器
 
@@ -16917,6 +17031,7 @@
 * [JBwa](https://github.com/lindenb/jbwa)：Bwa的Java绑定。
 * [JmzTab-M](https://github.com/lifs-tools/jmzTab-m)：mzTab-M 2.0代谢组学参考实现。
 * [MzidLib](https://github.com/PGB-LIV/mzidlib)：用于操作PSI的mzIdentML标准数据的例程库。
+* [BGZF RandReader](https://github.com/vivimice/bgzf-randreader)：BGZF RandReader是一个BGZF读取器，支持相对于未压缩数据的随机访问。
 
 #### NGS
 
@@ -17156,6 +17271,7 @@
 * [LinkedLogics](https://github.com/linkedlogics/linkedlogics)：LinkedLogics是一个去中心化的工作流执行引擎，用于构建分布式、弹性且可扩展的应用程序。
 * [Form Flow Library](https://github.com/codeforamerica/form-flow)：这是一个基于Spring Boot的Java库，它提供了一个用于开发基于表单流应用程序的框架。
 * [Workflow Lite](https://github.com/ajeydudhe/workflow-lite)：Workflow Lite是一个使用Spring框架的简单工作流引擎。
+* [Mundo](https://github.com/sizzlecar/mundo)：Mundo是一个轻量级，可扩展的流程引擎。
 
 ## 编排引擎
 
@@ -17193,6 +17309,7 @@
 * [Event Meshinery](https://github.com/AskMeAgain/Event-Meshinery)：Event Meshinery是一个与状态存储无关的信号/事件/持久执行框架，旨在以透明和安全的方式轻松构建长时间运行的多步骤处理任务。
 * [Pipeline Framework](https://github.com/The-Pipeline-Framework/pipelineframework)：Pipeline Framework是一个用于强类型应用程序流程的Java框架。
 * [Step Functions Library](https://github.com/Koralix-Studios/step-functions)：Step Functions Library是一个功能强大且灵活的工具，用于创建多步函数。
+* [Simple Orchestrator](https://github.com/eriche39/simple-orchestrator)：一个简单的编排库，用于在Java中运行复杂的流程或工作流，并提供可视化功能。
 
 ## 规则引擎
 
@@ -17460,6 +17577,7 @@
 * [Mozhno](https://github.com/mozhno-dev/mozhno)：一个适用于任何规模团队的功能开关服务器。
 * [Flipjack](https://github.com/kamranzafar/flipjack)：轻量级Java运行时特性切换器，可在类和方法级别进行切换。
 * [FeatureToggle](https://github.com/qiwi/FeatureToggle)：FeatureToggle库允许你使用功能标志在运行时配置Android应用程序的功能。
+* [Microsoft Feature Management](https://github.com/microsoft/FeatureManagement)：Microsoft功能管理库。
 
 ## 模板引擎
 
@@ -17644,6 +17762,7 @@
 * [JHighlight](https://github.com/codelibs/jhighlight)：JHighlight是一个可嵌入的纯Java语法高亮库。
 * [Prism4j](https://github.com/noties/Prism4j)：Java的简化版Prism JS克隆。
 * [Lumis4J](https://github.com/roastedroot/lumis4j)：由Tree Sitter和Neovim主题驱动的语法高亮器。
+* [Highlight.java](https://github.com/Codewaves/Highlight.java)：Highlight.js库的Java版本。
 
 ## 自动补全
 
@@ -17653,6 +17772,7 @@
 * [JavaCompletions](https://github.com/tyron12233/JavaCompletions)：Java代码补全库。
 * [Completely](https://github.com/fmmfonseca/completely)：Completely是一个Java自动完成库。
 * [QuickSearch](https://github.com/karliszigurs/QuickSearch)：适用于Java 8 Web和桌面应用程序的简单轻量级内存搜索库。
+* [JaSuggest](https://github.com/nomemory/jasuggest)：一个基于Trie树实现的简单自动建议库。
 
 ## 任务调度
 
@@ -18124,6 +18244,7 @@
 * [Konsole](https://github.com/kobjects/konsole)：一个小型Kotlin多平台库，可在各种平台上提供类似聊天的控制台。
 * [Ncurses4j](https://github.com/valotrading/ncurses4j)：Ncurses4j是ncurses库的Java绑定。
 * [Landmark](https://github.com/AshKetshup/Landmark)：一个Java TUI导航库。
+* [TerminalMenu](https://github.com/FallenFoil/Terminal-Menu)：一个用于创建精美终端菜单的简单库。
 
 #### 命令行参数解析
 
@@ -18217,6 +18338,7 @@
 * [CommandsAPI](https://github.com/Traqueur-dev/CommandsAPI)：CommandsAPI是一个模块化、可扩展的Java库，用于构建跨多个平台的健壮、类型化的命令系统。
 * [CommandFramework](https://github.com/PerfectDreams/CommandFramework)：PerfectDreams命令框架。
 * [Judas](https://github.com/revere-group/judas)：Judas是一个模块化、基于注解的JVM命令框架。
+* [Cap](https://github.com/UnknownDomainGames/Cap)：命令与权限库。
 
 #### ASCII艺术
 
@@ -18335,6 +18457,7 @@
 * [JSH](https://github.com/janino-compiler/jsh)：Java Shell程序。
 * [DRM Shell](https://github.com/tenaf0/drm-shell)：一个直接运行在Linux DRM子系统之上的玩具图形Shell，
 * [Commander Shell](https://github.com/nikolavp/commander-shell)：Commander Shell是一个Shell框架。
+* [PowerShellLibJava](https://github.com/Tuupertunut/PowerShellLibJava)：一个用于从Java中使用PowerShell的简单库。
 
 ## 版本控制系统
 
@@ -18346,6 +18469,7 @@
 * [RepoDriller](https://github.com/mauricioaniche/repodriller)：RepoDriller是一个Java框架，可帮助开发人员挖掘软件仓库。
 * [Javersion](https://github.com/ssaarela/javersion)：Javersion是一个用于Java的数据版本控制工具包。
 * [Git24J](https://github.com/git24j/git24j)：Git24J是libgit2项目的Java绑定。
+* [JavaGit](https://github.com/bit-man/SwissArmyJavaGit)：JavaGit是一个Java API，它提供对Git仓库的访问。
 
 #### Git服务器
 
@@ -18870,6 +18994,9 @@
 * [MozJpeg4J](https://github.com/dviktorov/mozjpeg4j)：MozJpeg的Java封装和嵌入式编译库。
 * [IJ BAR](https://github.com/tferr/Scripts)：IJ BAR是ImageJ的广泛适用例程集合。
 * [MCIB3D](https://github.com/mcib3d/mcib3d-core)：Mcib3d是ImageJ套件的3D核心库。
+* [Clij2 FFT](https://github.com/clij/clij2-fft)：Clij2 FFT项目提供快速、易用的2D/3D FFT和基于FFT的算法。
+* [ImageScience](https://github.com/ImageScience/ImageScience)：一个用于科学图像计算的Java库。
+* [CoreMathImgProc](https://github.com/woshiwpa/CoreMathImgProc)：用于数学图像识别的核心库。
 
 #### 图像元数据
 
@@ -18885,6 +19012,7 @@
 * [Beeld](https://github.com/danielsz/beeld)：Beeld是一个用于读写图像元数据的Clojure库。
 * [XMP Core](https://github.com/Ashampoo/xmpcore)：Adobe XMP SDK的Kotlin多平台移植版。
 * [Imglib2 Imglyb](https://github.com/imglib/imglib2-imglyb)：Imglib2 Imglyb提供对本地内存的访问指针，并将其暴露给ImgLib2数据结构。
+* [LibPTP](https://github.com/Fimagena/libptp)：实现图像传输协议(PTP)及其IP传输模式(PTPIP)的Java库。
 
 #### 图像比较
 
@@ -18906,6 +19034,9 @@
 * [Japng](https://www.reto-hoehener.ch/japng/)：Japng的主要功能是根据一系列单独的图像创建APNG文件。
 * [TextImageGenerator](https://github.com/jcraane/textimagegenerator)：用于轻松创建包含文本数据的图像(PNG/JPG)的库。
 * [APNG](https://github.com/mr-Librian/APNG)：用于创建和分割APNG的Java库。
+* [DDS4J](https://github.com/vincentzhang96/DDS4J)：用于读取和解码DDS文件为原始ARGB和PNG格式的Java库。
+* [APNG4j](https://github.com/zhuker/apng4j)：Java中的APNG库。
+* [APNG Writer](https://github.com/Weoulren/apng-writer)：APNG Writer是一个应用程序和库，用于根据用Java编写的图像列表生成动画PNG。
 
 #### SVG库
 
@@ -18933,6 +19064,7 @@
 * [ImageTracerJava](https://github.com/xuegao-tzx/ImageTracerJava)：一个可以把PNG等图片转SVG的开源Java库。
 * [SimpleIcons4J](https://github.com/silentsoft/simpleicons4j)：SimpleIcons4J是Simple Icons JavaScript库的Java实现。
 * [Sketch2SVG](https://github.com/Furkan5E/Sketch2SVG)：一个轻量级、零依赖的Java矢量图形引擎和CLI工具，可将几何草图脚本转换为符合标准的可缩放矢量图形。
+* [Shapify](https://github.com/svr8/Shapify)：Shapify是一个库，旨在简化将现实世界图像转换为数字格式的过程。
 
 #### GIF库
 
@@ -18940,6 +19072,7 @@
 * [Animated GIF Library](https://github.com/rtyley/animated-gif-lib-for-java)：Java的动画GIF库。
 * [Gif Decoder](https://github.com/redwarp/gifdecoder)：这是一个完全用Kotlin编写的GIF解码器实现。
 * [Gif.kt](https://github.com/shaksternano/gif.kt)：一个基于Kotlin的多平台GIF解码和编码库。
+* [JGif](https://github.com/cerus/JGif)：JGif是一个小型GIF编辑库。
 
 #### WebP库
 
@@ -18961,6 +19094,7 @@
 
 * [TIFF Java](https://github.com/ngageoint/tiff-java)：TIFF是一个用于读写标记图像文件格式文件的Java库，由美国国家地理空间情报局开源。
 * [AlgART TIFF](https://github.com/Daniel-Alievsky/algart-tiff)：AlgART TIFF是一个Java库，提供TIFF文件的完整读/写支持。
+* [Tiff Library Java](https://github.com/EasyinnovaSL/Tiff-Library-4J)：用于导入和导出TIFF文件的库。
 
 #### 缩略图
 
@@ -19065,6 +19199,7 @@
 * [QRSCT](https://github.com/deltatree/qrsct)：用于SEPA信用转账(SCT)的二维码。
 * [PixQRCodeGenerator](https://github.com/mattnicee7/PixQRCodeGenerator)：使用此框架生成PIX二维码/复制粘贴。
 * [EpcQR](https://github.com/jomu78/epc-qr)：一个用于生成EPC二维码的Java库。
+* [NiceQR](https://github.com/lome/niceqr)：基于ZXing的炫酷二维码库。
 
 #### 条形码库
 
@@ -19125,6 +19260,7 @@
 * [KiteFFmpeg](https://github.com/yuroyami/KiteFFmpeg)：适用于KMP的FFmpeg(支持Android、iOS、macOS、Linux、Windows、JVM和Wasm)。
 * [FFmpeg Common](https://github.com/chenliang15405/ffmpeg-common)：Java FFmpeg命令实现音频、视频等操作的封装，提供易于操作的API。
 * [Ffmpeg Panama](https://github.com/chrisribble/ffmpeg-panama)：一个高级Java库，提供媒体分析/解码功能。
+* [Ffmpeg](https://github.com/fschuett/ffmpeg)：一个用于访问Ffmpeg 4.4库的Java库接口。
 * [Simovex](https://github.com/fdb/simovex)：Simovex是FFMPEG的一个简单封装。
 * [Libpd](https://github.com/libpd/libpd)：Pure Data可嵌入音频合成库。
 * [Noise](https://github.com/paramsen/noise)：Noise是kissfft的Android包装器，kissfft是一个用C语言编写的FFT实现。
@@ -19150,6 +19286,7 @@
 * [MIDI Clj](https://github.com/rosejn/midi-clj)：一个精简的Clojure MIDI API。
 * [Osxmidi4j](https://github.com/locurasoft/osxmidi4j)：Osxmidi4j为Mac OS X平台提供Java MIDI API，包括Sysex信息。
 * [RTP MIDI](https://github.com/LeovR/rtp-midi)：RTP MIDI协议的Java实现。
+* [Kotlin Midi Player](https://github.com/KenjiOhtsuka/kotlin-midi-player)：简易的Kotlin MIDI播放器库。
 * [Minim](https://github.com/ddf/Minim)：Java音频库，设计用于与Processing一起使用。
 * [ZenGarden](https://github.com/mhroth/ZenGarden)：ZenGarden是Pure Data(Pd)音频编程语言的运行时环境。
 * [JSyn](https://github.com/philburk/jsyn)：Java模块化音频合成器。
@@ -19281,6 +19418,8 @@
 * [JJazzLabToolkit](https://github.com/jjazzboss/JJazzLabToolkit)：JJazzLab Toolkit是JJazzLab应用程序的引擎。
 * [MirComp](https://github.com/mcolletta/mircomp)：MirComp是一个用于辅助和算法音乐创作的框架。
 * [JavaSSRC](https://github.com/waynetam/JavaSSRC)：基于SSRC库的纯Java重采样库。
+* [Launchpad](https://github.com/rynr/launchpad)：该库可用于从Java应用程序访问Novation Launchpad。
+* [HarrisMusic](https://github.com/pedromsantos/HarrisMusic)：Kotlin音乐理论库。
 
 #### 视频库
 
@@ -19388,6 +19527,7 @@
 * [MXF Reader](https://github.com/jforaci/mxf-reader)：一个用于读取和解析符合SMPTE 377规范的MXF媒体的库。
 * [Vlcj Info](https://github.com/caprica/vlcj-info)：一个小型Java库，可以方便地从本地文件中获取媒体信息。
 * [Ether](https://github.com/arisona/ether)：一个功能全面、模块化的Java框架，用于3D渲染和音视频处理，包括投影映射或RTP流媒体等一些特殊功能。
+* [LibRTMP](https://github.com/SuperChrisliu/librtmp)：一个基于Netty的Java库，用于实现RTMP客户端。
 
 #### 视频通讯
 
@@ -19548,6 +19688,7 @@
 * [Jopfli](https://github.com/wotifgroup/jopfli)：Zopfli Java原生绑定。
 * [REST Compress](https://github.com/svanoort/rest-compress)：RestEasy的快速HTTP压缩。
 * [Simple Trajectory Compressor](https://github.com/guanhonly/simple-trajectory-compressor)：用Java实现的简单折线编码算法。
+* [JBlosc2](https://github.com/Blosc/JBlosc2)：Blosc2的Java接口。
 
 #### 文件压缩
 
@@ -19606,6 +19747,7 @@
 * [JLibdeflate](https://github.com/fulcrumgenomics/jlibdeflate)：Java JNI Libdeflate封装库，可在JVM上实现更快的DEFLATE/GZIP/ZIP压缩。
 * [StreamZip](https://github.com/buggysofts-com/StreamZip)：一个方便的Zip浏览器库，它使用流作为其数据源。
 * [j7zip](https://github.com/jamel/j7zip)：用于解压缩7z归档文件的Java库。
+* [TinyZip](https://github.com/bitstorm/tiny-zip)：TinyZip是一个轻量级Java ZIP压缩/解压库，基于Java NIO。
 
 #### 图像压缩
 
@@ -20463,6 +20605,8 @@
 * [JWebUtils](https://github.com/TryCatchLtd/jwebutils)：一个用于创建HTML 5、CSS 3和JSON标签的Java库。
 * [KHTML](https://github.com/MKD-hub/khtml)：一个具有鲜明个性、轻量级的Kotlin库，用于HTML分词和文章AST提取。
 * [CSS Inline](https://github.com/Stranger6667/css-inline)：用于将CSS内联到HTML style属性中的高性能库。
+* [Vraptor HTML DSL](https://github.com/luiz/vraptor-html-dsl)：一个用纯Java编写HTML的库。
+* [Kotlin HTML](https://github.com/celtric/kotlin-html)：Kotlin HTML是一个用于在Kotlin中生成HTML的库。
 
 ### RTF库
 
@@ -20621,6 +20765,8 @@
 * [Flatworm](https://github.com/ahenson/flatworm)：Flatworm是一个Java库，旨在允许开发人员使用XML定义文件描述平面文件的格式，然后能够自动读取该文件中的行。
 * [KSFL](https://github.com/kreativekorp/ksfl)：KSFL是一个用于读写各种结构化二进制文件格式的库和命令行工具。
 * [Frugal Mechanic Flat File Reader](https://github.com/tpunder/fm-flatfile)：用于读取平面文件数据的Scala库。
+* [FlatDB](https://github.com/CyR1en/FlatDB)：一个易于使用的平面文件数据库库。
+* [Fixed Width Parser](https://github.com/joutvhu/fixed-width-parser)：Fixed Width Parser是一个解析和导出定宽字符串的小型Java库。
 
 ### WARC库
 
@@ -20669,6 +20815,7 @@
 * [JFile Reader](https://github.com/jonpereiradev/jfile-reader)：该项目提供了一个易于使用且可扩展的API，用于读取、验证文件并将其解析为Java对象。
 * [IntelHex](https://github.com/Luncher91/IntelHex)：用于读取和修改Intel十六进制文件的库。
 * [Java IntelHex Parser Library](https://github.com/j123b567/java-intelhex-parser)：用Java编写的IntelHex文件格式解析库。
+* [Nanite](https://github.com/openpreserve/nanite)：Nanite项目基于DROID和Apache Tika构建，提供了一个丰富的格式识别和表征系统。
 
 ### 文件转换
 
@@ -20844,6 +20991,7 @@
 * [Poet](https://github.com/sorakylin/poet)：Kotlin编写的Spring Boot Starter附件操作库。
 * [Tus Servlet](https://github.com/terrischwartz/tus_servlet)：实现TUS文件上传协议服务器端的Java Servlet。
 * [Choerodon File](https://github.com/open-hand/choerodon-file)：Choerodon File构建在MinIO服务器上，可以使用MinIO客户端上传和删除文件。
+* [Java Secure File Upload](https://github.com/juanjolmm/java-secure-file-upload)：这个库允许我们以安全的方式上传文件。
 
 #### 文件下载
 
@@ -21078,6 +21226,7 @@ Kafka库、管理系统、运维平台。
 * [Kafka Error Handling](https://github.com/bakdata/kafka-error-handling)：用于Kafka Streams错误处理的库。
 * [Kafka Messaging E2EE](https://github.com/otto-de/kafka-messaging-e2ee)：Kafka消息传递端到端加密库。
 * [Spring Kafka Contract Starter](https://github.com/mathias82/spring-kafka-contract-starter)：在Spring Boot应用程序开始处理流量之前，捕获不兼容的Kafka Schema变更。
+* [Kafkathena Jakarta](https://github.com/Trendyol/kafkathena-jakarta)：Kafkathena是一个基于Spring Boot的Kafka消费者/生产者配置增强库。
 
 #### Kafka测试库
 
@@ -21875,8 +22024,9 @@ Kafka库、管理系统、运维平台。
 * [Beautifier](https://github.com/hanyuone/beautifier)：Beautifier是一个Clojure程序，它可以将任何类似C语言的代码变得美观。
 * [JS Beautify Java](https://github.com/beautifier/js-beautify-java)：JS Beautify的Java版本。
 * [Kotlin Auto Formatter](https://github.com/hovinen/kotlin-auto-formatter)：Kotlin代码自动格式化器。
-* [Prince Of Space](https://github.com/agustafson/prince-of-space)：一个简单、可配置的Java代码格式化程序，可以生成结构良好的代码。
+* [Prince Of Space](https://github.com/space-format/prince-of-space)：一个简单、可配置的Java代码格式化程序，可以生成结构良好的代码。
 * [Open Java Format](https://github.com/openjavaformat/open-java-format)：Palantir Java Format的修改版本。
+* [JBang Java Formatter](https://github.com/jbangdev/jbang-fmt)：用于格式化Java代码的JBang友好型工具。
 
 #### 代码异味
 
@@ -21963,6 +22113,7 @@ Kafka库、管理系统、运维平台。
 * [AC](https://github.com/manuel-freire/ac2)：AC是一款源代码抄袭检测工具，由马德里康普顿斯大学开源。
 * [XINCHECK](https://github.com/tianlian0/duplicate-check-sample)：文本查重SDK，可用于论文查重、标书查重、文档查重、作业查重、合同查重、防串标等场景，由芯锋科技公司开发。
 * [Gemini](https://github.com/src-d/gemini)：Gemini是一款用于在源代码库中搜索相似项的工具。
+* [Code Similarity](https://github.com/zhixiangli/code-similarity)：Code Similarity是一个零依赖Java库，用于计算成对源代码的相似度。
 
 #### 代码属性图
 
@@ -22201,6 +22352,8 @@ Kafka库、管理系统、运维平台。
 * [Prostore](https://github.com/ProgrammingStore/prostore)：Prostore事件溯源框架。
 * [Eventasia](https://github.com/Eventasia/eventasia)：Eventasia是一个基于Spring的事件存储框架，具有可插拔的存储库和流代理。
 * [Eventk](https://github.com/eventk-dev/eventk)：Eventk旨在提供一个工具包，使事件溯源的工作更加轻松。
+* [Eventsrc4j](https://github.com/jbgi/eventsrc4j)：专注于Java的纯函数式事件溯源库。
+* [StreamRune](https://github.com/StreamRune/streamrune)：StreamRune是一个适用于Java 25的CQRS和事件溯源框架。
 
 ## 设计模式
 
@@ -22477,6 +22630,7 @@ Kafka库、管理系统、运维平台。
 * [Delta Updater](https://github.com/alexkasko/delta-updater)：用于创建和应用文件系统目录二进制补丁的实用程序和库。
 * [Updates R Simple](https://github.com/UrsKR/updates-r-simple)：一个无需框架和签名的Java自动更新系统。
 * [Starter4j](https://github.com/GdevCompany/starter4j)：JavaFX和Swing应用程序自动更新启动器。
+* [S-Update](https://github.com/Litarvan/S-Update)：一个简单易用的Java完整更新库。
 
 ## 运行
 
@@ -23840,6 +23994,7 @@ Kafka库、管理系统、运维平台。
 * [Ktor Template](https://github.com/waterdog-oss/ktor-template)：Ktor Template是一套基于Ktor构建的实用程序，用于快速引导生产级应用程序/微服务。
 * [Corant](https://github.com/finesoft/corantce)：Corant是一个微服务开发栈。
 * [HyperIoT Framework](https://github.com/HyperIoT-Labs/HyperIoT-Framework)：HyperIoT OSGi框架的诞生是为了解决微服务快速开发的问题。
+* [Mugsun Boot](https://github.com/mugsun/mugsun-boot)：基于JDK 21、Spring Boot 4.1与Jackson 3的模块化企业级后端。
 
 #### 后台管理系统
 
@@ -25514,6 +25669,8 @@ Kafka库、管理系统、运维平台。
 * [Multiple SMS Spring Boot](https://github.com/julxxy/multiple-sms-spring-boot)：多短信模板&多短信供应商，可拔插、可拓展、支持使用者在同一个项目中指定注解以使用不同的短信模板实现。
 * [Quick SMS](https://github.com/whaleal-dev/quick-sms)：Quick SMS是面向国内与国际的多供应商短信聚合SDK。
 * [Aliyun SMS Spring Boot Starter](https://github.com/zhangquanli/aliyun-sms-spring-boot-starter)：基于Spring Boot框架，快速集成阿里云短信。
+* [Libjsms](https://github.com/resmo/libjsms)：这是一个使用移动运营商免费网络服务发送短信的Java库。
+* [Mitake Java](https://github.com/mitaketw/sms-java)：Mitake Java版短信库。
 
 ## 邮件库
 
@@ -25824,6 +25981,7 @@ Kafka库、管理系统、运维平台。
 * [TheGameNotification](https://github.com/313hemant313/TheGameNotification)：一个基于Spring Boot的独立通知服务。
 * [Notify4j](https://github.com/alexmond/notify4j)：一个适用于Java/Spring Boot的可嵌入式、与领域无关的多渠道通知库。
 * [DS Desktop Notify](https://github.com/DragShot/DS-Desktop-Notify)：一个轻量级库，你可以将其嵌入到基于Java的桌面应用程序中，以在桌面上显示浮动通知。
+* [Push Sender](https://github.com/devsu/push-sender)：Push Sender是一个Java库，可以轻松发送推送消息。
 
 #### APN
 
@@ -26047,6 +26205,7 @@ Kafka库、管理系统、运维平台。
 * [Spring Boot Starter Wechat](https://github.com/JohnNiang/wechat-starter-boot-spring)：Spring Boot Starter Wechat用于简化微信对接流程。
 * [JWX](https://github.com/jweixin/jwx)：Java微信公众号MVC开发框架。
 * [Wesmile](https://github.com/timbersea/wesmile)：微信全平台服务端SDK。
+* [Wxwork SDK Utils](https://github.com/threedr3am/wxwork-sdk-utils)：企业微信工具包。
 
 #### Telegram
 
@@ -26443,6 +26602,7 @@ Kafka库、管理系统、运维平台。
 * [VK SDK Kotlin](https://github.com/vksdk/vk-sdk-kotlin)：只需几行代码即可为VK.com创建一个聊天机器人，无需担心任何限制。
 * [Pinterest Java](https://github.com/dempe/pinterest-java)：适用于Pinterest新API的公共Java/Kotlin SDK。
 * [Social Vkontakte Spring Boot Starter](https://github.com/saladinkzn/social-vkontakte-spring-boot-starter)：Vkontakte的Spring Boot Starter。
+* [Wykop.pl API Java SDK](https://github.com/Crozin/Wykop.pl-Java-SDK)：Wykop.pl API的非官方SDK。
 
 #### 电商API
 
@@ -26478,6 +26638,7 @@ Kafka库、管理系统、运维平台。
 * [Qilletni](https://github.com/Qilletni/Qilletni)：Qilletni是一种领域特定语言，旨在协调和操作跨多个流媒体平台的音乐队列、播放列表和元数据。
 * [Java Gracenote](https://github.com/richadams/java-gracenote)：这是一个简单的Gracenote Web API Java客户端。
 * [OrangeAPI](https://github.com/GceCold/OrangeAPI)：OrangeAPI为希望更轻松地开发应用程序的开发人员提供了一个基于Web的API框架。
+* [Discogs4j](https://github.com/ajdons/discogs4j)：Discogs4j是Discogs.com API v2.0的Java客户端/封装器。
 
 #### 天气API
 
@@ -26585,6 +26746,8 @@ Kafka库、管理系统、运维平台。
 * [WSIN.govbr](https://github.com/govbr/wsin.govbr)：用于访问联盟官方公报的出版和跟踪服务的Java库。
 * [Bitrix24 Java API](https://github.com/JavaStream/bitrix24-java-api)：用于轻松操作Bitrix24的Java库。
 * [PrintNode Java](https://github.com/PrintNode/PrintNode-Java)：用于PrintNode远程打印服务的Java库。
+* [Xero Java Client](https://github.com/benmccann/xero-java-client)：Xero API Java客户端库。
+* [Oursms Java](https://github.com/MouamleH/oursms-java)：oursms.app客户端库。
 
 #### 内容/媒体API
 
@@ -26611,6 +26774,8 @@ Kafka库、管理系统、运维平台。
 * [Discuz UCenter API Java](https://github.com/renfei/discuz-ucenter-api-for-java)：最完美的Discuz UCenter的Java API接口，简单易用、完全免费。
 * [AliOpen](https://github.com/alibaba/AliOpen)：阿里巴巴开放平台消息SDK。
 * [Spring WordPress WP-API Client](https://github.com/kamranzafar/spring-wpapi)：这是一个适用于WordPress REST插件的Spring客户端，它可以轻松地将Spring Boot应用程序与WordPress CMS集成。
+* [xREL4J](https://github.com/saftsau/xREL4J)：用于使用xREL API v2的Java实现。
+* [WordPress Client](https://github.com/zhyea/wordpress-client)：WordPress Client是一个Java版的WordPress客户端操作库。
 
 #### 开发工具/平台API
 
@@ -26644,6 +26809,7 @@ Kafka库、管理系统、运维平台。
 * [MarvelApiClientAndroid](https://github.com/Karumi/MarvelApiClientAndroid)：用Java编写的Marvel API客户端。
 * [Mal4J](https://github.com/KatsuteDev/Mal4J)：Mal4J是MyAnimeList API的Java封装库。
 * [Reactive Jikan](https://github.com/SandroHc/reactive-jikan)：一个快速且完全类型的Jikan API V4 API封装器。
+* [YTS Api Client](https://github.com/robertoestivill/ytsclient)：用于调用YTS REST API的Java库。
 
 #### 漫画/壁纸API
 
@@ -26669,6 +26835,7 @@ Kafka库、管理系统、运维平台。
 * [Java Google Trends API](https://github.com/elibus/j-google-trends-api)：Java Google Trends API是一个基于Java的非官方谷歌趋势API实现。
 * [Google Search Results Java API](https://github.com/serpapi/google-search-results-java)：这个Java包能够使用SerpApi抓取和解析Google、Bing和百度的搜索结果。
 * [RxSuggestions](https://github.com/arunkumar9t2/rxSuggestions)：使用Google Suggest API获取关键词建议的RxJava库。
+* [Wolfram Alpha Java](https://github.com/aeurielesn/wolfram-alpha-java-binding)：Wolfram/Alpha Web服务API的Java库。
 
 ## Bot
 
@@ -26707,6 +26874,7 @@ Kafka库、管理系统、运维平台。
 * [Kik BotMill](https://github.com/BotMill/kik-botmill)：Kik BotMill旨在简化在Kik Messenger中开发、设计和运行机器人的过程。
 * [Broadcast Engine](https://github.com/MikhailSterkhov/broadcast-engine)：该库提供了一套工具，方便地实现了社交网络及其他领域机器人用户之间发送消息的系统。
 * [Java VK Bots Long Poll API](https://github.com/bivashy/java-vk-bots-long-poll-api)：一个使用Bots Long Poll API创建VK机器人的Java库。
+* [HippyJava](https://github.com/ecp4224/HippyJava)：HippyJava是一个用于创建HipChat机器人的Java库。
 
 #### Discord机器人
 
@@ -26751,6 +26919,8 @@ Kafka库、管理系统、运维平台。
 * [Disparse](https://github.com/BoscoJared/disparse)：一个符合人体工程学、简单易用、方便使用的Discord机器人命令解析和分发库。
 * [Discord Bot Library](https://github.com/MichaPehlivan/Discord-Bot-Library)：一个Java库，它作为Discord4J的抽象层，可以快速开发Discord机器人。
 * [LightDrop](https://github.com/yandwl/LightDrop)：LightDrop是一个轻量级库，允许你使用JDA创建基于装饰器的命令。
+* [Discord.Kt](https://github.com/Shengaero/discord.kt)：一个用于Discord机器人的Kotlin JVM库。
+* [ErisCasper.java](https://github.com/princesslana/ErisCasper.java)：用于创建Discord机器人的Java库。
 
 #### Telegram机器人
 
@@ -26986,6 +27156,7 @@ Kafka库、管理系统、运维平台。
 * [Web3j EVM](https://github.com/LFDT-web3j/web3j-evm)：Web3j EVM是一个嵌入式的独立以太坊EVM和账本，运行在Java进程中，可用于对Web3j项目进行单元测试和集成测试。
 * [EVM](https://github.com/semuxproject/evm)：Java中的独立EVM实现。
 * [Ethereum Propeller](https://github.com/adridadou/eth-propeller-core)：面向JVM开发人员的以太坊框架。
+* [ABIDecoder](https://github.com/prettymuchbryce/abidecoder)：用于解码以太坊交易数据参数和事件的Kotlin和Java库。
 
 #### 比特币
 
@@ -27027,6 +27198,7 @@ Kafka库、管理系统、运维平台。
 * [Augur](https://github.com/block/bitcoin-augur)：Augur是一个比特币手续费估算库，它通过分析历史内存池数据来提供准确的手续费估算，由Block开源。
 * [Balzac](https://github.com/balzac-lang/balzac)：Balzac是一种用于编写比特币交易的领域特定语言。
 * [Bitcoin Java](https://github.com/bitcoin-education/bitcoin-java)：一个用Java编写的比特币库。
+* [BitcoinCashj](https://github.com/bitcoincash-wallet/bitcoincashj)：用于处理比特币现金的库。
 
 #### 闪电网络
 
@@ -27055,6 +27227,7 @@ Kafka库、管理系统、运维平台。
 * [Burstcoin](https://github.com/PoC-Consortium/burstcoin)：全球首个采用节能且公平的容量证明(PoC)共识算法的硬盘挖矿加密货币。
 * [Fearless Wallet](https://github.com/soramitsu/fearless-Android)：Fearless Wallet是一款专为Kusama网络去中心化未来而设计的移动钱包。
 * [Cashu](https://github.com/cashuwallet/cashuwallet)：Cashu是一款适用于智能手机的加密货币钱包。
+* [SatoChipClient](https://github.com/Toporin/SatoChipClient)：一个用于与SatoChip硬件钱包交互的小型Java库。
 
 #### 交易所
 
@@ -27183,6 +27356,7 @@ Kafka库、管理系统、运维平台。
 * [IPFS Cloud](https://gitee.com/doobo/ipfs-cloud)：IPFS Cloud是一个基于IPFS的星际文件系统，也是分布式的WebSocket服务端。
 * [IPFS API Kotlin](https://github.com/komputing/ipfs-api-kotlin)：Kotlin的IPFS API，通过HTTP访问IPFS节点。
 * [Scala IPFS API](https://github.com/ipfs-shipyard/scala-ipfs-api)：用于从Java/Scala环境与IPFS交互的JVM客户端库。
+* [Java IPFS Cluster API](https://github.com/IpfsBattery/java-ipfs-cluster-api)：一个用Java实现的IPFS集群HTTP API客户端库。
 
 #### DID
 
@@ -27351,6 +27525,9 @@ Kafka库、管理系统、运维平台。
 * [BHEX OpenApi](https://github.com/bhexopen/BHEX-OpenApi)：BHEX交易所SDK。
 * [Juncture](https://github.com/paritytrading/juncture)：Juncture是一个用于JVM的快速交易协议库。
 * [Java Bitbankcc](https://github.com/bitbankinc/java-bitbankcc)：bitbank.cc的Java库。
+* [TradeIt API](https://github.com/tradingticket/JavaApi)：用于与TradeIt API集成以进行交易和投资组合管理的Java库。
+* [Kraken Java API Client](https://github.com/sbouclier/kraken-java-api-client)：用于kraken.com API的Java客户端库。
+* [MtGox API V2 Java](https://github.com/adv0r/mtgox-api-v2-java)：这是一个使用MtGox API 2.0版本在MtGox上交易Bicoins的Java库。
 
 #### 银行API
 
@@ -27374,6 +27551,7 @@ Kafka库、管理系统、运维平台。
 * [Ta4j Extended](https://github.com/Cypher01/ta4j-extended)：一个用于技术分析的Java库。
 * [AI Technicals](https://github.com/sanzol-tech/ai-technicals)：用于金融技术分析的Java库，支持多种技术指标。
 * [Vista](https://github.com/pallocchi/vista-kt)：Vista是一个Kotlin技术分析库。
+* [Kotlin TA](https://github.com/pschlup/kotlin-ta)：Kotlin技术分析库。
 
 #### 量化框架
 
@@ -27528,6 +27706,7 @@ Kafka库、管理系统、运维平台。
 * [SMS Transaction Parser](https://github.com/peteretelej/sms-transaction-parser)：Kotlin库，可将移动支付和银行短信中的交易短信解析为结构化数据。
 * [Bank SMS Ir](https://github.com/Abolfazlrwm/bank-sms-ir)：使用Python、TypeScript和Kotlin离线解析伊朗银行短信。
 * [IrBill](https://github.com/724/irbill)：伊朗纸币验证和纸币条形码解析库。
+* [SEPA Conversion Tool](https://github.com/bjansen/sepa-conversion-tool)：一个实现了EPC提供的SEPA转换表的Java库。
 
 #### 货币
 
@@ -27548,6 +27727,7 @@ Kafka库、管理系统、运维平台。
 * [Scala Forex](https://github.com/snowplow/scala-forex)：Scala Forex是一个高性能的Scala库，使用Joda Money执行汇率查找和货币转换。
 * [Grails Money](https://github.com/ticketbis/grails-money)：用于货币兑换管理的Grails插件。
 * [Java Exchange Rates](https://github.com/Ritaja/java-exchange-rates)：Java Exchange Rates是一个提供货币转换API的Java库。
+* [TimeAndMoney](https://github.com/neuhalje/TimeAndMoney)：时间和金钱代码库。
 
 #### FinTS
 
@@ -27602,6 +27782,7 @@ Kafka库、管理系统、运维平台。
 * [Kaltblut](https://github.com/phax/kaltblut)：用于处理ZUGFeRD/Factur-X混合发票的Java工具包。
 * [Phlox](https://github.com/phax/phlox)：EN 16931电子发票可视化。
 * [NFSE](https://github.com/EduardoKuhn89/nfse)：用于与巴西国家电子发票集成的Java客户端。
+* [Java EN16931](https://github.com/invinet/java-en16931)：用于读取、写入和管理新的EN16931发票格式的Java库。
 
 #### 税务
 
@@ -27747,6 +27928,8 @@ Kafka库、管理系统、运维平台。
 * [APDU Library](https://github.com/google/apdu)：一个用于实现APDU解析和序列化的Kotlin库。
 * [Remote Card](https://github.com/ph4r05/remote-card)：远程JavaCard访问库、JavaCard的REST/WebSocket API、VSmartCard软件连接器。
 * [SCUBA](https://github.com/credentials/scuba)：SCUBA是一个基于Java的框架，用于编写支持智能卡的主机应用程序。
+* [Commons eID](https://github.com/Fedict/commons-eid)：用于与比利时电子身份证交互的Java库。
+* [ACR122U](https://github.com/sujithramanathan/ACR122U)：这是一个简单的Java库，仅用于读取或写入Mifare classic 1k卡。
 
 ## 物联网
 
@@ -27921,6 +28104,8 @@ Kafka库、管理系统、运维平台。
 * [JOmniLink](https://github.com/digitaldan/jomnilink)：一个使用HAI OmniLink II协议连接到HAI/Leviton Omni和Lumina家庭自动化控制器的Java库。
 * [Nanoleaf Java Library](https://github.com/amybytes/nanoleaf-api)：这是一个功能强大的Java库，支持Nanoleaf RESTful API的同步和异步功能。
 * [Echowand](https://github.com/ymakino/echowand)：这是一个用Java编写的ECHONET Lite库。
+* [DSC IT-100 Java Library](https://github.com/kmbulebu/dsc-it100-java)：该库以Java API的形式公开了DSC PowerSeries集成模块的所有功能。
+* [Pronto Lib](https://github.com/petergeraghty/pronto-lib)：用于与飞利浦Pronto RFX9400和RFX9600红外/串口网关交互的Java库。
 
 #### 数字孪生
 
@@ -28262,11 +28447,19 @@ Kafka库、管理系统、运维平台。
 * [Jmtp](https://github.com/reindahl/jmtp)：该项目旨在使Java程序能够访问兼容MTP协议的便携式媒体播放器。
 * [Monome Processing](https://github.com/monome/monome-processing)：Monome Processing是一个用于通过Serialosc与Monome Grid和Arc设备进行接口的库。
 * [StreamDeck4J](https://github.com/WalshyDev/StreamDeck4J)：用于Java的StreamDeck库。
+* [Rc522ForPi4j](https://github.com/Wh1teRabbitHU/Rc522ForPi4j)：这是一个基于Java的库，用于使用Pi4j实现RC522 RFID模块。
+* [Java Fingerprint Sensor](https://github.com/milan-fabian/java-fingerprint-sensor)：用于通过串口与Adafruit ZFM-20指纹传感器/读取器进行交互的Java库。
+* [Pi RC-Switch](https://github.com/entrusc/Pi-RC-Switch)：一个Java库，用于使用连接到Raspberry Pi的RC发射器来控制远程开关单元。
+* [jMBus](https://github.com/pokerazor/jmbus)：jMBus是M-Bus有线和无线协议的一种实现。
+* [Seraph](https://github.com/melair/seraph)：Seraph是一个用于组织、布局和操作LED点阵屏幕的工具包。
+* [RoombaJSSC](https://github.com/maschel/RoombaJSSC)：RoombaJSSC是一个Java库，用于控制和/或读取Roomba的传感器值。
+* [RPI INA219](https://github.com/gsteckman/rpi-ina219)：该Java库支持使用I2C总线将德州仪器的INA219电压、电流和功率监视器连接到Raspberry Pi。
 
 #### 摄像头
 
 * [MJPEGStreamer](https://github.com/BITPlan/com.bitplan.mjpegstreamer)：用于处理MJPEG流的Java库。
 * [CameraPTP](https://github.com/stefanofornari/cameraptp)：用于控制数码相机的PTP库。
+* [FoscamAPI](https://github.com/hypothermic/FoscamAPI)：用于与Foscam IP摄像头交互的Java库。
 
 #### 串口
 
@@ -28322,6 +28515,9 @@ Kafka库、管理系统、运维平台。
 * [BLE Server](https://github.com/kikermo/ble-server)：用Kotlin构建的用于BLUEZ协议栈的BLE服务器端库。
 * [BLELocalization](https://github.com/hulop/BLELocalization)：这是一个蓝牙低功耗定位库，它通过信标信号强度估计智能手机的位置。
 * [Bluetooth.BlueGiga](https://github.com/zsmartsystems/com.zsmartsystems.bluetooth.bluegiga)：本项目旨在提供一个用Java编写的Blue Giga API实现库。
+* [J-AntPlus](https://github.com/glever/j-antplus)：用于通过USB加密狗与ANT/ANT+设备通信的Java库。
+* [Bluetooth Java Client](https://github.com/aurasphere/bluetooth-java-client)：基于Bluecove库的简单蓝牙Java客户端。
+* [Bauhinia](https://github.com/awvalenti/bauhinia)：跨平台Wii遥控器Java库和遥控器应用程序。
 
 #### PLC
 
@@ -28525,6 +28721,10 @@ Kafka库、管理系统、运维平台。
 * [Gongolierium](https://github.com/Gongoliers/Library-of-Gongolierium)：一个帮助团队更快地开发更复杂机器人程序的库。
 * [EVLib](https://github.com/FTC7393/EVLib)：EVLib库包含许多用于驱动机器人的辅助类。
 * [Flytrap](https://github.com/threos/Flytrap)：Flytrap库允许开发人员编写具有生命周期感知组件结构的多线程机器人程序。
+* [Robotics API](https://github.com/roboticsapi/robotics-api)：一个用于为工业机器人编写应用程序的Java库。
+* [HOMAR FTC Library](https://github.com/StPaulAcademy/HOMAR-FTC-Library)：这是一个第三方库，可以简化FIRST Tech Challenge中的许多编程任务。
+* [ATALibJ](https://github.com/ATAARobotics/atalibj)：ATALibJ是一个基于WPILibJ的库，用于开发FIRST机器人竞赛的机器人。
+* [CasseroleLib](https://github.com/RobotCasserole1736/CasseroleLib)：FRC 1736团队使用的常用库、驱动程序和实用程序。
 
 #### 运动规划与路径生成
 
@@ -28549,6 +28749,9 @@ Kafka库、管理系统、运维平台。
 * [Cyan](https://github.com/bouyio/Cyan-FTC)：Cyan是一个轻量级的运动规划库，专为FIRST技术挑战赛而设计。
 * [ExcaLib](https://github.com/ExcaliburFRC/ExcaLib)：为FRC团队提供全面的WpilibJ库，提供预构建的机制、自定义转向驱动实现和高级控制系统，以加速你的机器人开发。
 * [Quail](https://github.com/Mineinjava/quail)：Quail是一个面向FRC和FTC机器人竞赛的Java驱动库。
+* [Coyote](https://github.com/FTC5143/coyote)：该库实现了一个纯追踪控制器，专为FTC机器人设计。
+* [BobTrajectory](https://github.com/Team319/BobTrajectory)：一个用于使用254的2014年代码生成路径并通过Talon SRX运动配置文件跟踪这些路径的库。
+* [Swerve Drive Library](https://github.com/FRC4048/Swerve-Drive-Library-Java)：Swerve Drive库封装了将全向驱动系统部署到机器人所需的代码。
 
 #### 计算机视觉与感知
 
@@ -28658,6 +28861,7 @@ Kafka库、管理系统、运维平台。
 * [JavaSCAD](https://github.com/printingin3d/javascad)：JavaSCAD 3D模型生成器库。
 * [NanoDXF](https://gitee.com/z-double/nano-dxf)：NanoDXF是一个专注于DXF文件格式解析与生成的开源项目，提供简洁高效的API，支持多种CAD应用开发。
 * [jDwgParser](https://github.com/ebandal/jDwgParser)：用Java实现的AutoCAD DWG文件解析器库。
+* [OpenDXF](https://github.com/VVS1864/open_dxf_lib)：用于读取和写入DXF文件的库。
 
 ## 仪器
 
@@ -28721,6 +28925,8 @@ Kafka库、管理系统、运维平台。
 * [Goldberry](https://github.com/DigitalSmile/goldberry)：Goldberry是一个用纯Java编写的桌面UI工具包。
 * [TaoKt](https://github.com/kdroidFilter/TaoKt)：TaoKt为Tao提供Kotlin多平台绑定。
 * [Fuse.Flat](https://github.com/RodrigoSantiago/Flat)：Fuse.Flat是一个用于Java上Material Design UI开发的库。
+* [Mogul](https://github.com/peterholak/mogul)：一个受React启发、尚未完全成熟的Kotlin GUI库。
+* [Wayland Java](https://github.com/Ramblurr/wayland-java)：用于Libwayland和Wayland Protocols的现代Java/JVM绑定。
 
 #### 移动开发框架
 
@@ -28858,6 +29064,7 @@ Kafka库、管理系统、运维平台。
 * [NodeEditor](https://github.com/terifan/NodeEditor)：NodeEditor是一个独立的Swing UI组件，使用户能够创建、修改和执行节点模式。
 * [SwingSet](https://github.com/bpangburn/swingset)：SwingSet是一个开源的Java Swing工具包，它提供数据感知替换和辅助功能，用于构建数据库支持的Swing用户界面。
 * [Cismap Commons](https://github.com/cismet/cismap-commons)：Cismap Commons是一个工具包，用于构建基于地图的应用程序。
+* [MultiLine Label](https://github.com/parubok/multiline-label)：用于显示纯文本的Java Swing组件，支持从左到右的显示方式。
 
 #### Swing对话框
 
@@ -28942,6 +29149,7 @@ Kafka库、管理系统、运维平台。
 * [Ta4jCharting](https://github.com/team172011/ta4jCharting)：一个使用Swing和JFreeChart的Ta4j简单图表应用程序。
 * [RTCharts](https://github.com/SINTEF-9012/rtcharts)：RTCharts是一个轻量级库，用于实时绘制高采样率数据。
 * [JavaPlot](https://github.com/teras/JavaPlot)：JavaPlot是一个纯Java编程接口库，用于GNUplot。
+* [Java GraphDraw](https://github.com/shayan4shayan/java-GraphDraw)：Java GraphDraw是一个用于在Java Swing中绘制图形的库。
 
 #### Swing图标库
 
@@ -29258,6 +29466,7 @@ Kafka库、管理系统、运维平台。
 * [WorldFX](https://github.com/HanSolo/worldfx)：一个基于JavaFX的世界地图，支持鼠标交互和地理定位。
 * [FXMaps](https://github.com/fxpresso/FXMaps)：FXMaps允许你将Google地图嵌入到JavaFX应用程序中。
 * [Gluon Maps](https://github.com/gluonhq/maps)：Gluon Maps提供了一种将OpenStreetMaps集成到JavaFX应用程序中的简单方法，它速度极快，并提供图层叠加、多个图块集等等。
+* [FX Map Control](https://github.com/ClemensFischer/FX-Map-Control)：一套用于渲染来自不同提供商的数字地图和各种类型地图叠加层的Java FX控件。
 
 #### JavaFX对话框
 
@@ -29265,6 +29474,7 @@ Kafka库、管理系统、运维平台。
 * [SimpleDialogFX](https://github.com/Daytron/SimpleDialogFX)：易于使用的轻量级对话框库，适用于JavaFX应用程序。
 * [JavaFX UI Sandbox](https://github.com/marcojakob/javafx-ui-sandbox)：JavaFX Dialogs是类似于Swing中的JOptionPane的简单对话框。
 * [FXDialogs](https://github.com/AmirAli-AZ/FXDialogs)：FXDialogs是一个用于创建AlertDialog、ProgressDialog等对话框的库。
+* [FXAlert](https://github.com/dustinkredmond/FXAlert)：FXAlert是一个JavaFX对话框/通知增强库。
 
 #### JavaFX响应式库
 
@@ -29714,6 +29924,7 @@ Kafka库、管理系统、运维平台。
 * [EosEngine](https://github.com/KIU-GEDGADA/EosEngine)：EosEngine是一款基于LWJGL的Java游戏引擎，由库塔伊西国际大学开源。
 * [Firefly](https://github.com/AndreasHefti/inari-firefly)：Firefly是一个顶级的Java 2D游戏引擎框架，专注于基于严格架构和设计的直观API。
 * [SC4J](https://github.com/fogofwarlabs/sc4j)：SC4J是一款用于实时战略游戏的引擎。
+* [Etyllica](https://github.com/etyllica/etyllica)：Etyllica是一款纯Java游戏引擎，可以非常快速地制作游戏。
 * [Radium](https://github.com/LandonHarter/radium)：Radium是一个使用OpenGL和Java构建的开源游戏引擎。
 
 #### 游戏服务器
@@ -29956,6 +30167,8 @@ Kafka库、管理系统、运维平台。
 * [Nicol](https://github.com/scan/Nicol)：Nicol是一个用纯Scala实现的2D游戏库。
 * [Galago2D](https://github.com/nickidebruyn/Galago2D)：Galago 2D是一组可用于在jMonkeyEngine3中开发2D游戏的类。
 * [Guacamole](https://github.com/crykn/guacamole)：一些用于LibGDX游戏的常用且非常基本的实用程序的小集合。
+* [SwingGameLibrary](https://github.com/davidkroukamp/SwingGameLibrary)：一个简单的Java Swing 2D游戏库。
+* [JAlleg](https://github.com/gillius/jalleg)：Allegro游戏和多媒体库的JVM绑定。
 
 #### 游戏API
 
@@ -30041,6 +30254,7 @@ Kafka库、管理系统、运维平台。
 * [SteamAPI](https://github.com/jan-krueger/SteamAPI)：用Java编写的Steam API封装器。
 * [JavaLeagueAPI](https://github.com/luuksen/JavaLeagueAPI)：JavaLeagueAPI是Riot官方英雄联盟API的面向对象封装器。
 * [Spring PokeAPI](https://github.com/dlfigueira/spring-pokeapi)：PokéAPI项目的Spring库。
+* [Eveapi](https://github.com/ZyorTaelon/eveapi)：该库提供Java解析器，用于从Eve Online API检索XML数据，并以易于处理的Java对象形式提供该数据。
 
 #### 物理引擎
 
@@ -30083,6 +30297,7 @@ Kafka库、管理系统、运维平台。
 * [KleeSwept](https://github.com/KleeSup/KleeSwept)：用Java编写的2D AABB碰撞检测程序。
 * [V-HACD Java Bindings](https://github.com/riccardobl/v-hacd-java-bindings)：V-HACD的Java绑定。
 * [Rapier FFI](https://github.com/aecsocket/rapier-ffi)：Rapier物理引擎的FFI绑定。
+* [Bitmask](https://github.com/laamella-gad/bitmask)：2D像素完美碰撞检测库。
 
 #### 噪声库
 
@@ -30095,6 +30310,7 @@ Kafka库、管理系统、运维平台。
 * [Noise4J](https://github.com/czyzby/noise4j)：适用于Java应用程序的简单地图生成器。
 * [LibNoise Java](https://github.com/TJHJava/libnoiseforjava)：C++库libnoise的Java版本。
 * [FastNoise2 Java](https://github.com/CoolLoong/FastNoise2Bindings-Java)：FastNoise2噪声生成库的Java绑定。
+* [JLibnoise](https://github.com/Sleaker/jlibnoise)：JLibnoise是Libnoise的Java移植版。
 
 #### 寻路算法
 
@@ -30118,6 +30334,7 @@ Kafka库、管理系统、运维平台。
 * [Mahjong4j](https://github.com/mahjong4j/mahjong4j)：这是一个使用Java编写的麻将牌型判定程序，采用的是日本麻将规则。
 * [Mahjong Utils](https://github.com/ssttkkl/mahjong-utils)：Riichi Mahjong Pairi算法库。
 * [Commonjong](https://github.com/bonarc712/commonjong)：一个用Java编写的开源麻将引擎。
+* [Epsilon](https://github.com/KoutaChan/Epsilon)：Epsilon是一个用Java编写的立直麻将AI，它结合了深度学习和快速游戏引擎。
 
 #### 实体框架
 
@@ -30187,6 +30404,7 @@ Kafka库、管理系统、运维平台。
 * [JChess](https://github.com/ctabin/jchess)：简单的Java国际象棋游戏API。
 * [Tiffanys](https://github.com/bvongunten/tiffanys)：Tiffanys国际象棋引擎和库。
 * [KotlinChess](https://github.com/Cortlandd/KotlinChess)：KotlinChess是一个适用于Android、Kotlin/JVM和Kotlin/JS的国际象棋引擎。
+* [Chess UCI](https://github.com/FrequentlyMissedDeadlines/Chess-UCI)：这是一个用于处理UCI国际象棋协议的Java库。
 
 #### 虚拟现实
 
@@ -30804,6 +31022,7 @@ Kafka库、管理系统、运维平台。
 * [Raung](https://github.com/skylot/raung)：Raung是一个用于Java字节码的汇编器/反汇编器。
 * [Jasm](https://github.com/Whiley/Jasm)：Java字节码汇编器/反汇编器。
 * [ASM](https://github.com/4ra1n/__asm__)：一个允许在Java代码中内联汇编的Java库。
+* [Jx86](https://github.com/DavePearce/jx86)：用于生成x86代码的Java库。
 
 ## LLVM
 
@@ -31228,6 +31447,7 @@ Kafka库、管理系统、运维平台。
 * [JB Tree](https://github.com/rweng/jb-tree)：Java B+树实现。
 * [Cujae Tree Library](https://github.com/cujaeredsocial/cujae-tree-library)：二叉树和一般树的实现库，由哈瓦那科技大学开源。
 * [BPlusTreeMap](https://github.com/huntj88/BPlusTreeMap)：内存中线程安全的B+树。
+* [Octree](https://github.com/ryandw11/Octree)：一个用于Java的八叉树库。
 
 #### Trie
 
@@ -31375,12 +31595,22 @@ Kafka库、管理系统、运维平台。
 * [Xor Filter](https://github.com/komiya-atsushi/xor-filter)：可用于生产环境的Xor过滤器Java实现。
 * [Blomstre](https://github.com/ifesdjeen/blomstre)：Blomstre是布隆过滤器数据结构的并发/线程安全实现。
 * [Java Bloomier Filter](https://github.com/egrim/java-bloomier-filter)：布卢米尔过滤器数据结构的Java实现。
+* [Cassandra Bloom Filter](https://github.com/acruise/cassandra-bloom-filter)：Cassandra的Bloom过滤器库。
 
 #### 布谷鸟过滤器
 
 * [CuckooFilter4J](https://github.com/MGunlogson/CuckooFilter4J)：Cuckoo过滤器的高性能Java实现。
 * [Setfilters](https://github.com/google/setfilters)：该仓库包含集合过滤器数据结构的集合的实现，通常也称为近似成员资格查询数据结构，由Google开源。
 * [FastFilter](https://github.com/FastFilter/fastfilter_java)：Java中的快速近似成员资格过滤器。
+
+## 二元决策图
+
+* [JBDD](https://github.com/incaseoftrouble/jbdd)：JBDD是Java中BDD的原生实现。
+* [JavaBDD](https://github.com/com-github-javabdd/com.github.javabdd)：JavaBDD是一个用于操作BDD的Java库。
+* [LightBDD](https://github.com/SigmaX/LightBDD)：LightBDD是一个用于构建和组合简化有序二元决策图的极简库。
+* [BeeDeeDee](https://github.com/JuliaSoft/BeeDeeDee)：一个用于多线程二元决策图的库。
+* [NDD](https://github.com/XJTU-NetVerify/NDD)：NDD是一个专门为网络验证场景设计的新型决策图库，由西安交通大学开源。
+* [DJBDD](https://github.com/diegojromerolopez/djbdd)：基于哈希表的Java BDD实现。
 
 ## 算法库
 
@@ -31447,6 +31677,8 @@ Kafka库、管理系统、运维平台。
 * [Bigdoc](https://github.com/riversun/bigdoc)：Bigdoc能够轻松高效地处理GB级文件。
 * [Algorithmics](https://github.com/Pradyuman7/Algorithmics)：一个面向希望快速实现某些算法的用户的Java库。
 * [Cubot](https://github.com/AkshathRaghav/cubot.io)：一个用于魔方的开源Java库。
+* [AllAlgorithms Java](https://github.com/abranhe/allalgorithms-java)：Java算法库。
+* [Maze](https://github.com/js42721/maze)：用于生成迷宫的Java库。
 
 #### 字符串算法
 
@@ -31550,6 +31782,8 @@ Kafka库、管理系统、运维平台。
 * [CHash](https://github.com/michaelklishin/chash)：适用于Clojure的一致性哈希库。
 * [Circe](https://github.com/trevorr/circe)：Circe是一个哈希算法框架，支持运行时发现的可插拔哈希实现。
 * [HashKode](https://github.com/PvdBerg1998/HashKode)：HashKode是一个小型Kotlin哈希码实用程序，可帮助你创建简单且无错误的哈希码和相等性检查。
+* [MonoHash](https://github.com/oradian/monohash)：MonoHash是一个哈希库，专为包含多个项目的单体仓库而设计。
+* [MortonLib](https://github.com/eren-ck/MortonLib)：用于编码/解码Morton码的Java库。
 
 #### 文本排序
 
@@ -31565,6 +31799,7 @@ Kafka库、管理系统、运维平台。
 * [Java Nat Sort](https://github.com/gpanther/java-nat-sort)：Java实现的自然排序算法。
 * [Exmeso](https://github.com/grove/exmeso)：Exmeso是一个用Java实现外部归并排序的小库。
 * [EasySorter](https://github.com/tangaiyun/EasySorter)：一个功能强大的列表排序工具。
+* [Bit Mask Sorters](https://github.com/aldo-gutierrez/bitmasksorter)：采用位掩码优化方法的各种排序算法。
 
 #### 图算法
 
@@ -31599,6 +31834,7 @@ Kafka库、管理系统、运维平台。
 * [jPulseBase](https://github.com/dukduque/jPulseBase)：Pulse算法Java实现。
 * [Guava Graph Utils](https://github.com/jbduncan/guava-graph-utils)：这是一个Java库，其中包含一些用于处理Guava图的实用工具。
 * [JLibGraph](https://github.com/JavierMarrero/jlibgraph)：一个全面的Java图论和算法库。
+* [Nodes](https://github.com/Data2Semantics/nodes)：Nodes是一个通用的图库。
 
 #### 随机流算法
 
@@ -31746,6 +31982,7 @@ Kafka库、管理系统、运维平台。
 * [WrapPyJ](https://github.com/313hemant313/WrapPyJ)：WrapPyJ是一个用于Python库的Java封装生成器，它能够将Python功能无缝集成到Java应用程序中。
 * [Python Multiplatform](https://github.com/thisisthepy/python-multiplatform)：Kotlin多平台内部真正的CPython，Kotlin调用Python，Python调用Kotlin，适用于所有目标平台。
 * [JavaCPP Embedded Python](https://github.com/bytedeco/javacpp-embedded-python)：借助此库，你可以将Python代码嵌入到Java或Scala项目中。
+* [PyJava](https://github.com/jabbalaci/PyJava)：PyJava是一个小型Java库，旨在将Python的一些特性引入Java世界。
 
 #### Swift
 
@@ -31848,7 +32085,7 @@ Kafka库、管理系统、运维平台。
 * [CpuFeaturesJava](https://github.com/aecsocket/cpu-features-java)：Google cpu_features Java绑定。
 * [Cpu Watcher](https://github.com/dyorgio/cpu-watcher)：一个用于监控/限制其他进程CPU使用率的Java库/应用程序。
 
-## 外部进程执行
+## 进程库
 
 * [NuProcess](https://github.com/brettwooldridge/NuProcess)：Java的低开销、非阻塞I/O、外部进程执行实现，它是java.lang.ProcessBuilder和java.lang.Process的替代品。
 * [Apache Commons Exec](https://github.com/apache/commons-exec)：Commons Exec是一个从JVM内可靠地执行外部进程的库。
@@ -31894,6 +32131,9 @@ Kafka库、管理系统、运维平台。
 * [System Command Executor](https://github.com/mhashim6/System-Command-Executor)：这是一个简单的库，旨在简化通过Java执行系统命令的过程。
 * [Kscript Tools](https://github.com/wuseal/Kscript-Tools)：用于Kotlin/Kscript的工具，可轻松在Kotlin代码中运行Shell命令。
 * [JCommon Process](https://github.com/jcommon/process)：用于提供高效、可扩展的进程创建和异步stdout/stdin处理的Java库，超越了java.lang.Process。
+* [Sushi](https://github.com/mlhartme/sushi)：Sushi是一个Java脚本库。
+* [Out Process](https://github.com/dyorgio/out-process)：一个用于在另一个JVM中运行代码片段的Java库。
+* [MagicCommand](https://github.com/magiclen/MagicCommand)：MagicCommand是一个Java库，用于通过命令运行任何程序。
 
 ## 守护进程
 
@@ -31997,6 +32237,9 @@ Kafka库、管理系统、运维平台。
 * [Quantum](https://github.com/Antimonit/Quantum)：Kotlin框架，用于使用类似QASM的语法编写量子算法。
 * [QClojure](https://github.com/lsolbach/qclojure)：QClojure库提供了一个Clojure接口，用于实现量子计算概念。
 * [Qxn](https://github.com/DJayalath/qxn)：Qxn是一个用于无噪声量子电路和算法仿真的开源库。
+* [JQuantum](https://github.com/chasenorman/JQuantum)：一个用于Java的量子计算库。
+* [JQuil](https://github.com/QCHackers/jquil)：一个使用Quil进行量子编程的Java库。
+* [Qotlin](https://github.com/ssuukk/Qotlin)：用于与IBM量子计算机交互并编写汇编代码的Kotlin库。
 
 ## 地理空间
 
@@ -32146,6 +32389,9 @@ Kafka库、管理系统、运维平台。
 * [Easy GIS](https://github.com/houzw/easy-gis)：易于使用的GIS功能库。
 * [Jeocodio](https://github.com/deansg/jeocodio)：Geocodio API的Java封装。
 * [Jeo](https://github.com/jeo/jeo)：轻量级的JVM地理库。
+* [Frybits Geohash](https://github.com/pablobaxter/frybits-geohash)：一个纯Kotlin/多平台地理哈希库。
+* [J3DTiles](https://github.com/vipcxj/J3DTiles)：与Cesium 3D瓦片相关的Java库。
+* [AIS Parser](https://github.com/kokufu/ais-parser)：这是一个用于解析AIS(自动识别系统)记录的简单库。
 
 #### OpenStreetMap
 
@@ -32186,6 +32432,7 @@ Kafka库、管理系统、运维平台。
 * [OSMonaut](https://github.com/MorbZ/OSMonaut)：OSMonaut是一个Java库，可以轻松地从二进制文件(PBF)中解析OpenStreetMap数据。
 * [OpeningHoursEvaluator](https://github.com/goodudetheboy/OpeningHoursEvaluator)：这是一个根据OSM营业时间规范评估营业时间标签的工具。
 * [BIMtoOSM](https://github.com/rebeccasc/BIMtoOSM)：一个用于将建筑信息模型(BIM)数据转换为OpenStreetMap(OSM)数据的解析器。
+* [Overpass](https://github.com/johnjohndoe/Overpass)：一个包含Overpass-Turbo API解析器和模型的Java库。
 
 #### GTFS
 
@@ -32237,6 +32484,7 @@ Kafka库、管理系统、运维平台。
 * [Geohash Poly](https://github.com/xlvecle/geohash-poly)：帮助你获取地理多边形内所包含的Geohash块。
 * [Coordinates](https://github.com/uhoefel/coordinates)：Coordinates是一个Java库，旨在处理坐标系(包括曲线坐标系、非正交坐标系)。
 * [Atlas](https://github.com/bkiers/atlas)：Atlas是一个用Java编写的离线反向地理编码库。
+* [NCAT Lib](https://github.com/noaa-ngs/ncat-lib)：NCAT网络工具使用的转换模块库，由美国国家海洋和大气管理局开源。
 
 #### 经纬度库
 
@@ -32256,6 +32504,7 @@ Kafka库、管理系统、运维平台。
 * [GeoHash](https://github.com/wenhao/geohash)：52位GeoHash算法。
 * [GeographicCoordinate](https://github.com/kloverde/java-GeographicCoordinate)：一个用于表示纬度、经度和罗盘方位，并计算点间距离和方位的Java库。
 * [Geohash Scala](https://github.com/davidallsopp/geohash-scala)：地理哈希算法的Scala实现。
+* [Java TZWhere](https://github.com/sensoranalytics/java-tzwhere)：一个更好的Java库，可以根据纬度和经度确定Olson TZ数据库时区。
 
 #### GeoJson
 
@@ -32295,6 +32544,7 @@ Kafka库、管理系统、运维平台。
 * [Geodesy](https://github.com/OpenSextant/geodesy)：Geodesy是一个大地测量库，包含纬度、经度、MGRS、通用横轴墨卡托投影、二维和三维边界框等基本表示形式。
 * [Jeodezi](https://github.com/bahadirarslan/Jeodezi)：Jeodezi是Kotlin大地测量函数库。
 * [GeoidHeight4J](https://github.com/Aknbb/geoidheight4j)：GeoidHeight4J是一个纯Java库，提供计算大地水准面高程以及在大地水准面和椭球面之间进行高程转换的工具。
+* [Dem4j](https://github.com/agilesrc/dem4j)：Dem4j是一个基于Java的库，用于读取数字地形高程数据(DTED)文件以及航天飞机雷达地形测绘任务1级和3级文件。
 
 #### 地址解析
 
@@ -32314,6 +32564,7 @@ Kafka库、管理系统、运维平台。
 * [Play Geolocation Plugin](https://github.com/edulify/play-geolocation-module.edulify.com)：这是一个用于Playframework的地理位置插件。
 * [IpToCountry](https://github.com/quen/iptocountry)：一个Java实用程序库，用于从IP地址获取国家/地区信息。
 * [Smart Parse Address](https://github.com/alotuser/smart-parse-address)：Smart Parse Address可以解析出文本中的收货人姓名、联系方式、邮编和详细地址。
+* [Nominatim API](https://github.com/AtlisInc/Nominatim-API)：用于使用Nominatim API进行反向地理编码的Java库。
 
 ## 邮政编码
 
@@ -32322,6 +32573,7 @@ Kafka库、管理系统、运维平台。
 * [Busca CEP Java Client](https://github.com/fabito/busca-cep-java-client)：Java API，用于调用巴西邮政服务的邮政编码查询。
 * [Vraptor CEP](https://github.com/lucasmedeirosleite/vraptor-cep)：一款基于邮政编码检索地址的Vraptor插件。
 * [ZipCodeUtil](https://github.com/durimkryeziu/zip-code-util)：用于国际邮政编码验证的实用工具类。
+* [VIA-CEP API](https://github.com/ThallesT/via-cep)：VIA-CEP API是一个Java 11+的巴西CEP查询库。
 
 ## 路由引擎
 
@@ -32414,6 +32666,7 @@ Kafka库、管理系统、运维平台。
 * [Hexagon Java Library](https://github.com/DigitalSmile/hexagon)：这是一个小巧的纯Java库，用于处理六边形的数学运算。
 * [OS ConcaveHull](https://github.com/OrdnanceSurvey/OS_ConcaveHull)：基于JTS的凹船体库，支持多种准则、多部分船体和带孔船体。
 * [Delaunator](https://github.com/ricardomatias/delaunator)：Mapbox的Delaunay三角剖分JavaScript库Delaunay的Kotlin移植版，速度极快。
+* [VIsoline](https://github.com/miho/VIsoline)：基于行进方格的等值线/轮廓线库。
 
 ## 航空航天
 
@@ -32468,6 +32721,7 @@ Kafka库、管理系统、运维平台。
 * [Asterion Solver](https://github.com/asterion-solver/asterion)：用Java编写的快速天体测量底片解算器。
 * [PHOENIX](https://github.com/sandialabs/phoenix)：天体动力学库。
 * [CDS HEALPix Java](https://github.com/cds-astro/cds-healpix-java)：用Java实现的CDS HEALPix镶嵌。
+* [SunCalc Java](https://github.com/mastcer/suncalc-java)：一个用于计算太阳/月亮位置和相位的微型Java库。
 
 ## 命理学
 
@@ -32519,6 +32773,7 @@ Kafka库、管理系统、运维平台。
 * [If97](https://github.com/hummeling/if97)：IF97水和蒸汽特性Java库。
 * [HVAC Engine](https://github.com/pjazdzyk/hvac-engine)：HVAC Engine是一个用于计算湿空气特性的综合库，涵盖了诸如加热、干式冷却、带冷凝水排放的实际冷却、单股或多股气流混合等关键热力学过程。
 * [Gumtree](https://github.com/Gumtree/gumtree)：Gumtree是一套用于进行光束线实验的科学软件套件。
+* [JDiffraction](https://github.com/unal-optodigital/JDiffraction)：JDiffraction是一个用于Java的数值波传播库。
 
 ## 无人机
 
@@ -32538,6 +32793,8 @@ Kafka库、管理系统、运维平台。
 * [DJI-Tello Java API](https://github.com/grofattila/dji-tello)：DJI Tello无人机的Java API。
 * [DJI Cloud API SDK](https://github.com/cdmiltd/dji-cloud-api-sdk)：DJI Cloud API SDK是DJI上云协议的Java类型安全POJO库。
 * [MAVComm](https://github.com/ecmnet/MAVComm)：MAVcomm是一个基于Java的PX4 Companion代理/中枢。
+* [JTello](https://github.com/xrv0/JTello)：一个轻量级且易于使用的Java库，用于与DJI Tello无人机进行通信和控制。
+* [Tello4J](https://github.com/FriwiDev/Tello4J)：一个小型Java库，用于将您的JVM连接到你的Tello无人机。
 
 ## AIS库
 
@@ -32736,6 +32993,8 @@ Kafka库、管理系统、运维平台。
 * [FontVerter](https://github.com/m-abboud/FontVerter)：用于转换和操作各种字体格式、规范化无效字体以及从PDF中提取字体的Java库。
 * [FreeType JNI](https://github.com/mlomb/freetype-jni)：FreeType JNI绑定。
 * [GDX FreeType GWT](https://github.com/intrigus/gdx-freetype-gwt)：FreeType的GWT封装。
+* [Typecast](https://github.com/dcsch/typecast)：Typecast是一个用于处理OpenType字体的Java库。
+* [OpenType4j](https://github.com/Jkanon/opentype4j)：用于解析OpenType字体文件的Java库。
 
 ## 国际化
 
@@ -32859,6 +33118,7 @@ Kafka库、管理系统、运维平台。
 * [OpenThesauris](https://github.com/danielnaber/openthesaurus)：OpenThesaurus是一个基于Web的词库管理工具。
 * [English Chinese Dictionary](https://github.com/program-in-chinese/english-chinese-dictionary)：查询英文词和词组的中英释义。
 * [Mdict Java](https://github.com/Grinner2436/mdict-java)：Mdx/Mdd词典文件解析库。
+* [StarDict](https://github.com/sean-liang/stardict)：StarDict是一款跨平台、国际化的词典软件。
 
 ## 颜色库
 
@@ -32883,6 +33143,7 @@ Kafka库、管理系统、运维平台。
 * [Colors](https://github.com/jolby/colors)：Colors为Clojure/Clojurescript提供颜色操作例程。
 * [CSSColor4J](https://github.com/silentsoft/csscolor4j)：CSSColor4J是一个简单的Java库，用于解析CSS颜色字符串表示形式。
 * [HSL](https://github.com/EsotericSoftware/hsl)：这个Java库提供了一个类，用于在HSLuv颜色空间中存储颜色、在颜色之间进行插值以及在HSLuv和RGB之间进行转换。
+* [Color Diff](https://github.com/dajudge/color-diff)：一个用于比较颜色的库。
 
 ## 单位库
 
@@ -32915,6 +33176,8 @@ Kafka库、管理系统、运维平台。
 * [Kotlin Data Size](https://github.com/ardiien/datasize)：DataSize值类表示数字信息的数量，并提供一组用于处理这些信息的实用程序。
 * [UNECE UOM](https://github.com/datasets/unece-units-of-measure)：UNECE Units of Measure是一个包含官方贸易计量单位代码的数据集/库。
 * [Ruler](https://github.com/MiSikora/ruler)：Kotlin和Android的距离测量库。
+* [K Unit Converter](https://github.com/alonkashtan/k-unit-converter)：跨语言单位转换库。
+* [Caliper](https://github.com/point85/caliper)：Caliper库项目用于管理计量单位及其之间的转换。
 
 ## 解析库
 
@@ -33250,6 +33513,7 @@ Kafka库、管理系统、运维平台。
 * [SqlParserX](https://github.com/DTStack/SqlParserX)：一个基于Druid的多方言SQL解析引擎，具有用于表、DDL、血缘、SQL拆分和重写的语法和业务解析层，由袋鼠云开源。
 * [LineSQL](https://github.com/jarredhj0214/linesql)：LineSQL是一个基于JVM原生、ANTLR4的SQL血缘解析器，适用于真实世界的数据平台SQL。
 * [PG SQLParser](https://github.com/splendiddata/pg_sqlparser)：一个将PostgreSQL数据解析为Java对象的SQL解析器。
+* [Sql Parser](https://github.com/tim-patterson/sql-parser)：一个用于解析SQL的多平台Kotlin库。
 
 #### 解析器组合器
 
@@ -33285,6 +33549,8 @@ Kafka库、管理系统、运维平台。
 * [KotlinSpirit](https://github.com/tiksem/KotlinSpirit)：受C++ Boost Spirit库启发而开发的轻量级解析器创建库。
 * [ParserKt](https://github.com/ParserKt/ParserKt)：ParserKt是一个朴素的单遍递归下降、无扫描器的Kotlin解析器框架。
 * [Dice Parser](https://github.com/diceroll-dev/dice-parser)：Dice Notation Parser是一个用于Kotlin和Java的骰子表达式解析/求值库。
+* [Pcomb](https://github.com/MarkChuCarroll/pcomb)：一个简单的Java解析器组合器库。
+* [Kotbinator](https://github.com/kmizu/kotbinator)：Kotlin中的解析器组合库。
 
 #### 源代码解析
 
@@ -33295,6 +33561,9 @@ Kafka库、管理系统、运维平台。
 * [PhpParser](https://github.com/oliverklee/phpparser)：PhpParser为PHP程序生成纯Java解析器。
 * [JaMoPP](https://github.com/DevBoost/JaMoPP)：JaMoPP可以将Java源代码和字节码解析为基于EMF的模型，反之亦然。
 * [UAST](https://github.com/cqfn/uast)：UAST是由几种编程语言的抽象语法树构建的通用语法树模型。
+* [JLaTo](https://github.com/ptitjes/jlato)：JLaTo是一个Java语言工具库。
+* [Antikythera](https://github.com/Cloud-Solutions-International/antikythera)：Antikythera是一个核心库，用于解析、评估和转换Java代码库。
+* [Statik](https://github.com/rickbusarow/statik)：Statik是一个高级抽象语法树或抽象语义图。
 
 #### 手机号/身份证解析
 
@@ -33430,6 +33699,7 @@ Kafka库、管理系统、运维平台。
 * [Errorcode4j](https://github.com/cloudimpl-legacy/errorcode4j)：Java错误代码生成库。
 * [Shy](https://github.com/ZeweiChu/Shy)：Shy是一个基于通用对象代数接口自动生成对象代数查询和转换的框架。
 * [Code Generation](https://github.com/binis2/code-generation)：Binis CodeGen库的代码生成模块。
+* [Code Builder](https://github.com/bigbird-0101/code-builder)：Code Builder是一个代码生成器。
 
 ## 注解处理器
 
@@ -33629,6 +33899,7 @@ Kafka库、管理系统、运维平台。
 * [BoringYURI](https://github.com/anton-novikau/boringYURI)：一个用于URI构建和解析例程的注解处理器库。
 * [ImgProxy Java](https://github.com/rocketbase-io/imgproxy-java)：在Java中流式地为Img Proxy生成资源URL。
 * [URLEncoder](https://github.com/gbevin/urlencoder)：一个简单的防御性库，用于编码/解码URL组件。
+* [Fluent URI](https://github.com/yescallop/fluent-uri)：Fluent URI是一个符合RFC 3986标准、采用流式设计的Java库，用于URI解析、构建、解析和规范化。
 
 ## 路由
 
@@ -33705,6 +33976,7 @@ Kafka库、管理系统、运维平台。
 * [UserAgent Parser](https://github.com/zhaolihe/useragent-parser)：Java用户代理解析器。
 * [Fake UserAgent](https://github.com/knife-fish/fake-useragent)：Fake UserAgent用于生成虚假用户代理字符串。
 * [DeviceDetect](https://github.com/bgalek/devicedetect)：简单、快速且零依赖的设备检测库。
+* [Browscap4j](https://github.com/ankushs92/Browscap4j)：一个简单易用的Java库，适用于Browscap项目。
 
 ## 数字信号处理
 
@@ -33825,6 +34097,8 @@ Kafka库、管理系统、运维平台。
 * [KHex](https://github.com/komputing/KHex)：KHex是一个Kotlin多平台库，用于处理十六进制编码和解码。
 * [BytesUtil](https://github.com/zhtmf/bytesutil)：一个能够简化二进制编码方案解析的Java库。
 * [KotlinTLV](https://github.com/TapTrack/KotlinTLV)：用于处理标签长度值编码数据的Kotlin库。
+* [DataUrl](https://github.com/maxschuster/DataUrl)：一个用于创建和解析RFC 2397数据URL的Java库。
+* [Coding](https://github.com/tomgibara/coding)：一个用于二进制编码的Java库。
 
 ## 打印机
 
